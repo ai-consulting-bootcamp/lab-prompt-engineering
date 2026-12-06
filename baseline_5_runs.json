@@ -1,0 +1,68 @@
+{
+    "sentiment_analysis": [
+        {
+            "run": 1,
+            "output": "positive"
+        },
+        {
+            "run": 2,
+            "output": "positive"
+        },
+        {
+            "run": 3,
+            "output": "positive"
+        },
+        {
+            "run": 4,
+            "output": "positive"
+        },
+        {
+            "run": 5,
+            "output": "positive"
+        }
+    ],
+    "product_description": [
+        {
+            "run": 1,
+            "output": "Meet your new everyday essential: the Urban Commuter Backpack, designed to keep up with busy city life. Made from durable, water-resistant recycled polyester, it protects your belongings while helping reduce your environmental impact.\n\nWith a practical 20-litre capacity, there’s room for everything you need throughout the day. A padded laptop compartment keeps your tech secure, while multiple pockets make it easy to organize chargers, notebooks, keys, and daily essentials. Adjustable straps provide a comfortable, personalized fit—whether you’re cycling to work, commuting by train, or navigating the city on foot.\n\nSmart, durable, and thoughtfully designed, it’s the reliable backpack for every daily commute."
+        },
+        {
+            "run": 2,
+            "output": "Meet your everyday essential: the **Urban Commuter Backpack**, designed to keep up with busy city life. Crafted from durable, water-resistant recycled polyester, it helps protect your belongings while supporting more sustainable choices.\n\nWith a practical **20-litre capacity**, there’s room for everything you need throughout the day. A padded laptop compartment provides added protection for your tech, while multiple pockets keep chargers, notebooks, water bottles, and daily essentials organized and easy to reach. Adjustable shoulder straps ensure a comfortable fit, whether you’re walking, cycling, or navigating the train.\n\nSmart, dependable, and built for the daily commute, this backpack makes getting from A to B simpler."
+        },
+        {
+            "run": 3,
+            "output": "### Urban Commuter Backpack\n\nMove through your day with confidence and comfort. Made from water-resistant recycled polyester, this durable 20-litre backpack keeps your essentials protected while supporting a more sustainable lifestyle.\n\nA padded laptop compartment provides added protection for your device, while multiple pockets keep chargers, notebooks, keys, and everyday essentials organized and easy to reach. Adjustable shoulder straps let you customize the fit for a comfortable commute—whether you’re cycling, walking, or navigating crowded city streets.\n\n**Highlights:**\n- 20-litre everyday capacity  \n- Water-resistant recycled polyester  \n- Padded laptop compartment  \n- Multiple organized storage pockets  \n- Adjustable straps for a comfortable fit"
+        },
+        {
+            "run": 4,
+            "output": "Meet your new everyday essential: the **Urban Commuter Backpack**, designed to keep up with busy city life. Made from durable, water-resistant recycled polyester, it helps protect your belongings while supporting a more sustainable lifestyle.\n\nWith a practical **20-litre capacity**, there’s room for everything you need throughout the day. A padded laptop compartment keeps your device secure, while multiple pockets make it easy to organize chargers, notebooks, keys, and daily essentials. Adjustable shoulder straps let you customize the fit for comfortable carrying from the train platform to the office and beyond.\n\nSmart, durable, and commuter-ready, this backpack is built for wherever your day takes you."
+        },
+        {
+            "run": 5,
+            "output": "Meet your new everyday essential: the **Urban Commuter Backpack**, designed to keep pace with busy city life. Made from durable, water-resistant recycled polyester, it protects your belongings while helping reduce environmental impact.\n\nWith a practical **20-litre capacity**, there’s room for everything you need throughout the day. A padded laptop compartment keeps your device secure, while multiple pockets make it easy to organize chargers, notebooks, keys, and other essentials. Adjustable shoulder straps provide a comfortable, personalized fit for commutes by foot, bike, or public transport.\n\n**Smart, organized, and ready for the daily journey.**"
+        }
+    ],
+    "data_extraction": [
+        {
+            "run": 1,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"Last week\",\n  \"positive_feedback\": \"Excellent sound quality\",\n  \"issue\": \"Left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"Replacement\"\n}"
+        },
+        {
+            "run": 2,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"Last week\",\n  \"positive_feedback\": \"Excellent sound quality\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"Replacement\"\n}"
+        },
+        {
+            "run": 3,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"Last week\",\n  \"positive_feedback\": \"Excellent sound quality\",\n  \"issue\": \"Left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"Replacement\"\n}"
+        },
+        {
+            "run": 4,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_timeframe\": \"Last week\",\n  \"positive_feedback\": \"Excellent sound quality\",\n  \"issue\": \"Left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"Replacement\"\n}"
+        },
+        {
+            "run": 5,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"Last week\",\n  \"positive_feedback\": \"Excellent sound quality\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": true,\n  \"support_contact_time\": \"Yesterday\",\n  \"support_response_received\": false,\n  \"requested_resolution\": \"Replacement\"\n}"
+        }
+    ]
+}

@@ -1,0 +1,238 @@
+{
+    "task": "Data Extraction V3",
+    "model": "gpt-5.6-luna",
+    "number_of_runs_requested": 15,
+    "input": "I bought the TechFlow X200 headphones last week. The sound quality is excellent, but the left earbud stopped charging after three days. I contacted support yesterday and haven't received a reply. I'd like a replacement.",
+    "expected_keys": [
+        "product",
+        "purchase_time",
+        "positive_feedback",
+        "issue",
+        "support_contacted",
+        "support_response",
+        "requested_resolution"
+    ],
+    "runs": [
+        {
+            "run": 1,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}",
+            "json_valid": true,
+            "keys_valid": true,
+            "values_valid": true,
+            "token_usage": {
+                "input_tokens": 423,
+                "output_tokens": 83,
+                "total_tokens": 506
+            }
+        },
+        {
+            "run": 2,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}",
+            "json_valid": true,
+            "keys_valid": true,
+            "values_valid": true,
+            "token_usage": {
+                "input_tokens": 423,
+                "output_tokens": 83,
+                "total_tokens": 506
+            }
+        },
+        {
+            "run": 3,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}",
+            "json_valid": true,
+            "keys_valid": true,
+            "values_valid": true,
+            "token_usage": {
+                "input_tokens": 423,
+                "output_tokens": 83,
+                "total_tokens": 506
+            }
+        },
+        {
+            "run": 4,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}",
+            "json_valid": true,
+            "keys_valid": true,
+            "values_valid": true,
+            "token_usage": {
+                "input_tokens": 423,
+                "output_tokens": 83,
+                "total_tokens": 506
+            }
+        },
+        {
+            "run": 5,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}",
+            "json_valid": true,
+            "keys_valid": true,
+            "values_valid": true,
+            "token_usage": {
+                "input_tokens": 423,
+                "output_tokens": 83,
+                "total_tokens": 506
+            }
+        },
+        {
+            "run": 6,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}",
+            "json_valid": true,
+            "keys_valid": true,
+            "values_valid": true,
+            "token_usage": {
+                "input_tokens": 423,
+                "output_tokens": 83,
+                "total_tokens": 506
+            }
+        },
+        {
+            "run": 7,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}",
+            "json_valid": true,
+            "keys_valid": true,
+            "values_valid": true,
+            "token_usage": {
+                "input_tokens": 423,
+                "output_tokens": 83,
+                "total_tokens": 506
+            }
+        },
+        {
+            "run": 8,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}",
+            "json_valid": true,
+            "keys_valid": true,
+            "values_valid": true,
+            "token_usage": {
+                "input_tokens": 423,
+                "output_tokens": 83,
+                "total_tokens": 506
+            }
+        },
+        {
+            "run": 9,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}",
+            "json_valid": true,
+            "keys_valid": true,
+            "values_valid": true,
+            "token_usage": {
+                "input_tokens": 423,
+                "output_tokens": 83,
+                "total_tokens": 506
+            }
+        },
+        {
+            "run": 10,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}",
+            "json_valid": true,
+            "keys_valid": true,
+            "values_valid": true,
+            "token_usage": {
+                "input_tokens": 423,
+                "output_tokens": 83,
+                "total_tokens": 506
+            }
+        },
+        {
+            "run": 11,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}",
+            "json_valid": true,
+            "keys_valid": true,
+            "values_valid": true,
+            "token_usage": {
+                "input_tokens": 423,
+                "output_tokens": 83,
+                "total_tokens": 506
+            }
+        },
+        {
+            "run": 12,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}",
+            "json_valid": true,
+            "keys_valid": true,
+            "values_valid": true,
+            "token_usage": {
+                "input_tokens": 423,
+                "output_tokens": 83,
+                "total_tokens": 506
+            }
+        },
+        {
+            "run": 13,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}",
+            "json_valid": true,
+            "keys_valid": true,
+            "values_valid": true,
+            "token_usage": {
+                "input_tokens": 423,
+                "output_tokens": 83,
+                "total_tokens": 506
+            }
+        },
+        {
+            "run": 14,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}",
+            "json_valid": true,
+            "keys_valid": true,
+            "values_valid": true,
+            "token_usage": {
+                "input_tokens": 423,
+                "output_tokens": 83,
+                "total_tokens": 506
+            }
+        },
+        {
+            "run": 15,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}",
+            "json_valid": true,
+            "keys_valid": true,
+            "values_valid": true,
+            "token_usage": {
+                "input_tokens": 423,
+                "output_tokens": 83,
+                "total_tokens": 506
+            }
+        }
+    ],
+    "summary": {
+        "completed_runs": 15,
+        "valid_json": "15/15",
+        "correct_keys_and_order": "15/15",
+        "all_string_values": "15/15",
+        "field_consistency": {
+            "product": {
+                "most_common_value_frequency": 15,
+                "consistency_percentage": 100.0
+            },
+            "purchase_time": {
+                "most_common_value_frequency": 15,
+                "consistency_percentage": 100.0
+            },
+            "positive_feedback": {
+                "most_common_value_frequency": 15,
+                "consistency_percentage": 100.0
+            },
+            "issue": {
+                "most_common_value_frequency": 15,
+                "consistency_percentage": 100.0
+            },
+            "support_contacted": {
+                "most_common_value_frequency": 15,
+                "consistency_percentage": 100.0
+            },
+            "support_response": {
+                "most_common_value_frequency": 15,
+                "consistency_percentage": 100.0
+            },
+            "requested_resolution": {
+                "most_common_value_frequency": 15,
+                "consistency_percentage": 100.0
+            }
+        },
+        "token_usage": {
+            "input_tokens": 6345,
+            "output_tokens": 1245,
+            "total_tokens": 7590
+        }
+    }
+}

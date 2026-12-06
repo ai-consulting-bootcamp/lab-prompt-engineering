@@ -1,0 +1,64 @@
+{
+    "data_extraction_v2": [
+        {
+            "run": 1,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, contacted support yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}"
+        },
+        {
+            "run": 2,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, contacted support yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}"
+        },
+        {
+            "run": 3,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, contacted support yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}"
+        },
+        {
+            "run": 4,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"I contacted support yesterday\",\n  \"support_response\": \"I haven't received a reply\",\n  \"requested_resolution\": \"A replacement\"\n}"
+        },
+        {
+            "run": 5,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, contacted support yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}"
+        },
+        {
+            "run": 6,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, contacted support yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}"
+        },
+        {
+            "run": 7,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"yes\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}"
+        },
+        {
+            "run": 8,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, contacted support yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}"
+        },
+        {
+            "run": 9,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, contacted support yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}"
+        },
+        {
+            "run": 10,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, contacted support yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}"
+        },
+        {
+            "run": 11,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, contacted support yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}"
+        },
+        {
+            "run": 12,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, contacted support yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}"
+        },
+        {
+            "run": 13,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, contacted support yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}"
+        },
+        {
+            "run": 14,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, contacted support yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}"
+        },
+        {
+            "run": 15,
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, contacted support yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}"
+        }
+    ]
+}

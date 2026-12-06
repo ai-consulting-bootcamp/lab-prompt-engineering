@@ -1,0 +1,55 @@
+{
+    "experiment": "Step 12 - Task Variations",
+    "model": "gpt-5.6-luna",
+    "tests": [
+        {
+            "task": "Sentiment Analysis V3",
+            "input": "I am extremely disappointed with these headphones. The sound keeps cutting out, the battery lasts less than an hour, and customer support has ignored my three emails.",
+            "expected": "negative",
+            "output": "negative",
+            "token_usage": {
+                "input_tokens": 213,
+                "output_tokens": 5,
+                "total_tokens": 218
+            },
+            "format_pass": true,
+            "classification_pass": true
+        },
+        {
+            "task": "Product Description V3",
+            "input": "\nProduct: Insulated Lunch Bag\nMaterial: Recycled polyester\nCapacity: 8 litres\nFeatures: Insulated lining, adjustable shoulder strap,\nfront pocket\nTarget audience: Office workers\n",
+            "expected": "80-100 words, title, paragraph and 3 bullets",
+            "output": "Insulated Lunch Bag\n\nDesigned for office workers, this lunch bag provides a practical way to carry meals during the workday. Made from recycled polyester, it has an 8-litre capacity and an insulated lining. The adjustable shoulder strap supports convenient carrying, while the front pocket offers additional storage for items. Its straightforward design suits professionals seeking a dedicated lunch bag for office routines.\n\n- Recycled polyester construction\n- 8-litre capacity with insulated lining\n- Adjustable shoulder strap and front pocket",
+            "token_usage": {
+                "input_tokens": 420,
+                "output_tokens": 526,
+                "total_tokens": 946
+            },
+            "word_count": 79,
+            "word_count_pass": false,
+            "bullet_count": 3,
+            "bullet_count_pass": true,
+            "title_present": true
+        },
+        {
+            "task": "Data Extraction V3",
+            "input": "The TechFlow X200 headphones have excellent sound quality, but the volume buttons stopped working after a few days. I am disappointed because I use them every day.",
+            "expected": "7 JSON keys, string values, empty strings for missing facts",
+            "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"\",\n  \"positive_feedback\": \"Excellent sound quality\",\n  \"issue\": \"The volume buttons stopped working after a few days\",\n  \"support_contacted\": \"\",\n  \"support_response\": \"\",\n  \"requested_resolution\": \"\"\n}",
+            "token_usage": {
+                "input_tokens": 296,
+                "output_tokens": 67,
+                "total_tokens": 363
+            },
+            "json_valid": true,
+            "keys_valid": true,
+            "values_valid": true,
+            "missing_information_handled": true
+        }
+    ],
+    "total_token_usage": {
+        "input_tokens": 929,
+        "output_tokens": 598,
+        "total_tokens": 1527
+    }
+}

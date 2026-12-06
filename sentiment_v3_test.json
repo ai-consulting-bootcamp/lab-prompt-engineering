@@ -1,0 +1,12 @@
+{
+    "sentiment_analysis_v3": [
+        {
+            "run": 1,
+            "input": "The sound quality is excellent, but the left earbud stopped charging after three days. I contacted support yesterday and haven't received a reply. I'd like a replacement.",
+            "expected_classification": "negative",
+            "output": "negative",
+            "format_pass": true,
+            "classification_pass": true
+        }
+    ]
+}

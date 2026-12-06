@@ -1,0 +1,9 @@
+{
+    "task": "Data Extraction V3",
+    "model": "gpt-5.6-luna",
+    "input": "I bought the TechFlow X200 headphones last week. The sound quality is excellent, but the left earbud stopped charging after three days. I contacted support yesterday and haven't received a reply. I'd like a replacement.",
+    "output": "{\n  \"product\": \"TechFlow X200 headphones\",\n  \"purchase_time\": \"last week\",\n  \"positive_feedback\": \"The sound quality is excellent\",\n  \"issue\": \"The left earbud stopped charging after three days\",\n  \"support_contacted\": \"Yes, yesterday\",\n  \"support_response\": \"No reply received\",\n  \"requested_resolution\": \"A replacement\"\n}",
+    "json_valid": true,
+    "keys_valid": true,
+    "values_valid": true
+}

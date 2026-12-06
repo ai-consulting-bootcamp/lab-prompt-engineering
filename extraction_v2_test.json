@@ -1,0 +1,8 @@
+{
+    "data_extraction_v2": [
+        {
+            "run": 1,
+            "output": "{\"product\":\"TechFlow X200 headphones\",\"purchase_time\":\"last week\",\"positive_feedback\":\"The sound quality is excellent\",\"issue\":\"The left earbud stopped charging after three days\",\"support_contacted\":\"Yes, contacted support yesterday\",\"support_response\":\"No reply received\",\"requested_resolution\":\"A replacement\"}"
+        }
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "sentiment_analysis_v2": [
+        {
+            "run": 1,
+            "input": "I love this product! It works perfectly and arrived on time.",
+            "output": "positive"
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+version,runs,strict_json_%,fenced_%,lenient_valid_%,consistency_%,accuracy_%,unique
+v1 (plain prompt),15,0.0,0.0,0.0,13.3,0.0,14
+v2 (fields + 'return only JSON'),15,0.0,100.0,100.0,100.0,0.0,1
+v2b (v2 prompt + JSON mode only),15,100.0,0.0,100.0,100.0,0.0,1
+v3 (CoT + enums + JSON mode),15,100.0,0.0,100.0,100.0,100.0,1

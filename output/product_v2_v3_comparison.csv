@@ -1,0 +1,6 @@
+Metric,V2 (%),V3 (%),Improvement (pp)
+Structure Valid,100.0,86.67,-13.33
+Length Valid,86.67,80.0,-6.67
+Heritage Length Valid,60.0,60.0,0.0
+Pass,86.67,66.67,-20.0
+Extended Pass,60.0,40.0,-20.0

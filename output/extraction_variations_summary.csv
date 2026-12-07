@@ -1,0 +1,5 @@
+Variation,Version,JSON Valid,Structure Valid,Missing Data Valid,Overall Sentiment Valid
+Ambiguous Complaint,V2,100.0,100.0,20.0,100.0
+Ambiguous Complaint,V3,100.0,100.0,0.0,100.0
+Detailed Complaint,V2,100.0,100.0,100.0,100.0
+Detailed Complaint,V3,100.0,100.0,100.0,100.0

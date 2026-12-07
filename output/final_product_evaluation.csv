@@ -1,0 +1,16 @@
+Run,Description Words,Heritage Words,Structure Valid,Length Valid,Heritage Length Valid,Pass,Extended Pass
+1,100,32,True,True,True,True,True
+2,98,31,True,False,True,False,False
+3,108,29,True,True,False,True,False
+4,121,33,True,True,True,True,True
+5,97,33,True,False,True,False,False
+6,109,34,True,True,True,True,True
+7,96,33,True,False,True,False,False
+8,108,28,True,True,False,True,False
+9,106,32,True,True,True,True,True
+10,100,25,True,True,False,True,False
+11,99,26,False,False,False,False,False
+12,103,22,True,True,False,True,False
+13,98,24,True,False,False,False,False
+14,107,37,True,True,True,True,True
+15,109,35,True,True,True,True,True

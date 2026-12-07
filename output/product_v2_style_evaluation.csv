@@ -1,0 +1,16 @@
+Run,Generic Phrases Detected,Detected Phrases,No Generic Phrases
+1,2,"epitomizes, harmonious blend",False
+2,2,"unparalleled, harmonious blend",False
+3,2,"epitomizes, harmonious blend",False
+4,1,epitomizes,False
+5,2,"a testament to, perfect fusion",False
+6,1,epitomizes,False
+7,1,seamlessly blends,False
+8,2,"epitomizes, masterful craftsmanship",False
+9,1,epitomizes,False
+10,1,epitomizes,False
+11,3,"epitomizes, a testament to, harmonious blend",False
+12,0,,True
+13,0,,True
+14,3,"epitomizes, a testament to, harmonious blend",False
+15,2,"embodies the essence, harmonious blend",False

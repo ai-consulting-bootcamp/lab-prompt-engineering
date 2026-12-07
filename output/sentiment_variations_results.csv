@@ -1,0 +1,1051 @@
+﻿Task,Version,Variation,Run,Input,Prompt,Expected,Output,Correct,Format Valid,Failure
+Sentiment Analysis,V2,Subtle Positive,1,"The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+Customer message:
+""The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V2,Subtle Positive,2,"The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+Customer message:
+""The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V2,Subtle Positive,3,"The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+Customer message:
+""The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V2,Subtle Positive,4,"The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+Customer message:
+""The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V2,Subtle Positive,5,"The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+Customer message:
+""The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V3,Subtle Positive,1,"The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+
+Classification examples:
+
+Example 1:
+Customer message:
+""The watch is absolutely stunning, and I’ve been waiting
+for it for so long! The customer service was exceptional
+throughout the entire process, from the initial advice
+and purchase to the ordering and delivery.
+A truly premium experience from start to finish.""
+
+Output: Positive
+
+Example 2:
+Customer message:
+""The watch itself is beautiful, but the ordering process
+has been a real disappointment. From poor financing
+services to delivery delays, the overall experience
+fell well short of what I would expect when purchasing
+a premium product.""
+
+Output: Negative
+
+Example 3:
+Customer message:
+""I ordered the watch three weeks ago and received it
+this morning.""
+
+Output: Neutral
+
+Customer message:
+""The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V3,Subtle Positive,2,"The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+
+Classification examples:
+
+Example 1:
+Customer message:
+""The watch is absolutely stunning, and I’ve been waiting
+for it for so long! The customer service was exceptional
+throughout the entire process, from the initial advice
+and purchase to the ordering and delivery.
+A truly premium experience from start to finish.""
+
+Output: Positive
+
+Example 2:
+Customer message:
+""The watch itself is beautiful, but the ordering process
+has been a real disappointment. From poor financing
+services to delivery delays, the overall experience
+fell well short of what I would expect when purchasing
+a premium product.""
+
+Output: Negative
+
+Example 3:
+Customer message:
+""I ordered the watch three weeks ago and received it
+this morning.""
+
+Output: Neutral
+
+Customer message:
+""The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V3,Subtle Positive,3,"The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+
+Classification examples:
+
+Example 1:
+Customer message:
+""The watch is absolutely stunning, and I’ve been waiting
+for it for so long! The customer service was exceptional
+throughout the entire process, from the initial advice
+and purchase to the ordering and delivery.
+A truly premium experience from start to finish.""
+
+Output: Positive
+
+Example 2:
+Customer message:
+""The watch itself is beautiful, but the ordering process
+has been a real disappointment. From poor financing
+services to delivery delays, the overall experience
+fell well short of what I would expect when purchasing
+a premium product.""
+
+Output: Negative
+
+Example 3:
+Customer message:
+""I ordered the watch three weeks ago and received it
+this morning.""
+
+Output: Neutral
+
+Customer message:
+""The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V3,Subtle Positive,4,"The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+
+Classification examples:
+
+Example 1:
+Customer message:
+""The watch is absolutely stunning, and I’ve been waiting
+for it for so long! The customer service was exceptional
+throughout the entire process, from the initial advice
+and purchase to the ordering and delivery.
+A truly premium experience from start to finish.""
+
+Output: Positive
+
+Example 2:
+Customer message:
+""The watch itself is beautiful, but the ordering process
+has been a real disappointment. From poor financing
+services to delivery delays, the overall experience
+fell well short of what I would expect when purchasing
+a premium product.""
+
+Output: Negative
+
+Example 3:
+Customer message:
+""I ordered the watch three weeks ago and received it
+this morning.""
+
+Output: Neutral
+
+Customer message:
+""The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V3,Subtle Positive,5,"The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+
+Classification examples:
+
+Example 1:
+Customer message:
+""The watch is absolutely stunning, and I’ve been waiting
+for it for so long! The customer service was exceptional
+throughout the entire process, from the initial advice
+and purchase to the ordering and delivery.
+A truly premium experience from start to finish.""
+
+Output: Positive
+
+Example 2:
+Customer message:
+""The watch itself is beautiful, but the ordering process
+has been a real disappointment. From poor financing
+services to delivery delays, the overall experience
+fell well short of what I would expect when purchasing
+a premium product.""
+
+Output: Negative
+
+Example 3:
+Customer message:
+""I ordered the watch three weeks ago and received it
+this morning.""
+
+Output: Neutral
+
+Customer message:
+""The watch arrived exactly as described, and I haven’t felt the need to look at other models since. I’ll probably order my next watch from the same retailer.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V2,Sarcastic Negative,1,"Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+Customer message:
+""Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Negative,Negative,True,True,
+Sentiment Analysis,V2,Sarcastic Negative,2,"Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+Customer message:
+""Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Negative,Negative,True,True,
+Sentiment Analysis,V2,Sarcastic Negative,3,"Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+Customer message:
+""Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Negative,Negative,True,True,
+Sentiment Analysis,V2,Sarcastic Negative,4,"Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+Customer message:
+""Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Negative,Negative,True,True,
+Sentiment Analysis,V2,Sarcastic Negative,5,"Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+Customer message:
+""Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Negative,Negative,True,True,
+Sentiment Analysis,V3,Sarcastic Negative,1,"Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+
+Classification examples:
+
+Example 1:
+Customer message:
+""The watch is absolutely stunning, and I’ve been waiting
+for it for so long! The customer service was exceptional
+throughout the entire process, from the initial advice
+and purchase to the ordering and delivery.
+A truly premium experience from start to finish.""
+
+Output: Positive
+
+Example 2:
+Customer message:
+""The watch itself is beautiful, but the ordering process
+has been a real disappointment. From poor financing
+services to delivery delays, the overall experience
+fell well short of what I would expect when purchasing
+a premium product.""
+
+Output: Negative
+
+Example 3:
+Customer message:
+""I ordered the watch three weeks ago and received it
+this morning.""
+
+Output: Neutral
+
+Customer message:
+""Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Negative,Negative,True,True,
+Sentiment Analysis,V3,Sarcastic Negative,2,"Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+
+Classification examples:
+
+Example 1:
+Customer message:
+""The watch is absolutely stunning, and I’ve been waiting
+for it for so long! The customer service was exceptional
+throughout the entire process, from the initial advice
+and purchase to the ordering and delivery.
+A truly premium experience from start to finish.""
+
+Output: Positive
+
+Example 2:
+Customer message:
+""The watch itself is beautiful, but the ordering process
+has been a real disappointment. From poor financing
+services to delivery delays, the overall experience
+fell well short of what I would expect when purchasing
+a premium product.""
+
+Output: Negative
+
+Example 3:
+Customer message:
+""I ordered the watch three weeks ago and received it
+this morning.""
+
+Output: Neutral
+
+Customer message:
+""Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Negative,Negative,True,True,
+Sentiment Analysis,V3,Sarcastic Negative,3,"Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+
+Classification examples:
+
+Example 1:
+Customer message:
+""The watch is absolutely stunning, and I’ve been waiting
+for it for so long! The customer service was exceptional
+throughout the entire process, from the initial advice
+and purchase to the ordering and delivery.
+A truly premium experience from start to finish.""
+
+Output: Positive
+
+Example 2:
+Customer message:
+""The watch itself is beautiful, but the ordering process
+has been a real disappointment. From poor financing
+services to delivery delays, the overall experience
+fell well short of what I would expect when purchasing
+a premium product.""
+
+Output: Negative
+
+Example 3:
+Customer message:
+""I ordered the watch three weeks ago and received it
+this morning.""
+
+Output: Neutral
+
+Customer message:
+""Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Negative,Negative,True,True,
+Sentiment Analysis,V3,Sarcastic Negative,4,"Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+
+Classification examples:
+
+Example 1:
+Customer message:
+""The watch is absolutely stunning, and I’ve been waiting
+for it for so long! The customer service was exceptional
+throughout the entire process, from the initial advice
+and purchase to the ordering and delivery.
+A truly premium experience from start to finish.""
+
+Output: Positive
+
+Example 2:
+Customer message:
+""The watch itself is beautiful, but the ordering process
+has been a real disappointment. From poor financing
+services to delivery delays, the overall experience
+fell well short of what I would expect when purchasing
+a premium product.""
+
+Output: Negative
+
+Example 3:
+Customer message:
+""I ordered the watch three weeks ago and received it
+this morning.""
+
+Output: Neutral
+
+Customer message:
+""Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Negative,Negative,True,True,
+Sentiment Analysis,V3,Sarcastic Negative,5,"Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.","
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+
+Classification examples:
+
+Example 1:
+Customer message:
+""The watch is absolutely stunning, and I’ve been waiting
+for it for so long! The customer service was exceptional
+throughout the entire process, from the initial advice
+and purchase to the ordering and delivery.
+A truly premium experience from start to finish.""
+
+Output: Positive
+
+Example 2:
+Customer message:
+""The watch itself is beautiful, but the ordering process
+has been a real disappointment. From poor financing
+services to delivery delays, the overall experience
+fell well short of what I would expect when purchasing
+a premium product.""
+
+Output: Negative
+
+Example 3:
+Customer message:
+""I ordered the watch three weeks ago and received it
+this morning.""
+
+Output: Neutral
+
+Customer message:
+""Apparently, the estimated delivery date was more of a creative suggestion than an actual commitment. At least the watch arrived eventually.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Negative,Negative,True,True,
+Sentiment Analysis,V2,Ambiguous Feedback,1,I have nothing to complain about.,"
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+Customer message:
+""I have nothing to complain about.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V2,Ambiguous Feedback,2,I have nothing to complain about.,"
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+Customer message:
+""I have nothing to complain about.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V2,Ambiguous Feedback,3,I have nothing to complain about.,"
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+Customer message:
+""I have nothing to complain about.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V2,Ambiguous Feedback,4,I have nothing to complain about.,"
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+Customer message:
+""I have nothing to complain about.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V2,Ambiguous Feedback,5,I have nothing to complain about.,"
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+Customer message:
+""I have nothing to complain about.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V3,Ambiguous Feedback,1,I have nothing to complain about.,"
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+
+Classification examples:
+
+Example 1:
+Customer message:
+""The watch is absolutely stunning, and I’ve been waiting
+for it for so long! The customer service was exceptional
+throughout the entire process, from the initial advice
+and purchase to the ordering and delivery.
+A truly premium experience from start to finish.""
+
+Output: Positive
+
+Example 2:
+Customer message:
+""The watch itself is beautiful, but the ordering process
+has been a real disappointment. From poor financing
+services to delivery delays, the overall experience
+fell well short of what I would expect when purchasing
+a premium product.""
+
+Output: Negative
+
+Example 3:
+Customer message:
+""I ordered the watch three weeks ago and received it
+this morning.""
+
+Output: Neutral
+
+Customer message:
+""I have nothing to complain about.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V3,Ambiguous Feedback,2,I have nothing to complain about.,"
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+
+Classification examples:
+
+Example 1:
+Customer message:
+""The watch is absolutely stunning, and I’ve been waiting
+for it for so long! The customer service was exceptional
+throughout the entire process, from the initial advice
+and purchase to the ordering and delivery.
+A truly premium experience from start to finish.""
+
+Output: Positive
+
+Example 2:
+Customer message:
+""The watch itself is beautiful, but the ordering process
+has been a real disappointment. From poor financing
+services to delivery delays, the overall experience
+fell well short of what I would expect when purchasing
+a premium product.""
+
+Output: Negative
+
+Example 3:
+Customer message:
+""I ordered the watch three weeks ago and received it
+this morning.""
+
+Output: Neutral
+
+Customer message:
+""I have nothing to complain about.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V3,Ambiguous Feedback,3,I have nothing to complain about.,"
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+
+Classification examples:
+
+Example 1:
+Customer message:
+""The watch is absolutely stunning, and I’ve been waiting
+for it for so long! The customer service was exceptional
+throughout the entire process, from the initial advice
+and purchase to the ordering and delivery.
+A truly premium experience from start to finish.""
+
+Output: Positive
+
+Example 2:
+Customer message:
+""The watch itself is beautiful, but the ordering process
+has been a real disappointment. From poor financing
+services to delivery delays, the overall experience
+fell well short of what I would expect when purchasing
+a premium product.""
+
+Output: Negative
+
+Example 3:
+Customer message:
+""I ordered the watch three weeks ago and received it
+this morning.""
+
+Output: Neutral
+
+Customer message:
+""I have nothing to complain about.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V3,Ambiguous Feedback,4,I have nothing to complain about.,"
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+
+Classification examples:
+
+Example 1:
+Customer message:
+""The watch is absolutely stunning, and I’ve been waiting
+for it for so long! The customer service was exceptional
+throughout the entire process, from the initial advice
+and purchase to the ordering and delivery.
+A truly premium experience from start to finish.""
+
+Output: Positive
+
+Example 2:
+Customer message:
+""The watch itself is beautiful, but the ordering process
+has been a real disappointment. From poor financing
+services to delivery delays, the overall experience
+fell well short of what I would expect when purchasing
+a premium product.""
+
+Output: Negative
+
+Example 3:
+Customer message:
+""I ordered the watch three weeks ago and received it
+this morning.""
+
+Output: Neutral
+
+Customer message:
+""I have nothing to complain about.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,
+Sentiment Analysis,V3,Ambiguous Feedback,5,I have nothing to complain about.,"
+Classify the overall sentiment of the following customer
+message from a customer service perspective.
+
+Classification rules:
+- Positive: The customer expresses satisfaction without complaints.
+- Negative: The customer expresses dissatisfaction or identifies
+  a problem that requires attention.
+- Neutral: The customer expresses neither satisfaction nor
+  dissatisfaction.
+
+If the feedback contains both positive comments and an
+actionable complaint, classify it as Negative.
+
+
+Classification examples:
+
+Example 1:
+Customer message:
+""The watch is absolutely stunning, and I’ve been waiting
+for it for so long! The customer service was exceptional
+throughout the entire process, from the initial advice
+and purchase to the ordering and delivery.
+A truly premium experience from start to finish.""
+
+Output: Positive
+
+Example 2:
+Customer message:
+""The watch itself is beautiful, but the ordering process
+has been a real disappointment. From poor financing
+services to delivery delays, the overall experience
+fell well short of what I would expect when purchasing
+a premium product.""
+
+Output: Negative
+
+Example 3:
+Customer message:
+""I ordered the watch three weeks ago and received it
+this morning.""
+
+Output: Neutral
+
+Customer message:
+""I have nothing to complain about.""
+
+Return exactly one word: Positive, Negative or Neutral.
+Do not include explanations, punctuation or additional text.
+",Positive,Positive,True,True,

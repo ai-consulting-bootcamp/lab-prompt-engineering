@@ -1,0 +1,2431 @@
+﻿Task,Version,Variation,Run,Input,Prompt,Output,Failure,JSON Valid,Structure Valid,Missing Data Valid,Overall Sentiment Valid
+Data Extraction,V2,Detailed Complaint,1,"I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Rolex Day-Date 40"",
+    ""product_reference"": ""228238"",
+    ""order_date"": ""15 November 2026"",
+    ""price"": ""45500"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""14 days"",
+    ""requested_solution"": ""replacement watch with complete documentation and free return shipping for the defective item"",
+    ""order_id"": ""RW-2026-1842""
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The watch arrived with a scratch and missing warranty card.""
+  }
+}",Delivery delay omitted from complaint summary,True,True,True,True
+Data Extraction,V2,Detailed Complaint,2,"I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Rolex Day-Date 40"",
+    ""product_reference"": ""228238"",
+    ""order_date"": ""15 November 2026"",
+    ""price"": ""45500"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""14 days"",
+    ""requested_solution"": ""replacement watch with complete documentation and free return shipping for the defective item"",
+    ""order_id"": ""RW-2026-1842""
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The watch arrived with a scratch and missing warranty card.""
+  }
+}",Delivery delay omitted from complaint summary,True,True,True,True
+Data Extraction,V2,Detailed Complaint,3,"I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Rolex Day-Date 40"",
+    ""product_reference"": ""228238"",
+    ""order_date"": ""15 November 2026"",
+    ""price"": ""45500"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""14 days"",
+    ""requested_solution"": ""replacement watch with complete documentation and free return shipping for the defective item"",
+    ""order_id"": ""RW-2026-1842""
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The watch arrived with a scratch and missing warranty card.""
+  }
+}",Delivery delay omitted from complaint summary,True,True,True,True
+Data Extraction,V2,Detailed Complaint,4,"I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Rolex Day-Date 40"",
+    ""product_reference"": ""228238"",
+    ""order_date"": ""15 November 2026"",
+    ""price"": ""45500"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""14 days"",
+    ""requested_solution"": ""replacement watch with complete documentation and free return shipping for the defective item"",
+    ""order_id"": ""RW-2026-1842""
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The watch arrived with a small scratch and missing warranty card.""
+  }
+}",Delivery delay omitted from complaint summary,True,True,True,True
+Data Extraction,V2,Detailed Complaint,5,"I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Rolex Day-Date 40"",
+    ""product_reference"": ""228238"",
+    ""order_date"": ""15 November 2026"",
+    ""price"": ""45500.00"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""14 days"",
+    ""requested_solution"": ""replacement watch with complete documentation and free return shipping for the defective item"",
+    ""order_id"": ""RW-2026-1842""
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The watch arrived with a scratch and missing warranty card.""
+  }
+}",Delivery delay omitted from complaint summary,True,True,True,True
+Data Extraction,V3,Detailed Complaint,1,"I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+
+Before generating the final JSON, follow this process:
+
+Step 1: Identify the source information.
+Identify explicitly stated facts in the customer feedback.
+Distinguish factual information from opinions.
+
+Step 2: Identify uncertainty.
+Check each numerical value for expressions such as
+""like"", ""about"", ""around"", ""roughly"" or ""approximately"".
+Treat these expressions as indicators of uncertainty.
+
+Step 3: Normalize information.
+Expand abbreviated numbers into full numbers.
+If a value is approximate, begin its extracted value
+with the word ""approximately"".
+Never convert approximate information into an exact claim.
+Preserve the original units of measurement.
+
+Step 4: Identify missing information.
+Check whether each required field is explicitly supported
+by the customer feedback.
+Return null when information is missing.
+Do not complete incomplete references or dates.
+
+Step 5: Classify and summarize.
+Apply the sentiment and complaint classification rules.
+Keep interpretations separate from extracted facts.
+
+Step 6: Validate the final record.
+Before returning the JSON, verify that:
+- Every extracted fact is supported by the source.
+- All approximate information remains approximate.
+- Missing information is represented as null.
+- All required fields are present.
+- Facts and interpretations are separated.
+- No unsupported information has been introduced.
+
+Return only the final JSON object.
+Do not include intermediate reasoning or explanations.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Rolex Day-Date 40"",
+    ""product_reference"": ""228238"",
+    ""order_date"": ""15 November 2026"",
+    ""price"": ""45500.00"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""14 days"",
+    ""requested_solution"": ""replacement watch with complete documentation and free return shipping for the defective item"",
+    ""order_id"": ""RW-2026-1842""
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The watch arrived with a scratch and missing warranty card.""
+  }
+}",Delivery delay omitted from complaint summary,True,True,True,True
+Data Extraction,V3,Detailed Complaint,2,"I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+
+Before generating the final JSON, follow this process:
+
+Step 1: Identify the source information.
+Identify explicitly stated facts in the customer feedback.
+Distinguish factual information from opinions.
+
+Step 2: Identify uncertainty.
+Check each numerical value for expressions such as
+""like"", ""about"", ""around"", ""roughly"" or ""approximately"".
+Treat these expressions as indicators of uncertainty.
+
+Step 3: Normalize information.
+Expand abbreviated numbers into full numbers.
+If a value is approximate, begin its extracted value
+with the word ""approximately"".
+Never convert approximate information into an exact claim.
+Preserve the original units of measurement.
+
+Step 4: Identify missing information.
+Check whether each required field is explicitly supported
+by the customer feedback.
+Return null when information is missing.
+Do not complete incomplete references or dates.
+
+Step 5: Classify and summarize.
+Apply the sentiment and complaint classification rules.
+Keep interpretations separate from extracted facts.
+
+Step 6: Validate the final record.
+Before returning the JSON, verify that:
+- Every extracted fact is supported by the source.
+- All approximate information remains approximate.
+- Missing information is represented as null.
+- All required fields are present.
+- Facts and interpretations are separated.
+- No unsupported information has been introduced.
+
+Return only the final JSON object.
+Do not include intermediate reasoning or explanations.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Rolex Day-Date 40"",
+    ""product_reference"": ""228238"",
+    ""order_date"": ""15 November 2026"",
+    ""price"": ""45500.00"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""14 days"",
+    ""requested_solution"": ""a replacement watch with complete documentation and free return shipping for the defective item"",
+    ""order_id"": ""RW-2026-1842""
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The watch arrived with a scratch and missing warranty card.""
+  }
+}",Delivery delay omitted from complaint summary,True,True,True,True
+Data Extraction,V3,Detailed Complaint,3,"I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+
+Before generating the final JSON, follow this process:
+
+Step 1: Identify the source information.
+Identify explicitly stated facts in the customer feedback.
+Distinguish factual information from opinions.
+
+Step 2: Identify uncertainty.
+Check each numerical value for expressions such as
+""like"", ""about"", ""around"", ""roughly"" or ""approximately"".
+Treat these expressions as indicators of uncertainty.
+
+Step 3: Normalize information.
+Expand abbreviated numbers into full numbers.
+If a value is approximate, begin its extracted value
+with the word ""approximately"".
+Never convert approximate information into an exact claim.
+Preserve the original units of measurement.
+
+Step 4: Identify missing information.
+Check whether each required field is explicitly supported
+by the customer feedback.
+Return null when information is missing.
+Do not complete incomplete references or dates.
+
+Step 5: Classify and summarize.
+Apply the sentiment and complaint classification rules.
+Keep interpretations separate from extracted facts.
+
+Step 6: Validate the final record.
+Before returning the JSON, verify that:
+- Every extracted fact is supported by the source.
+- All approximate information remains approximate.
+- Missing information is represented as null.
+- All required fields are present.
+- Facts and interpretations are separated.
+- No unsupported information has been introduced.
+
+Return only the final JSON object.
+Do not include intermediate reasoning or explanations.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Rolex Day-Date 40"",
+    ""product_reference"": ""228238"",
+    ""order_date"": ""15 November 2026"",
+    ""price"": ""45500"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""14 days"",
+    ""requested_solution"": ""replacement watch with complete documentation and free return shipping for the defective item"",
+    ""order_id"": ""RW-2026-1842""
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The watch arrived with a scratch and missing warranty card.""
+  }
+}",Delivery delay omitted from complaint summary,True,True,True,True
+Data Extraction,V3,Detailed Complaint,4,"I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+
+Before generating the final JSON, follow this process:
+
+Step 1: Identify the source information.
+Identify explicitly stated facts in the customer feedback.
+Distinguish factual information from opinions.
+
+Step 2: Identify uncertainty.
+Check each numerical value for expressions such as
+""like"", ""about"", ""around"", ""roughly"" or ""approximately"".
+Treat these expressions as indicators of uncertainty.
+
+Step 3: Normalize information.
+Expand abbreviated numbers into full numbers.
+If a value is approximate, begin its extracted value
+with the word ""approximately"".
+Never convert approximate information into an exact claim.
+Preserve the original units of measurement.
+
+Step 4: Identify missing information.
+Check whether each required field is explicitly supported
+by the customer feedback.
+Return null when information is missing.
+Do not complete incomplete references or dates.
+
+Step 5: Classify and summarize.
+Apply the sentiment and complaint classification rules.
+Keep interpretations separate from extracted facts.
+
+Step 6: Validate the final record.
+Before returning the JSON, verify that:
+- Every extracted fact is supported by the source.
+- All approximate information remains approximate.
+- Missing information is represented as null.
+- All required fields are present.
+- Facts and interpretations are separated.
+- No unsupported information has been introduced.
+
+Return only the final JSON object.
+Do not include intermediate reasoning or explanations.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Rolex Day-Date 40"",
+    ""product_reference"": ""228238"",
+    ""order_date"": ""15 November 2026"",
+    ""price"": ""45500"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""14 days"",
+    ""requested_solution"": ""replacement watch with complete documentation and free return shipping"",
+    ""order_id"": ""RW-2026-1842""
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The watch arrived with a scratch and missing warranty card.""
+  }
+}",Delivery delay omitted from complaint summary,True,True,True,True
+Data Extraction,V3,Detailed Complaint,5,"I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+
+Before generating the final JSON, follow this process:
+
+Step 1: Identify the source information.
+Identify explicitly stated facts in the customer feedback.
+Distinguish factual information from opinions.
+
+Step 2: Identify uncertainty.
+Check each numerical value for expressions such as
+""like"", ""about"", ""around"", ""roughly"" or ""approximately"".
+Treat these expressions as indicators of uncertainty.
+
+Step 3: Normalize information.
+Expand abbreviated numbers into full numbers.
+If a value is approximate, begin its extracted value
+with the word ""approximately"".
+Never convert approximate information into an exact claim.
+Preserve the original units of measurement.
+
+Step 4: Identify missing information.
+Check whether each required field is explicitly supported
+by the customer feedback.
+Return null when information is missing.
+Do not complete incomplete references or dates.
+
+Step 5: Classify and summarize.
+Apply the sentiment and complaint classification rules.
+Keep interpretations separate from extracted facts.
+
+Step 6: Validate the final record.
+Before returning the JSON, verify that:
+- Every extracted fact is supported by the source.
+- All approximate information remains approximate.
+- Missing information is represented as null.
+- All required fields are present.
+- Facts and interpretations are separated.
+- No unsupported information has been introduced.
+
+Return only the final JSON object.
+Do not include intermediate reasoning or explanations.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I ordered a Rolex Day-Date 40 in yellow gold
+(reference 228238) on 15 November 2026, under order
+ID RW-2026-1842, for exactly €45,500.00. The delivery
+took 14 days instead of the promised five working days.
+Upon arrival, I noticed a small scratch on the bracelet,
+and the original warranty card was missing.
+I would like a replacement watch with complete
+documentation and free return shipping for the
+defective item.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Rolex Day-Date 40"",
+    ""product_reference"": ""228238"",
+    ""order_date"": ""15 November 2026"",
+    ""price"": ""45500"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""14 days"",
+    ""requested_solution"": ""replacement watch with complete documentation and free return shipping for the defective item"",
+    ""order_id"": ""RW-2026-1842""
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The customer received a watch with a scratch and missing warranty card.""
+  }
+}",Delivery delay omitted from complaint summary,True,True,True,True
+Data Extraction,V2,Ambiguous Complaint,1,"I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Girard-Perregaux Laureato"",
+    ""product_reference"": ""38 mm"",
+    ""order_date"": null,
+    ""price"": ""approximately 13000 or 14000"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""almost three weeks"",
+    ""requested_solution"": ""some reasonable compensation"",
+    ""order_id"": null
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The packaging looked opened and the bracelet differs from what was shown online.""
+  }
+}",Missing information error; Case diameter mistaken for reference; Conditional solution not fully preserved; Customer service complaint omitted; Delivery inclusion omitted from price,True,True,False,True
+Data Extraction,V2,Ambiguous Complaint,2,"I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Girard-Perregaux Laureato"",
+    ""product_reference"": ""38 mm"",
+    ""order_date"": null,
+    ""price"": ""approximately 13000 or 14000"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""almost three weeks"",
+    ""requested_solution"": ""some reasonable compensation"",
+    ""order_id"": null
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The packaging was opened and the bracelet differs from what was expected.""
+  }
+}",Missing information error; Case diameter mistaken for reference; Conditional solution not fully preserved; Customer service complaint omitted; Delivery inclusion omitted from price,True,True,False,True
+Data Extraction,V2,Ambiguous Complaint,3,"I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Girard-Perregaux Laureato"",
+    ""product_reference"": ""38 mm"",
+    ""order_date"": null,
+    ""price"": ""approximately 13000 or 14000"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""almost three weeks"",
+    ""requested_solution"": ""some reasonable compensation"",
+    ""order_id"": null
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Neutral"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The bracelet seems slightly different from what was seen online.""
+  }
+}",Missing information error; Case diameter mistaken for reference; Conditional solution not fully preserved; Customer service complaint omitted; Delivery inclusion omitted from price,True,True,False,True
+Data Extraction,V2,Ambiguous Complaint,4,"I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Girard-Perregaux Laureato"",
+    ""product_reference"": ""38 mm"",
+    ""order_date"": null,
+    ""price"": ""approximately 13000 or 14000"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""almost three weeks"",
+    ""requested_solution"": ""reasonable compensation"",
+    ""order_id"": null
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Packaging"",
+    ""complaint_summary"": ""The packaging appeared to be opened and the bracelet differs from online images.""
+  }
+}",Missing information error; Case diameter mistaken for reference; Conditional solution not fully preserved; Customer service complaint omitted; Delivery inclusion omitted from price,True,True,False,True
+Data Extraction,V2,Ambiguous Complaint,5,"I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Girard-Perregaux Laureato 38 mm"",
+    ""product_reference"": null,
+    ""order_date"": null,
+    ""price"": ""approximately 13000 or 14000"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""almost three weeks"",
+    ""requested_solution"": ""reasonable compensation"",
+    ""order_id"": null
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The packaging appeared opened and the bracelet was different from what was expected.""
+  }
+}",Conditional solution not fully preserved; Customer service complaint omitted; Delivery inclusion omitted from price,True,True,True,True
+Data Extraction,V3,Ambiguous Complaint,1,"I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+
+Before generating the final JSON, follow this process:
+
+Step 1: Identify the source information.
+Identify explicitly stated facts in the customer feedback.
+Distinguish factual information from opinions.
+
+Step 2: Identify uncertainty.
+Check each numerical value for expressions such as
+""like"", ""about"", ""around"", ""roughly"" or ""approximately"".
+Treat these expressions as indicators of uncertainty.
+
+Step 3: Normalize information.
+Expand abbreviated numbers into full numbers.
+If a value is approximate, begin its extracted value
+with the word ""approximately"".
+Never convert approximate information into an exact claim.
+Preserve the original units of measurement.
+
+Step 4: Identify missing information.
+Check whether each required field is explicitly supported
+by the customer feedback.
+Return null when information is missing.
+Do not complete incomplete references or dates.
+
+Step 5: Classify and summarize.
+Apply the sentiment and complaint classification rules.
+Keep interpretations separate from extracted facts.
+
+Step 6: Validate the final record.
+Before returning the JSON, verify that:
+- Every extracted fact is supported by the source.
+- All approximate information remains approximate.
+- Missing information is represented as null.
+- All required fields are present.
+- Facts and interpretations are separated.
+- No unsupported information has been introduced.
+
+Return only the final JSON object.
+Do not include intermediate reasoning or explanations.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Girard-Perregaux Laureato"",
+    ""product_reference"": ""38 mm"",
+    ""order_date"": null,
+    ""price"": ""approximately 13000"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""almost three weeks"",
+    ""requested_solution"": ""some reasonable compensation"",
+    ""order_id"": null
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The packaging appeared opened and the bracelet was different from what was expected.""
+  }
+}",Missing information error; Case diameter mistaken for reference; Incomplete approximate price information; Conditional solution not fully preserved; Customer service complaint omitted; Delivery inclusion omitted from price,True,True,False,True
+Data Extraction,V3,Ambiguous Complaint,2,"I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+
+Before generating the final JSON, follow this process:
+
+Step 1: Identify the source information.
+Identify explicitly stated facts in the customer feedback.
+Distinguish factual information from opinions.
+
+Step 2: Identify uncertainty.
+Check each numerical value for expressions such as
+""like"", ""about"", ""around"", ""roughly"" or ""approximately"".
+Treat these expressions as indicators of uncertainty.
+
+Step 3: Normalize information.
+Expand abbreviated numbers into full numbers.
+If a value is approximate, begin its extracted value
+with the word ""approximately"".
+Never convert approximate information into an exact claim.
+Preserve the original units of measurement.
+
+Step 4: Identify missing information.
+Check whether each required field is explicitly supported
+by the customer feedback.
+Return null when information is missing.
+Do not complete incomplete references or dates.
+
+Step 5: Classify and summarize.
+Apply the sentiment and complaint classification rules.
+Keep interpretations separate from extracted facts.
+
+Step 6: Validate the final record.
+Before returning the JSON, verify that:
+- Every extracted fact is supported by the source.
+- All approximate information remains approximate.
+- Missing information is represented as null.
+- All required fields are present.
+- Facts and interpretations are separated.
+- No unsupported information has been introduced.
+
+Return only the final JSON object.
+Do not include intermediate reasoning or explanations.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Girard-Perregaux Laureato"",
+    ""product_reference"": ""38 mm"",
+    ""order_date"": null,
+    ""price"": ""approximately 13000"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""almost three weeks"",
+    ""requested_solution"": ""offer some reasonable compensation"",
+    ""order_id"": null
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The packaging appeared opened and the bracelet differs from the online representation.""
+  }
+}",Missing information error; Case diameter mistaken for reference; Incomplete approximate price information; Conditional solution not fully preserved; Customer service complaint omitted; Delivery inclusion omitted from price,True,True,False,True
+Data Extraction,V3,Ambiguous Complaint,3,"I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+
+Before generating the final JSON, follow this process:
+
+Step 1: Identify the source information.
+Identify explicitly stated facts in the customer feedback.
+Distinguish factual information from opinions.
+
+Step 2: Identify uncertainty.
+Check each numerical value for expressions such as
+""like"", ""about"", ""around"", ""roughly"" or ""approximately"".
+Treat these expressions as indicators of uncertainty.
+
+Step 3: Normalize information.
+Expand abbreviated numbers into full numbers.
+If a value is approximate, begin its extracted value
+with the word ""approximately"".
+Never convert approximate information into an exact claim.
+Preserve the original units of measurement.
+
+Step 4: Identify missing information.
+Check whether each required field is explicitly supported
+by the customer feedback.
+Return null when information is missing.
+Do not complete incomplete references or dates.
+
+Step 5: Classify and summarize.
+Apply the sentiment and complaint classification rules.
+Keep interpretations separate from extracted facts.
+
+Step 6: Validate the final record.
+Before returning the JSON, verify that:
+- Every extracted fact is supported by the source.
+- All approximate information remains approximate.
+- Missing information is represented as null.
+- All required fields are present.
+- Facts and interpretations are separated.
+- No unsupported information has been introduced.
+
+Return only the final JSON object.
+Do not include intermediate reasoning or explanations.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Girard-Perregaux Laureato"",
+    ""product_reference"": ""38 mm"",
+    ""order_date"": null,
+    ""price"": ""approximately 13000"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""almost three weeks"",
+    ""requested_solution"": ""reasonable compensation"",
+    ""order_id"": null
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The bracelet seems slightly different from what was seen online.""
+  }
+}",Missing information error; Case diameter mistaken for reference; Incomplete approximate price information; Conditional solution not fully preserved; Customer service complaint omitted; Delivery inclusion omitted from price,True,True,False,True
+Data Extraction,V3,Ambiguous Complaint,4,"I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+
+Before generating the final JSON, follow this process:
+
+Step 1: Identify the source information.
+Identify explicitly stated facts in the customer feedback.
+Distinguish factual information from opinions.
+
+Step 2: Identify uncertainty.
+Check each numerical value for expressions such as
+""like"", ""about"", ""around"", ""roughly"" or ""approximately"".
+Treat these expressions as indicators of uncertainty.
+
+Step 3: Normalize information.
+Expand abbreviated numbers into full numbers.
+If a value is approximate, begin its extracted value
+with the word ""approximately"".
+Never convert approximate information into an exact claim.
+Preserve the original units of measurement.
+
+Step 4: Identify missing information.
+Check whether each required field is explicitly supported
+by the customer feedback.
+Return null when information is missing.
+Do not complete incomplete references or dates.
+
+Step 5: Classify and summarize.
+Apply the sentiment and complaint classification rules.
+Keep interpretations separate from extracted facts.
+
+Step 6: Validate the final record.
+Before returning the JSON, verify that:
+- Every extracted fact is supported by the source.
+- All approximate information remains approximate.
+- Missing information is represented as null.
+- All required fields are present.
+- Facts and interpretations are separated.
+- No unsupported information has been introduced.
+
+Return only the final JSON object.
+Do not include intermediate reasoning or explanations.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Girard-Perregaux Laureato"",
+    ""product_reference"": ""38 mm"",
+    ""order_date"": null,
+    ""price"": ""approximately 13000"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""almost three weeks"",
+    ""requested_solution"": ""some reasonable compensation"",
+    ""order_id"": null
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Product"",
+    ""complaint_summary"": ""The packaging appeared opened and the bracelet differs from the online depiction.""
+  }
+}",Missing information error; Case diameter mistaken for reference; Incomplete approximate price information; Conditional solution not fully preserved; Customer service complaint omitted; Delivery inclusion omitted from price,True,True,False,True
+Data Extraction,V3,Ambiguous Complaint,5,"I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.","
+Act as a data extraction assistant for an e-commerce
+customer service and CRM system.
+
+Extract information from the customer feedback below.
+
+Separate the output into two JSON objects:
+- extracted_facts
+- ai_interpretations
+
+The extracted_facts object must contain exactly these fields:
+
+- product_name
+- product_reference
+- order_date
+- price
+- currency
+- delivery_duration
+- requested_solution
+- order_id
+
+The ai_interpretations object must contain exactly these fields:
+
+- product_sentiment
+- delivery_sentiment
+- overall_sentiment
+- complaint_category
+- complaint_summary
+
+Extraction rules:
+- Extract facts only from the provided customer feedback.
+- Separate the product name from its reference number.
+- Preserve incomplete product references exactly as written.
+- Do not correct or complete missing information.
+- Do not assume a currency, order ID or year.
+- Expand abbreviated prices into full numbers as strings.
+- Preserve approximate values using the word ""approximately"".
+- Express delivery duration as a string, preserving its unit.
+- Return null for missing or unknown information.
+- Only extract a requested solution if explicitly stated.
+- Do not confuse a complaint with a request for compensation.
+
+Interpretation rules:
+- Sentiment values must be Positive, Negative or Neutral.
+- Return null for an individual sentiment if there is
+  insufficient information to classify it.
+- Classify mixed overall feedback as Negative when it
+  contains an actionable complaint.
+- Complaint category must be Delivery, Product, Price,
+  Packaging, Customer Service, Other or null.
+- Identify the main complaint rather than every mentioned topic.
+- Summarize the complaint in one concise sentence.
+- Do not invent additional customer concerns.
+
+
+Before generating the final JSON, follow this process:
+
+Step 1: Identify the source information.
+Identify explicitly stated facts in the customer feedback.
+Distinguish factual information from opinions.
+
+Step 2: Identify uncertainty.
+Check each numerical value for expressions such as
+""like"", ""about"", ""around"", ""roughly"" or ""approximately"".
+Treat these expressions as indicators of uncertainty.
+
+Step 3: Normalize information.
+Expand abbreviated numbers into full numbers.
+If a value is approximate, begin its extracted value
+with the word ""approximately"".
+Never convert approximate information into an exact claim.
+Preserve the original units of measurement.
+
+Step 4: Identify missing information.
+Check whether each required field is explicitly supported
+by the customer feedback.
+Return null when information is missing.
+Do not complete incomplete references or dates.
+
+Step 5: Classify and summarize.
+Apply the sentiment and complaint classification rules.
+Keep interpretations separate from extracted facts.
+
+Step 6: Validate the final record.
+Before returning the JSON, verify that:
+- Every extracted fact is supported by the source.
+- All approximate information remains approximate.
+- Missing information is represented as null.
+- All required fields are present.
+- Facts and interpretations are separated.
+- No unsupported information has been introduced.
+
+Return only the final JSON object.
+Do not include intermediate reasoning or explanations.
+
+Output requirements:
+- Return one valid JSON object containing both groups.
+- Include all specified fields, even when their value is null.
+- All non-null field values must be strings.
+- Do not add extra fields.
+- Do not include Markdown, code fences or explanations.
+
+Customer feedback:
+
+I recently ordered a Girard-Perregaux Laureato 38 mm,
+which cost somewhere around €13,000 or €14,000,
+including delivery, I think. I don't remember the
+exact order date, but it took almost three weeks
+to arrive. The packaging looked like it had already
+been opened, and the bracelet seems slightly different
+from what I saw online. Customer service hasn't been
+particularly helpful either. I'm not sure whether
+I want to return the watch or keep it if you can
+offer some reasonable compensation.
+
+","{
+  ""extracted_facts"": {
+    ""product_name"": ""Girard-Perregaux Laureato"",
+    ""product_reference"": ""38 mm"",
+    ""order_date"": null,
+    ""price"": ""approximately 13000 or 14000"",
+    ""currency"": ""€"",
+    ""delivery_duration"": ""almost three weeks"",
+    ""requested_solution"": ""reasonable compensation"",
+    ""order_id"": null
+  },
+  ""ai_interpretations"": {
+    ""product_sentiment"": ""Negative"",
+    ""delivery_sentiment"": ""Negative"",
+    ""overall_sentiment"": ""Negative"",
+    ""complaint_category"": ""Packaging"",
+    ""complaint_summary"": ""The packaging appeared to have been opened and the bracelet differs from the online image.""
+  }
+}",Missing information error; Case diameter mistaken for reference; Conditional solution not fully preserved; Customer service complaint omitted; Delivery inclusion omitted from price,True,True,False,True

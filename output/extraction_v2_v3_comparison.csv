@@ -1,0 +1,9 @@
+Field,V2 Accuracy (%),V3 Accuracy (%),Improvement (pp)
+product_name,100.0,100.0,0.0
+product_reference,100.0,100.0,0.0
+order_date,100.0,100.0,0.0
+price,0.0,0.0,0.0
+currency,100.0,100.0,0.0
+delivery_duration,20.0,100.0,80.0
+requested_solution,100.0,100.0,0.0
+order_id,100.0,100.0,0.0

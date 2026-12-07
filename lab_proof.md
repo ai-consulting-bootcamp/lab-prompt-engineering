@@ -169,13 +169,101 @@ Result: the single test returned a valid JSON object with the right values. In t
 
 ![Step 8, part 3: extraction v1 against v2](proof_images/step8_part3.png)
 
-Run: Steps 9 to 11 (v3 prompts: few-shot, Chain-of-Thought, structure). (What I changed.)
+Run: Step 9 code cells in `prompt_engineering_lab.ipynb`. I added few-shot examples to the sentiment prompt as `sentiment_prompt_v3`. It keeps the v2 instruction (one of positive, negative, neutral, one lowercase word only) and adds 3 examples in the format `Message: "..."` and `Sentiment: label`, one for each label: positive ("Great quality, and the support team fixed my problem in minutes!"), negative ("The package arrived two weeks late and nobody answered my emails.") and neutral ("The mouse works. It arrived on Tuesday."). The prompt ends with the same test message as in v1 and v2, which is not one of the examples. I tested it once and then ran it 15 times with `run_n(sentiment_prompt_v3, 15)` (`gpt-4o-mini`, `temperature=0.7`, 16 API calls, 0 errors, a few cents at most). I added the runs to the `results` table as `version = "v3"` and saved them in [outputs/results_v3.csv](outputs/results_v3.csv). The function `sentiment_failures` marks a "wrong format" (anything other than the bare lowercase label) and a "wrong answer" (anything other than `positive`). I measured v1, v2 and v3 with the same rules.
 
-Result: (Consistency of v3 against v1 and v2.)
+Result: the single test returned `positive`, and in the 15 runs all 15 answers are `positive`.
 
-Run: Step 12 (task variations). (Which variations.)
+| Version | Unique answers (15 runs) | Consistency | Pass rate (bare label, right answer) | Failures |
+|---|---|---|---|---|
+| Sentiment v1 | 9 | 20.0% | 0.0% | wrong format 15, wrong answer 15 |
+| Sentiment v2 | 1 | 100.0% | 100.0% | none |
+| Sentiment v3 | 1 | 100.0% | 100.0% | none |
 
-Result: (What works, what needs tuning.)
+- v3 reaches 100.0% consistency, far above v1 (20.0%) and above the 80% target, but it is not better than v2: both are at 100% on this message, so the few-shot examples brought no measurable gain here. v2 had already reached the maximum.
+- The "wrong answer" count of 15 for v1 comes from my rule, which compares the whole text with the word `positive`. The v1 answers mean "positive", but they are sentences, so they do not match. It shows that v1 gave no usable label.
+- One clearly positive message is the easiest case, so this test cannot show whether the examples help. They should matter more for hard messages (negative, neutral, mixed, sarcastic), which I test in Step 12.
+
+![Step 9, part 1: few-shot prompt and one test](proof_images/step9_part1.png)
+
+![Step 9, part 2: failure rules and 15 runs added to the results table](proof_images/step9_part2.png)
+
+![Step 9, part 3: sentiment v1, v2 and v3](proof_images/step9_part3.png)
+
+Run: Step 10 code cells in `prompt_engineering_lab.ipynb`. The original feedback text was too easy for Chain-of-Thought (CoT), because v2 already had 100% on it, so I wrote a harder text, `HARD_FEEDBACK`, with two orders: a keyboard (#12345, March 15th) and a mouse (#67890, March 18th). The delivery and packaging facts belong to different orders (the keyboard arrived fast and its box was fine, the mouse took almost three weeks and its box was crushed). I compared two prompts that use the same output structure (a JSON object with an `orders` list and the fields `order_number`, `order_date`, `delivery`, `packaging`): `extraction_prompt_hard_v2` (the v2 approach, no reasoning) and `extraction_prompt_v3` (CoT: the model lists the orders, quotes the words about delivery and packaging for each order, decides the values, and writes the final answer on a last line that starts with `FINAL JSON:`). I tested both once and then ran each 15 times with `run_n(prompt, 15)` (`gpt-4o-mini`, `temperature=0.7`, 32 API calls, 0 errors, a few cents at most). I added the runs to the `results` table under the task `extraction_hard` and saved them in [outputs/results_v2.csv](outputs/results_v2.csv) and [outputs/results_v3.csv](outputs/results_v3.csv). The function `hard_failures` parses the answer (for CoT only the part after `FINAL JSON:`) and compares it with the right answer.
+
+Result: in the test, the CoT reasoning has 3 numbered steps. It lists both orders with their dates, quotes the words about delivery and packaging for each order, and then decides the values. The final JSON of both prompts is the right answer.
+
+| Prompt | Unique answers (15 runs) | Consistency | Pass rate (valid JSON, right values) | Failures |
+|---|---|---|---|---|
+| Hard text, v2 style (no reasoning) | 1 | 100.0% | 100.0% | none |
+| Hard text, v3 Chain-of-Thought | 1 | 100.0% | 100.0% | none |
+
+- CoT reaches 100.0%, but so does the prompt without reasoning, so I found no gain from Chain-of-Thought on this text. Both give the same correct JSON in all 15 runs, so `gpt-4o-mini` matches each fact to the right order even without reasoning.
+- CoT makes the answer much longer: the 15 CoT answers are 15 different texts of 86 to 136 words (the reasoning wording changes, the final JSON does not), while the v2 style answers are 15 identical one-line texts. This means more tokens, more time and more cost, and an extra `FINAL JSON:` parsing step.
+- Limits: one text, one model, 15 runs. CoT may help with a harder text (a missing date, a vague phrase, three orders with mixed opinions), which I can try in Step 12. I compared CoT against the v2 approach, so I do not claim anything about the v1 prompt on this text.
+
+![Step 10, part 1: the hard text, both prompts and one test each](proof_images/step10_part1.png)
+
+![Step 10, part 2: failure rules and 30 runs added to the results table](proof_images/step10_part2.png)
+
+![Step 10, part 3: v2 style against Chain-of-Thought and one reasoning example](proof_images/step10_part3.png)
+
+Run: Step 11 code cells in `prompt_engineering_lab.ipynb`. I combined few-shot examples with the structured format in `product_prompt_v3`. It keeps the v2 rules (headline of at most 8 words, description of exactly 2 sentences, 3 bullets, 50 to 70 words, plain text, no invented specs) and adds two worked examples in the exact output format: a bamboo desk organizer ($14.99) and a ceramic coffee mug (350 ml, $12.99), both with 56 to 58 words. The examples use only the facts given. The test product comes last (wireless mouse, $29.99). I tested it once and then ran it 15 times with `run_n(product_prompt_v3, 15)` (`gpt-4o-mini`, `temperature=0.7`, 16 API calls, 0 errors, a few cents at most). I added the runs to the `results` table as `version = "v3"` and saved them in [outputs/results_v3.csv](outputs/results_v3.csv). The function `product_v3_failures` is stricter than the Step 7 rules: it also checks that the headline has at most 8 words and that the description has exactly 2 sentences. I measured v1, v2 and v3 with the same rules.
+
+Result: the single test returned 49 words in the requested structure.
+
+| Version | Unique texts | Length in words | Pass rate | Failures (15 runs) |
+|---|---|---|---|---|
+| Product v1 | 15 of 15 | 257 to 335 | 0.0% | outside 50-70 words 15, wrong structure 15, bold markers 15, invented specs 15 |
+| Product v2 | 15 of 15 | 48 to 60 | 86.7% (13 of 15) | outside 50-70 words 2 |
+| Product v3 | 15 of 15 | 45 to 51 | 46.7% (7 of 15) | outside 50-70 words 8 |
+
+- Compared with v1, v3 is much better (pass rate 0.0% to 46.7%), and structure, headline length, sentence count, bold markers and invented specs failed in 0 of 15 runs.
+- Compared with v2, v3 is worse: 46.7% against 86.7%. The only failure is the length, and all 8 failures are too short (45 to 49 words), although the examples have 58 and 56 words. The stricter rules did not change the v2 result (still 86.7%).
+- My guess about the cause, which I did not test: the test product has only a name and a price, so the model has little to say and writes less than the examples. The length range of 45 to 51 words lies just around the minimum of 50, so a few words decide pass or fail.
+- All 15 texts are different, and the texts still contain soft claims that are not in the prompt ("Ergonomic design for comfortable use", "Compatible with various devices"), which my invented-specs check does not catch. This is one product and one model, and the 50-word minimum is a rule I chose.
+
+![Step 11, part 1: few-shot prompt and one test](proof_images/step11_part1.png)
+
+![Step 11, part 2: stricter failure rules and 15 runs added to the results table](proof_images/step11_part2.png)
+
+![Step 11, part 3: product v1, v2 and v3](proof_images/step11_part3.png)
+
+Run: Step 12 code cells in `prompt_engineering_lab.ipynb`. I tested my best prompts on variations of all three tasks, 10 runs for every prompt and case (200 API calls, 0 errors, `gpt-4o-mini`, `temperature=0.7`, a few cents at most). The first cell copies the prompts and the failure rules of Steps 6 to 11 (definitions only, no API calls). The runs are in the `results` table as the tasks `sentiment_var`, `product_var` and `extraction_var` (with a new `case` column) and saved in [outputs/results_v2.csv](outputs/results_v2.csv) and [outputs/results_v3.csv](outputs/results_v3.csv).
+- Sentiment (v2 and v3 prompts): four messages, a negative one, a neutral one, a sarcastic one ("Oh great, another update that breaks everything. Thanks a lot.") and a mixed one ("Great design, but the battery died after one week."). The right labels are my own choice, and the mixed message has no single right label, so for it I only check the format.
+- Product description (v2 and v3 prompts): three other products, a stainless steel water bottle (750 ml, $24.50), noise-cancelling headphones ($199.00) and a yoga mat ($35.00), with the same rules as in Step 11.
+- Data extraction (plain structured prompt and Chain-of-Thought prompt): three texts, a date written as "last week", three orders with mixed delivery and packaging, and a text with no packaging information (the right value is `unknown`).
+
+Result:
+
+| Task and case | v2 / plain | v3 / Chain-of-Thought |
+|---|---|---|
+| Sentiment: negative | 100% (10 of 10 negative) | 100% (10 of 10 negative) |
+| Sentiment: neutral | 100% (10 of 10 neutral) | 100% (10 of 10 neutral) |
+| Sentiment: sarcastic | 100% (10 of 10 negative) | 100% (10 of 10 negative) |
+| Sentiment: mixed (format only) | 100%, but negative 7 and neutral 3 | 100%, negative 10 |
+| Extraction: date "last week" | 100% | 100% |
+| Extraction: three orders | 100% | 100% |
+| Extraction: no packaging info | 100% | 100% |
+| Product: water bottle | 0.0% (wrong structure 10) | 40.0% (outside 50-70 words 6) |
+| Product: headphones | 50.0% (wrong structure 4, not 2 sentences 1) | 0.0% (outside 50-70 words 10) |
+| Product: yoga mat | 20.0% (wrong structure 8) | 0.0% (outside 50-70 words 10) |
+
+- Sentiment works on all variations, also on the sarcastic message. The few-shot examples (v3) did not matter on clear messages, but on the mixed message v2 split (7 negative, 3 neutral) and v3 gave "negative" in all 10 runs. "Negative" is one defensible label for it, not the only one.
+- Extraction works on all variations with the plain structured prompt, so Chain-of-Thought brought no measurable gain here either, and it makes the answer much longer.
+- Product description needs tuning, and the two prompts fail in opposite ways. I read the saved outputs: v2 has the right length (50 to 67 words in all 30 runs) but often drops the labels `Headline:` and `Description:` on the new products (all failing outputs still have 3 bullets). v3 has the right structure in all 30 runs but the text is too short (40 to 55 words). On the wireless mouse v2 had 86.7%, and that did not carry over to the other products. None of the 60 outputs has more than 70 words and my invented-specs check found nothing, but the outputs still contain soft claims that are not in the prompt (for example "Keeps beverages cold for hours"), which the check does not catch.
+- Next idea for the product prompt, not tested: keep the v3 examples with labels and fix the length (longer examples or a clearer minimum).
+- Limits: 10 runs per case, one model, a few variations, and the right answers are my own choice.
+
+![Step 12, part 1: setup cell, prompts and rules loaded](proof_images/step12_part1.png)
+
+![Step 12, part 2: sentiment variations](proof_images/step12_part2.png)
+
+![Step 12, part 3: product variations](proof_images/step12_part3.png)
+
+![Step 12, part 4: extraction variations](proof_images/step12_part4.png)
+
+![Step 12, part 5: summary table, failures and sentiment answers](proof_images/step12_part5.png)
 
 Run: Step 13 (final evaluation, 15 runs each). (Setup.)
 

@@ -1,0 +1,11 @@
+task,variation,outputs,expected,accuracy
+sentiment,sarcasm,{'negative': 5},negative,5/5
+sentiment,mixed,{'neutral': 5},,n/a
+sentiment,question,{'neutral': 5},neutral,5/5
+sentiment,mild positive,{'positive': 5},positive,5/5
+product,headphones,"words=[44, 45, 46, 48, 49]",template + 40-70 words,5/5
+product,desk lamp,"words=[44, 45, 45, 51, 55]",template + 40-70 words,5/5
+product,very short info,"words=[44, 44, 45, 46, 50]",template + 40-70 words,5/5
+extraction,missing order id,"{'{""delivery_speed"": ""slow"", ""issues"": [""damaged_packaging"", ""slow_delivery""], ""order_date"": null, ""order_id"": null, ""overall_sentiment"": ""negative"", ""packaging_condition"": ""damaged""}': 3}","{'order_id': None, 'delivery_speed': 'slow', 'packaging_condition': 'damaged'}",5/5
+extraction,date with year,"{'{""delivery_speed"": ""on_time"", ""issues"": [], ""order_date"": ""2024-11-02"", ""order_id"": ""98765"", ""overall_sentiment"": ""positive"", ""packaging_condition"": ""intact""}': 5}","{'order_id': '98765', 'order_date': '2024-11-02', 'delivery_speed': 'on_time'}",5/5
+extraction,nothing about delivery,"{'{""delivery_speed"": ""not_mentioned"", ""issues"": [], ""order_date"": null, ""order_id"": ""555"", ""overall_sentiment"": ""positive"", ""packaging_condition"": ""not_mentioned""}': 5}","{'order_id': '555', 'delivery_speed': 'not_mentioned'}",5/5

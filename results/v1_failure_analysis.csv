@@ -1,0 +1,10 @@
+task,version,runs,consistency_%,unique,most_common,valid_%,accuracy_%
+extraction,v1,5,20.0,5,INVALID_JSON: here is the extracted information from the customer feedback: - or,0.0,0.0
+extraction,v1,10,10.0,10,INVALID_JSON: here are the extracted details from the customer feedback: - **ord,0.0,0.0
+extraction,v1,15,6.7,15,INVALID_JSON: customer feedback summary: - order number: #12345 - order date: ma,0.0,0.0
+product,v1,5,60.0,3,"('250+ words', '6 bullets', 'headline=True', 'price=True')",0.0,0.0
+product,v1,10,50.0,4,"('250+ words', '6 bullets', 'headline=True', 'price=True')",0.0,0.0
+product,v1,15,73.3,3,"('250+ words', '6 bullets', 'headline=True', 'price=True')",0.0,0.0
+sentiment,v1,5,20.0,5,this customer message can be classified as positive feedback,0.0,0.0
+sentiment,v1,10,40.0,6,this customer message can be classified as positive feedback or customer satisfa,0.0,0.0
+sentiment,v1,15,33.3,9,this customer message can be classified as positive feedback or customer satisfa,0.0,0.0

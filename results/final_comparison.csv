@@ -1,0 +1,10 @@
+task,version,runs,consistency_%,valid_%,accuracy_%,unique,most_common
+sentiment,v1,15,40.0,0.0,0.0,8,this customer message can be classified as positive feedback or customer satisfa
+sentiment,v2,15,100.0,100.0,100.0,1,positive
+sentiment,v3,15,100.0,100.0,100.0,1,positive
+product,v1,15,46.7,0.0,0.0,3,"('300+ words', '6 bullets', 'headline=True', 'price=True')"
+product,v2,15,93.3,93.3,93.3,2,"('40-70 words', '3 bullets', 'headline=True', 'price=True')"
+product,v3,15,100.0,100.0,100.0,1,"('40-70 words', '3 bullets', 'headline=True', 'price=True')"
+extraction,v1,15,6.7,0.0,0.0,15,INVALID_JSON: customer feedback summary: - **order number:** 12345 - **order dat
+extraction,v2,15,100.0,100.0,0.0,1,"{""delivery_speed"": ""fast"", ""order_date"": ""March 15th"", ""order_id"": ""12345"", ""ove"
+extraction,v3,15,93.3,100.0,93.3,2,"{""delivery_speed"": ""fast"", ""issues"": [""damaged_packaging""], ""order_date"": ""03-15"

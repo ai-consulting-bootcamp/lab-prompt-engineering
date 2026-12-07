@@ -1,0 +1,19 @@
+Total Runs,Valid Outputs,API Failures,Unique Outputs,Most Common Count,Exact Consistency (%),Average Word Count,Most Common Output,Experiment
+5,5,0,4,2,40.0,26.0,"Here is the extracted information from the customer feedback:
+
+- **Order Number:** #12345
+- **Order Date:** March 15th
+- **Delivery Speed:** Fast
+- **Packaging Condition:** Damaged",5 Runs
+10,10,0,7,4,40.0,25.9,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",10 Runs
+15,15,0,9,6,40.0,25.47,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",15 Runs

@@ -1,0 +1,61 @@
+Run,Output,Temperature,Word Count,Status
+1,"Here is the extracted information from the customer feedback:
+
+- **Item Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Issue**: Damaged packaging",0.7,26,Success
+2,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",0.7,26,Success
+3,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",0.7,26,Success
+4,"Here are the key points extracted from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",0.7,27,Success
+5,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",0.7,26,Success
+6,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",0.7,26,Success
+7,"Here is the extracted information from the customer feedback:
+
+- **Item Number**: 12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",0.7,26,Success
+8,"Here’s the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",0.7,25,Success
+9,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery**: Fast
+- **Issue**: Damaged packaging",0.7,25,Success
+10,"Here is the extracted information from the customer feedback:
+
+- **Order Number:** 12345
+- **Order Date:** March 15th
+- **Delivery Speed:** Fast
+- **Packaging Condition:** Damaged",0.7,26,Success

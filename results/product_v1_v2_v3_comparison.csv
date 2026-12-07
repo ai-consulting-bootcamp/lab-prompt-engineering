@@ -1,0 +1,4 @@
+Version,Total Runs,Valid Outputs,Unique Outputs,Exact Consistency (%),Average Word Count
+V1,15,15,15,6.67,292.53
+V2,15,15,15,6.67,59.4
+V3,15,15,15,6.67,63.13

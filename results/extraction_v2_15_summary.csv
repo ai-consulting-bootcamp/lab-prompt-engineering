@@ -1,0 +1,7 @@
+Total Runs,Valid Outputs,API Failures,Unique Outputs,Most Common Count,Exact Consistency (%),Average Word Count,Most Common Output
+15,15,0,1,15,100.0,11.0,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}"

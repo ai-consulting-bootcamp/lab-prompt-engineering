@@ -1,0 +1,7 @@
+Task,Evaluation Metric,Matching Outputs,Total Runs,Adherence (%)
+Sentiment Analysis,Correct sentiment,15,15,100.0
+Sentiment Analysis,Single-word label,0,15,0.0
+Product Description,Correct product and price,15,15,100.0
+Product Description,No unsupported claims,0,15,0.0
+Data Extraction,Correct item ID interpretation,3,15,20.0
+Data Extraction,Valid JSON output,0,15,0.0

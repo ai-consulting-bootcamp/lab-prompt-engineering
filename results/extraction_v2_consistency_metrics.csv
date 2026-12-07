@@ -1,0 +1,6 @@
+Metric,V2
+Exact-Text Consistency (%),100.0
+Canonical JSON Consistency (%),100.0
+Schema Consistency (%),100.0
+Unique JSON Objects,1.0
+Successfully Parsed JSON Objects,15.0

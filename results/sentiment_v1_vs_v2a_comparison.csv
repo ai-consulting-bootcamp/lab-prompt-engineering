@@ -1,0 +1,3 @@
+Total Runs,Valid Outputs,API Failures,Unique Outputs,Most Common Count,Exact Consistency (%),Average Word Count,Most Common Output,Version
+5,5,0,5,1,20.0,12.2,The customer message can be classified as **Positive Feedback** or **Customer Satisfaction**.,V1
+5,5,0,1,5,100.0,8.0,The sentiment of the customer message is Positive.,V2a

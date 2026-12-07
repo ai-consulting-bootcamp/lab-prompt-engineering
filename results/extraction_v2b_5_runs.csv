@@ -1,0 +1,41 @@
+Run,Output,Temperature,Word Count,Status
+1,"```json
+{
+  ""item_id"": ""12345"",
+  ""order_date"": ""March 15th"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}
+```",0.7,13,Success
+2,"```json
+{
+  ""item_id"": ""12345"",
+  ""order_date"": ""March 15th"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}
+```",0.7,13,Success
+3,"```json
+{
+  ""item_id"": ""12345"",
+  ""order_date"": ""March 15th"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}
+```",0.7,13,Success
+4,"```json
+{
+  ""item_id"": ""12345"",
+  ""order_date"": ""March 15th"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}
+```",0.7,13,Success
+5,"```json
+{
+  ""item_id"": ""12345"",
+  ""order_date"": ""March 15th"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}
+```",0.7,13,Success

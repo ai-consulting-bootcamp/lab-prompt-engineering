@@ -1,0 +1,136 @@
+Run,Output,Temperature,Word Count,Status,Structure Adherence,Length Adherence,Correct Product,Correct Price,Numbered Benefits Adherence,Core Benefits,Technical Grounding,Unsupported Claim Evidence,Selected Claims Check,Joint Adherence
+1,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse, priced at $29.99, provides a convenient solution for users seeking to enhance their computing experience without the constraints of wires. Its design facilitates easy navigation and control.
+
+Key Benefits:  
+1. The wireless feature eliminates cable clutter, promoting a tidy workspace.  
+2. The price point makes it an accessible option for budget-conscious consumers.",0.7,62,Success,True,True,True,True,True,Wireless functionality and budget consideration,True,None identified under selected checks,True,True
+2,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse offers a convenient solution for users seeking a reliable and portable pointing device. At a price of $29.99, it provides an accessible option for those in need of wireless functionality without compromising on value.  
+
+Key Benefits:  
+1. Wireless technology eliminates cable clutter and enhances mobility.  
+2. The price point allows for easy budget consideration when choosing a mouse.",0.7,68,Success,True,True,True,True,True,Wireless functionality and budget consideration,True,Reliability and portability,False,True
+3,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is designed for users seeking a cord-free solution for their computing needs. At a price of $29.99, it offers an accessible option for those looking to enhance their workspace with a wireless device.  
+
+Key Benefits:  
+1. The wireless design eliminates cable clutter on your desk.  
+2. The price point is ideal for budget-conscious consumers.  ",0.7,64,Success,True,True,True,True,True,Wireless functionality and budget consideration,True,None identified under selected checks,True,True
+4,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse offers a convenient solution for users seeking a cable-free experience. At a price of $29.99, it serves as an affordable option for those in need of a reliable pointing device.
+
+Key Benefits:  
+1. The wireless design eliminates cable clutter, enhancing workspace organization.  
+2. The price point supports effective budget management for consumers.",0.7,62,Success,True,True,True,True,True,Wireless functionality and budget consideration,True,Reliability,False,True
+5,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is priced at $29.99, providing a convenient solution for users seeking a cable-free navigation experience. Its design is suitable for various computing tasks, making it a practical addition to any workspace.  
+
+Key Benefits:  
+1. Wireless functionality eliminates cable clutter and enhances mobility.  
+2. The affordable price point makes it accessible for budget-conscious consumers.  ",0.7,63,Success,True,True,True,True,True,Wireless functionality and budget consideration,True,None identified under selected checks,True,True
+6,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is priced at $29.99, providing a convenient option for users looking for a wireless pointing device. It eliminates the hassle of cords while maintaining functionality in navigating digital environments.  
+
+Key Benefits:  
+1. Wireless design allows for greater freedom of movement without cable constraints.  
+2. The price point makes it accessible for budget-conscious consumers seeking a reliable mouse.  ",0.7,67,Success,True,True,True,True,True,Wireless functionality and budget consideration,True,Reliability,False,True
+7,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is designed for users seeking a reliable and convenient input device. Priced at $29.99, it offers an option for those looking to enhance their computing experience without the hassle of wires.
+
+Key Benefits:  
+1. Wireless connectivity allows for greater freedom of movement.  
+2. The price point enables easy budgeting for customers.",0.7,61,Success,True,True,True,True,True,Wireless functionality and budget consideration,True,Reliability,False,True
+8,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is priced at $29.99 and offers a convenient solution for users seeking a mouse without the hassle of cords. Its design allows for easy navigation in various settings.
+
+Key Benefits:  
+1. Wireless functionality enhances mobility and reduces desktop clutter.  
+2. The affordable price point makes it accessible for budget-conscious consumers.  ",0.7,60,Success,True,True,True,True,True,Wireless functionality and budget consideration,True,None identified under selected checks,True,True
+9,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is designed for users seeking a convenient input device without the hassle of wires. At a price of $29.99, it offers an accessible option for those looking to enhance their computing experience.  
+
+Key Benefits:  
+1. Wireless functionality eliminates clutter from cables.  
+2. The price provides an affordable choice for budget-conscious shoppers.",0.7,61,Success,True,True,True,True,True,Wireless functionality and budget consideration,True,None identified under selected checks,True,True
+10,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is priced at $29.99 and offers a convenient solution for users seeking a wireless navigation device. It is suitable for various computing tasks, enhancing user experience without the clutter of cords.  
+
+Key Benefits:  
+1. Wireless functionality allows for unrestricted movement during use.  
+2. The price point makes it an accessible choice for budget-conscious consumers.  ",0.7,64,Success,True,True,True,True,True,Wireless functionality and budget consideration,True,Unrestricted movement,False,True
+11,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is priced at $29.99, providing a convenient option for users seeking a cable-free navigation solution. Its design allows for easy connectivity without the clutter of wires.  
+
+Key Benefits:  
+1. Wireless functionality enables a tidy workspace free from cables.  
+2. The price point supports effective budgeting for computer accessories.",0.7,58,Success,True,False,True,True,True,Wireless functionality and budget consideration,True,Easy connectivity,False,False
+12,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is priced at $29.99, providing a convenient option for users seeking a reliable mouse without the clutter of cords. Its design allows for easy navigation and control, making it suitable for everyday tasks.
+
+Key Benefits:  
+1. Wireless functionality eliminates cable clutter, enhancing workspace organization.  
+2. The affordable price point makes it accessible for budget-conscious consumers.",0.7,65,Success,True,True,True,True,True,Wireless functionality and budget consideration,True,Reliability,False,True
+13,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse offers a convenient solution for users seeking a cable-free experience. At a price of $29.99, it provides an accessible option for those in need of a reliable pointing device without the limitations of wires.  
+
+Key Benefits:  
+1. Wireless functionality allows for greater freedom of movement.  
+2. The price point makes it an affordable choice for various budgets.  ",0.7,67,Success,True,True,True,True,True,Wireless functionality and budget consideration,True,Reliability,False,True
+14,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse offers a convenient solution for users seeking a cable-free experience. At a price of $29.99, it is an accessible option for those looking to enhance their workspace with a wireless device.
+
+Key Benefits:  
+1. Wireless functionality eliminates cable clutter for a tidier workspace.  
+2. The competitive price supports budget-friendly purchasing decisions.",0.7,61,Success,True,True,True,True,True,Wireless functionality and budget consideration,True,Competitive price,False,True
+15,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is designed for users seeking a reliable and convenient pointing device. Priced at $29.99, it offers a practical solution for both work and leisure activities, enhancing user experience without the clutter of wires.
+
+Key Benefits:  
+1. Wireless functionality allows for greater freedom of movement.  
+2. The price point makes it accessible for budget-conscious consumers.",0.7,64,Success,True,True,True,True,True,Wireless functionality and budget consideration,True,Reliability,False,True

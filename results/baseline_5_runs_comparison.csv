@@ -1,0 +1,4 @@
+Task,Total Runs,Valid Outputs,API Failures,Unique Outputs,Most Common Count,Exact Consistency (%),Average Word Count
+Sentiment Analysis,5,5,0,5,1,20.0,12.2
+Product Description,5,5,0,5,1,20.0,283.8
+Data Extraction,5,5,0,4,2,40.0,26.0

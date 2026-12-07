@@ -1,0 +1,136 @@
+Run,Output,Temperature,Word Count,Status,Structure Adherence,Length Adherence,Numbered Benefits Adherence,Correct Product and Price,Prohibited Vocabulary Check,Joint Automated Adherence,Unsupported Claim Evidence,Strict Factual Grounding,Description Word Budget,Benefit Word Budget,Full Joint Adherence
+1,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse operates without a wired connection, making it a versatile input device. The listed price of $29.99 allows potential buyers to assess their budget when considering a purchase.  
+
+Key Benefits:  
+1. Wireless operation eliminates the need for a wired connection during use.  
+2. The stated price assists buyers in planning their overall expenditure effectively.",0.7,63,Success,True,True,True,True,True,True,Unspecified versatility,False,False,True,False
+2,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse operates without a wired connection, providing flexibility during use. Priced at $29.99, the product information includes its operational mode and purchase cost, allowing buyers to consider their budget before making a decision.  
+
+Key Benefits:  
+1. Wireless functionality eliminates the need for a wired connection during operation.  
+2. The stated price offers a clear figure for effective expenditure planning.  ",0.7,68,Success,True,True,True,True,True,True,None identified under selected checks,True,True,True,True
+3,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse operates without a wired connection, providing flexibility during use. Priced at $29.99, this product allows potential buyers to assess their budget and consider its inclusion in their planned expenditures.  
+
+Key Benefits:  
+1. The wireless functionality eliminates the need for a physical connection while using.  
+2. The stated price offers a specific amount to facilitate budget planning.  ",0.7,66,Success,True,True,True,True,True,True,No physical connection,False,False,True,False
+4,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse operates without a wired connection, providing flexibility for use. The price of $29.99 allows potential buyers to assess their spending considerations when evaluating this product for their needs and preferences.  
+
+Key Benefits:  
+1. Wireless operation eliminates the need for a wired connection during use.  
+2. The stated price assists buyers in planning their budget effectively.  ",0.7,65,Success,True,True,True,True,True,True,None identified under selected checks,True,False,True,False
+5,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse operates without a wired connection, enhancing your workspace flexibility. Priced at $29.99, this product allows users to consider their expenditure when evaluating potential purchases.  
+
+Key Benefits:  
+1. Wireless functionality eliminates the need for cumbersome wired connections during use.  
+2. The listed price provides a clear figure for effective budget planning.  ",0.7,60,Success,True,True,True,True,True,True,Subjective description of cables as cumbersome,False,False,True,False
+6,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse operates without a wired connection, providing flexibility during use. Priced at $29.99, this product allows buyers to assess their budget and make informed decisions based on the stated cost and functionality.
+
+Key Benefits:  
+1. Wireless design eliminates the need for cables, enhancing user mobility.  
+2. The specified price aids in evaluating personal expenditure and budget planning.",0.7,66,Success,True,True,True,True,True,True,Overbroad claim about eliminating cables,False,False,True,False
+7,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse operates without a wired connection, providing flexibility and ease of movement. Priced at $29.99, it allows potential buyers to consider their budget when evaluating this product for their needs.  
+
+Key Benefits:  
+1. Wireless operation enhances user mobility by eliminating the need for cables.  
+2. The stated price allows consumers to effectively plan their purchasing budget.  ",0.7,65,Success,True,True,True,True,True,True,Overbroad claim about eliminating cables,False,False,True,False
+8,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse operates without a wired connection, providing a versatile input option. Priced at $29.99, it offers potential buyers a clear understanding of the expenditure required for this product.
+
+Key Benefits:  
+1. Wireless operation eliminates the need for a physical connection during use.  
+2. The stated price assists buyers in planning their budget effectively.",0.7,62,Success,True,True,True,True,True,True,Unspecified versatility and no physical connection,False,False,True,False
+9,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse operates without a wired connection, providing flexibility during use. The price is set at $29.99, enabling potential buyers to assess their budget effectively when considering this product for purchase.
+
+Key Benefits:  
+1. Wireless functionality allows for movement without the constraints of a wire.  
+2. The stated price helps customers plan their spending accurately.",0.7,63,Success,True,True,True,True,True,True,None identified under selected checks,True,False,False,False
+10,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse operates without a wired connection, providing flexibility during use. The product is priced at $29.99, allowing buyers to factor this amount into their budget when considering a purchase.  
+
+Key Benefits:  
+1. Wireless functionality eliminates the need for cumbersome wired connections while operating.  
+2. The specified price of $29.99 assists in budget planning for potential buyers.  ",0.7,65,Success,True,True,True,True,True,True,Subjective description of cables as cumbersome,False,False,True,False
+11,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse operates without a wired connection, providing flexibility during use. Priced at $29.99, this product allows consumers to consider their financial plans when selecting a suitable device for their computing needs.  
+
+Key Benefits:  
+1. Wireless functionality eliminates the need for a wired connection during operation.  
+2. The clearly stated price aids in planning for upcoming purchases.",0.7,65,Success,True,True,True,True,True,True,None identified under selected checks,True,False,True,False
+12,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse operates without a wired connection, providing a flexible user experience. Priced at $29.99, it allows potential buyers to assess their budget and make informed purchasing choices based on the listed information.  
+
+Key Benefits:  
+1. Wireless functionality enables freedom of movement without a wired connection.  
+2. The stated price serves as a clear reference for budgeting purposes.  ",0.7,66,Success,True,True,True,True,True,True,None identified under selected checks,True,False,True,False
+13,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse operates without a wired connection, providing flexibility during use. Priced at $29.99, this product offers clear information for consumers considering their spending options.  
+
+Key Benefits:  
+1. Wireless operation allows for greater freedom of movement while using.  
+2. The stated price enables straightforward budgeting for potential buyers.  ",0.7,56,Success,True,False,True,True,True,False,None identified under selected checks,True,False,False,False
+14,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse operates without a wired connection, enhancing user flexibility. Priced at $29.99, it offers potential buyers a clear understanding of the expenditure required for their purchase decision.
+
+Key Benefits:  
+1. Wireless functionality eliminates the need for a wired connection during use.  
+2. The stated price allows for easier planning of personal budget and expenditure.  ",0.7,63,Success,True,True,True,True,True,True,None identified under selected checks,True,False,True,False
+15,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse operates without a wired connection, offering flexibility in use. Priced at $29.99, this product allows buyers to assess their financial plan when considering a purchase.  
+
+Key Benefits:  
+1. Wireless functionality eliminates the need for a physical connection during operation.  
+2. The stated price of $29.99 aids in budget planning for potential buyers.  ",0.7,62,Success,True,True,True,True,True,True,No physical connection,False,False,True,False

@@ -1,0 +1,6 @@
+Metric,Matching Outputs,Total Valid Outputs,Adherence (%)
+Structure Adherence,15,15,100.0
+Length Adherence,14,15,93.33
+Correct Product,15,15,100.0
+Correct Price,15,15,100.0
+Numbered Benefits Adherence,15,15,100.0

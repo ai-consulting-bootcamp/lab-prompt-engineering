@@ -1,0 +1,10 @@
+Metric,Sentiment,Product,Extraction
+Total Runs,15.0,15.0,15.0
+Successful Runs,15.0,15.0,15.0
+Exact Consistency (%),100.0,6.67,100.0
+Structural Adherence (%),100.0,100.0,100.0
+Core Content Consistency (%),100.0,100.0,100.0
+Task-Specific Accuracy (%),100.0,100.0,100.0
+Length Adherence (%),100.0,100.0,
+Strict Factual Grounding (%),,100.0,100.0
+Joint Quality Adherence (%),100.0,100.0,100.0

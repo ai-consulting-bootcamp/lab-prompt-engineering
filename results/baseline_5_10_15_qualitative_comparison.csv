@@ -1,0 +1,10 @@
+Task,Format Consistency (%),Content Category Consistency (%),Iterations
+Data Extraction,100.0,80.0,5
+Product Description,100.0,100.0,5
+Sentiment Analysis,100.0,100.0,5
+Data Extraction,100.0,80.0,10
+Product Description,100.0,100.0,10
+Sentiment Analysis,100.0,100.0,10
+Data Extraction,100.0,80.0,15
+Product Description,100.0,100.0,15
+Sentiment Analysis,100.0,100.0,15

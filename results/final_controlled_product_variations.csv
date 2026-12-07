@@ -1,0 +1,28 @@
+Run,Output,Temperature,Word Count,Status,Product,Expected Price,Structure Adherence,Length Adherence,Numbered Benefits Adherence,Correct Product and Price,Joint Automated Adherence,Unsupported Claim Evidence,Strict Factual Grounding,Full Joint Adherence
+1,"Product Name: Bluetooth Speaker  
+Price: $49.99  
+
+Description:  
+This Bluetooth speaker is a portable audio device that connects wirelessly to your Bluetooth-enabled devices. Its listed purchase price is $49.99, which allows consumers to effectively plan their budget for audio equipment.
+
+Key Benefits:  
+1. Wireless connectivity enables easy pairing with various Bluetooth devices.  
+2. The stated price assists in budget planning for audio purchases.",0.7,62,Success,Bluetooth speaker,$49.99,True,True,True,True,True,Unspecified portability and easy pairing,False,False
+1,"Product Name: USB-C Charging Cable  
+Price: $12.99  
+
+Description:  
+This USB-C charging cable is designed for connecting devices with a USB-C port for efficient charging. The listed purchase price is $12.99, which allows consumers to plan their budgets effectively.  
+
+Key Benefits:  
+1. The USB-C connector facilitates compatibility with a wide range of modern devices.  
+2. The stated purchase price supports budget planning for tech accessories.  ",0.7,64,Success,USB-C charging cable,$12.99,True,True,True,True,True,Efficient charging and broad device compatibility,False,False
+1,"Product Name: Ceramic Coffee Mug  
+Price: $9.99  
+
+Description:  
+This ceramic coffee mug is designed for enjoying your favorite beverages. Priced at $9.99, it offers a specific amount for consumers to consider when planning their purchases.
+
+Key Benefits:  
+1. The ceramic material provides a suitable vessel for both hot and cold drinks.  
+2. The stated price assists in budget planning for everyday purchases.",0.7,62,Success,Ceramic coffee mug,$9.99,True,True,True,True,True,Unverified suitability for both hot and cold drinks,False,False

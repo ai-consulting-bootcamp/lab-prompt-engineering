@@ -1,0 +1,91 @@
+Run,Output,Temperature,Word Count,Status,Valid JSON,Schema Adherence,Field Order Adherence,Data Type Adherence,Correct Item ID,Correct Order Date,Correct Delivery Speed,Correct Packaging Condition,All Values Correct,Canonical Output
+1,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}",0.7,11,Success,True,True,True,True,True,True,True,True,True,"{""delivery_speed"": ""fast"", ""item_id"": ""#12345"", ""order_date"": ""March 15"", ""packaging_condition"": ""damaged""}"
+2,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}",0.7,11,Success,True,True,True,True,True,True,True,True,True,"{""delivery_speed"": ""fast"", ""item_id"": ""#12345"", ""order_date"": ""March 15"", ""packaging_condition"": ""damaged""}"
+3,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}",0.7,11,Success,True,True,True,True,True,True,True,True,True,"{""delivery_speed"": ""fast"", ""item_id"": ""#12345"", ""order_date"": ""March 15"", ""packaging_condition"": ""damaged""}"
+4,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}",0.7,11,Success,True,True,True,True,True,True,True,True,True,"{""delivery_speed"": ""fast"", ""item_id"": ""#12345"", ""order_date"": ""March 15"", ""packaging_condition"": ""damaged""}"
+5,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}",0.7,11,Success,True,True,True,True,True,True,True,True,True,"{""delivery_speed"": ""fast"", ""item_id"": ""#12345"", ""order_date"": ""March 15"", ""packaging_condition"": ""damaged""}"
+6,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}",0.7,11,Success,True,True,True,True,True,True,True,True,True,"{""delivery_speed"": ""fast"", ""item_id"": ""#12345"", ""order_date"": ""March 15"", ""packaging_condition"": ""damaged""}"
+7,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}",0.7,11,Success,True,True,True,True,True,True,True,True,True,"{""delivery_speed"": ""fast"", ""item_id"": ""#12345"", ""order_date"": ""March 15"", ""packaging_condition"": ""damaged""}"
+8,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}",0.7,11,Success,True,True,True,True,True,True,True,True,True,"{""delivery_speed"": ""fast"", ""item_id"": ""#12345"", ""order_date"": ""March 15"", ""packaging_condition"": ""damaged""}"
+9,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}",0.7,11,Success,True,True,True,True,True,True,True,True,True,"{""delivery_speed"": ""fast"", ""item_id"": ""#12345"", ""order_date"": ""March 15"", ""packaging_condition"": ""damaged""}"
+10,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}",0.7,11,Success,True,True,True,True,True,True,True,True,True,"{""delivery_speed"": ""fast"", ""item_id"": ""#12345"", ""order_date"": ""March 15"", ""packaging_condition"": ""damaged""}"
+11,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}",0.7,11,Success,True,True,True,True,True,True,True,True,True,"{""delivery_speed"": ""fast"", ""item_id"": ""#12345"", ""order_date"": ""March 15"", ""packaging_condition"": ""damaged""}"
+12,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}",0.7,11,Success,True,True,True,True,True,True,True,True,True,"{""delivery_speed"": ""fast"", ""item_id"": ""#12345"", ""order_date"": ""March 15"", ""packaging_condition"": ""damaged""}"
+13,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}",0.7,11,Success,True,True,True,True,True,True,True,True,True,"{""delivery_speed"": ""fast"", ""item_id"": ""#12345"", ""order_date"": ""March 15"", ""packaging_condition"": ""damaged""}"
+14,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}",0.7,11,Success,True,True,True,True,True,True,True,True,True,"{""delivery_speed"": ""fast"", ""item_id"": ""#12345"", ""order_date"": ""March 15"", ""packaging_condition"": ""damaged""}"
+15,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}",0.7,11,Success,True,True,True,True,True,True,True,True,True,"{""delivery_speed"": ""fast"", ""item_id"": ""#12345"", ""order_date"": ""March 15"", ""packaging_condition"": ""damaged""}"

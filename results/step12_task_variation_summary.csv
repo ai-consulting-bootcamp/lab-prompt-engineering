@@ -1,0 +1,4 @@
+Task,Total_Tests,Passed_Tests,Format_Adherence,Content_Correctness,Pass_Rate
+Extraction,3,2,100.0,66.67,66.67
+Product,3,3,100.0,100.0,100.0
+Sentiment,3,3,100.0,100.0,100.0

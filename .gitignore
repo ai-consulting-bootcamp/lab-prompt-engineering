@@ -1,0 +1,8 @@
+# Secrets / API keys
+.env
+.env.*
+!.env.example
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/

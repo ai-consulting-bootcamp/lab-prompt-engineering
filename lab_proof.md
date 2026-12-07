@@ -153,5 +153,5 @@ Exported comparison metrics to `final_comparison_v1_v2_v3.csv`:
 | `task3_data_extraction` | `13.3%` | `73.3%` | `100.0%` | `1` | `15/15` | `11.0` | `+86.7` pp |
 
 Key Takeaways
-- **Strict constraints (`v2`)** immediately eliminated verbosity and label drift in sentiment (`100.0%`) and stabilized extraction schema (`73.3%`, `11/15` valid JSON)[cite: 2, 4, 8].
+- **Strict constraints (`v2`)** immediately eliminated verbosity and label drift in sentiment (`100.0%`) and stabilized extraction schema (`73.3%`, `11/15` valid JSON).
 - **Few-shot examples + Chain-of-Thought (`v3`)** pushed extraction to `100.0%` consistency and `15/15` valid JSON, while tightening product descriptions to an average of `18.5` words.

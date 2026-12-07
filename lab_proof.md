@@ -21,12 +21,12 @@
 
 The Step 12 variations covered 7 new inputs at 5 runs each at temperature 0: all 7 scored 100% and every answer was correct.
 
-The bonus challenges: the temperature sweep showed product consistency falling 100% → 10% from temperature 0 to 1.5, and the multi-task prompt scored 80%.
+The bonus challenges: the temperature sweep showed product consistency falling 100% → 10% from temperature 0 to 1.5, and the multi-task prompt went from 80% as one prompt to 100% as two stages (extraction, then a tagline from the structured result).
 
 ## 4. Failure / limitation
 - Free-form chain of thought made extraction **less** consistent (93% → 33%), because the model paraphrased values while reasoning. Rewriting it as structured CoT (one quoted line per field) fixed it: 100% at temperature 0.7.
 - The "shortest exact words" final extraction prompt is 100% consistent but loses information: the issue becomes "broken" and drops "support never replied". The structured CoT version keeps the full text.
-- Temperature 0 is not fully deterministic: the multi-task prompt still gave 3 different answers in 15 runs (80%).
+- Temperature 0 is not fully deterministic: the single multi-task prompt still gave 3 different answers in 15 runs (80%). Splitting it into two stages fixed it (100%).
 
 ## 5. Reusable rule
 Lock the output format first (labels, JSON keys, a template), add few-shot examples second, and lower the temperature last. If you use chain of thought for extraction, make every reasoning step a direct quote from the input.

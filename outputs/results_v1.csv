@@ -1,0 +1,830 @@
+task,version,test,run,output,failure
+sentiment,v1,5,1,The customer message can be classified as **positive feedback** or **customer satisfaction**.,bold markers; not a single label; two labels
+sentiment,v1,5,2,The customer message can be classified as **Positive Feedback**.,bold markers; not a single label
+sentiment,v1,5,3,The customer message can be classified as **Positive Feedback**.,bold markers; not a single label
+sentiment,v1,5,4,This customer message can be classified as **positive feedback** or **customer satisfaction**.,bold markers; not a single label; two labels
+sentiment,v1,5,5,"This customer message can be classified as ""Positive Feedback"" or ""Customer Satisfaction.""",not a single label; two labels
+product,v1,5,1,"**Product Name: SwiftClick Wireless Mouse**
+
+**Price: $29.99**
+
+**Product Description:**
+
+Elevate your computing experience with the SwiftClick Wireless Mouse, a sleek and ergonomic accessory designed for both work and play. Priced at just $29.99, this high-performance mouse combines style, comfort, and functionality, making it the perfect companion for your laptop or desktop.
+
+**Key Features:**
+
+- **Wireless Freedom:** With advanced 2.4GHz wireless technology, enjoy a clutter-free workspace and seamless connectivity up to 33 feet away. Say goodbye to tangled cords and hello to effortless movement.
+
+- **Ergonomic Design:** Crafted with comfort in mind, the SwiftClick features a contoured shape that fits perfectly in your hand, reducing strain during long hours of use. The textured grip ensures maximum control and stability.
+
+- **Precision Tracking:** Equipped with a high-precision optical sensor, this mouse delivers smooth tracking on various surfaces, from your desk to your couch. Adjust the sensitivity with ease, making it suitable for both everyday tasks and high-resolution gaming.
+
+- **Long-lasting Battery Life:** The SwiftClick is designed for endurance, featuring an energy-efficient design that provides up to 12 months of use on a single AA battery. An automatic sleep mode helps conserve battery life when not in use.
+
+- **Plug-and-Play Setup:** No drivers or software required! Simply plug the USB receiver into your device, and you’re ready to go. Compatible with Windows, macOS, and Linux systems, it’s the perfect choice for any user.
+
+- **Stylish Aesthetic:** Available in a range of modern colors, the SwiftClick Wireless Mouse adds a touch of elegance to your workspace while providing functionality.
+
+Upgrade your productivity and comfort with the SwiftClick Wireless Mouse. Whether you’re working from home, gaming, or browsing the web, this versatile mouse is designed to keep up with your lifestyle. Grab yours today for just $29.99 and experience the difference!",bold markers; too long; invented specs
+product,v1,5,2,"**Product Description: Wireless Ergonomic Mouse – $29.99**
+
+Elevate your computing experience with our Wireless Ergonomic Mouse, designed for comfort, precision, and convenience. Priced at just $29.99, this sleek and stylish mouse combines modern aesthetics with cutting-edge technology to enhance your productivity.
+
+**Key Features:**
+
+- **Ergonomic Design:** Say goodbye to wrist strain with our thoughtfully crafted ergonomic shape that fits comfortably in your hand, providing hours of fatigue-free use whether you’re working, gaming, or browsing.
+
+- **Wireless Convenience:** Enjoy the freedom of movement with a reliable wireless connection. With an impressive range of up to 33 feet, you can navigate your workspace without being tethered to your computer.
+
+- **Precision Tracking:** Equipped with advanced optical tracking technology, our mouse delivers smooth and accurate cursor control on various surfaces. Easily switch between different DPI settings for precision tasks or high-speed scrolling.
+
+- **Long-lasting Battery Life:** Forget about constant battery changes! Our wireless mouse boasts an energy-efficient design that allows for months of use on a single battery, ensuring you stay productive without interruptions.
+
+- **Plug-and-Play Compatibility:** Set up is a breeze with our USB receiver that connects seamlessly to your computer. Compatible with Windows, macOS, and Linux, it’s the perfect companion for all your devices.
+
+- **Stylish and Portable:** Available in a variety of colors, this wireless mouse not only looks great but is also lightweight and portable, making it an ideal travel companion for on-the-go professionals or students.
+
+Upgrade to our Wireless Ergonomic Mouse today for just $29.99 and experience the perfect blend of comfort, style, and functionality. Enhance your workflow and enjoy a seamless computing experience wherever you are!",bold markers; too long; invented specs
+product,v1,5,3,"**Product Description: Wireless Freedom Mouse**
+
+Elevate your workspace with the Wireless Freedom Mouse, the perfect blend of style, comfort, and functionality—all at an unbeatable price of just $29.99. Designed for both home and office use, this sleek and modern mouse offers the ultimate in wireless convenience, allowing you to navigate your digital world without the hassle of tangled cords.
+
+**Key Features:**
+
+- **Ergonomic Design**: Crafted with a comfortable, contoured shape that fits naturally in your hand, the Wireless Freedom Mouse reduces strain during long hours of use, making it ideal for professionals and casual users alike.
+
+- **Reliable Wireless Connectivity**: Enjoy a seamless connection with advanced 2.4GHz wireless technology, ensuring a lag-free experience up to 33 feet away from your device. The included USB receiver conveniently stores in the mouse when not in use, making it perfect for on-the-go lifestyles.
+
+- **Long Battery Life**: Powered by a single AA battery (included), the Wireless Freedom Mouse offers an impressive battery life of up to 12 months, so you can focus on what matters without the constant need for replacements.
+
+- **Precision Tracking**: Equipped with a high-precision optical sensor, this mouse provides smooth tracking on a variety of surfaces, ensuring accurate cursor control whether you’re working on a desk, couch, or even your lap.
+
+- **Customizable Buttons**: Enhance your productivity with programmable buttons that allow you to assign frequently used functions for quick access, streamlining your workflow.
+
+- **Stylish and Compact**: Available in a range of trendy colors, the Wireless Freedom Mouse not only performs well but also adds a touch of personality to your workspace. Its compact size makes it easy to slip into your laptop bag for travel.
+
+**Why Choose the Wireless Freedom Mouse?**
+
+At just $29.99, the Wireless Freedom Mouse offers unbeatable value without sacrificing quality. Whether you’re a student, a remote worker, or a gaming enthusiast, this mouse meets all your needs with style and efficiency.
+
+**Upgrade your setup today** and experience the freedom of wireless technology with the Wireless Freedom Mouse—where functionality meets affordability!",bold markers; too long; invented specs
+product,v1,5,4,"**Product Description: Wireless Ergonomic Mouse - $29.99**
+
+Elevate your computing experience with our Wireless Ergonomic Mouse, designed for comfort and precision at an unbeatable price of just $29.99. Say goodbye to tangled cords and hello to seamless navigation with this sleek, modern mouse that fits perfectly in your hand.
+
+**Key Features:**
+
+- **Ergonomic Design:** Crafted with a contoured shape that supports your hand's natural posture, this mouse reduces strain during extended use, making it perfect for work or gaming sessions.
+
+- **Wireless Convenience:** Enjoy the freedom of wireless technology with a reliable 2.4 GHz connection. Simply plug in the USB receiver, and you’re ready to go—no drivers needed!
+
+- **Precision Tracking:** Equipped with advanced optical sensor technology, this mouse offers smooth tracking on various surfaces, ensuring accurate cursor control with every movement.
+
+- **Adjustable DPI Settings:** Customize your sensitivity with adjustable DPI settings (800/1200/1600), allowing you to switch easily between precise tasks and rapid movements.
+
+- **Long Battery Life:** With efficient power management, this mouse provides months of use on a single set of AA batteries, so you can focus on what matters most without frequent interruptions.
+
+- **Sleek and Stylish:** Available in a variety of colors, this mouse not only performs well but also adds a touch of style to your workspace.
+
+Whether you're working from home, studying, or gaming, the Wireless Ergonomic Mouse is the perfect companion for all your computing needs. Experience the blend of comfort, style, and functionality—all for just $29.99. Upgrade your setup today!",bold markers; too long; invented specs
+product,v1,5,5,"**Product Description: Wireless Comfort Mouse**
+
+Elevate your computing experience with our Wireless Comfort Mouse, designed to provide seamless navigation and effortless control at your fingertips. Priced at just $29.99, this sleek and stylish mouse is perfect for anyone looking to enhance productivity without breaking the bank.
+
+**Key Features:**
+
+- **Wireless Freedom:** Enjoy the convenience of a clutter-free workspace with our advanced 2.4 GHz wireless technology. Say goodbye to tangled cords and embrace the freedom to move around your desk with ease.
+
+- **Ergonomic Design:** Crafted for comfort, the Wireless Comfort Mouse features a contoured shape that fits perfectly in your hand. Whether you're working long hours or gaming with friends, you’ll experience reduced wrist strain and maximum comfort.
+
+- **Precision Tracking:** Equipped with a high-precision optical sensor, this mouse offers smooth tracking on a variety of surfaces, ensuring accuracy whether you're editing documents or navigating complex spreadsheets.
+
+- **Long-Lasting Battery Life:** Forget the hassle of frequent battery changes. Our Wireless Comfort Mouse is designed for extended use, providing you with up to 12 months of battery life on a single AA battery (included).
+
+- **Plug-and-Play Convenience:** Setting up is a breeze! Simply plug the USB receiver into your laptop or desktop, and you’re ready to go. No software installation is required.
+
+- **Stylish Aesthetics:** Available in a variety of colors, the Wireless Comfort Mouse not only performs well but also adds a touch of personality to your workspace.
+
+**Why Choose Our Wireless Comfort Mouse?**
+
+At just $29.99, this mouse delivers exceptional value without compromising on quality or performance. Whether you're a student, a professional, or a casual user, it’s the ideal companion for your everyday computing needs. Experience the perfect blend of style, comfort, and functionality with our Wireless Comfort Mouse!
+
+**Order yours today and transform the way you interact with your devices!**",bold markers; too long; invented specs
+extraction,v1,5,1,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,5,2,"Here is the extracted information from the customer feedback:
+
+- **Item Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Issue**: Damaged packaging",bold markers; not JSON; intro sentence; other field name
+extraction,v1,5,3,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,5,4,"Customer Feedback Summary:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,5,5,"From the customer feedback, the following information can be extracted:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+sentiment,v1,10,1,This customer message can be classified as **Positive Feedback** or **Customer Satisfaction**.,bold markers; not a single label; two labels
+sentiment,v1,10,2,"This customer message can be classified as **positive feedback** or **satisfaction**. The customer expresses happiness and approval of the product, indicating that it meets their needs.",bold markers; not a single label; two labels; extra sentence
+sentiment,v1,10,3,This customer message can be classified as **positive feedback** or **customer satisfaction**.,bold markers; not a single label; two labels
+sentiment,v1,10,4,"The customer message can be classified as ""Positive Feedback"" or ""Satisfaction.""",not a single label; two labels
+sentiment,v1,10,5,The customer message can be classified as **Positive Feedback** or **Satisfaction**.,bold markers; not a single label; two labels
+sentiment,v1,10,6,The customer message can be classified as **positive feedback** or **customer satisfaction**.,bold markers; not a single label; two labels
+sentiment,v1,10,7,The customer message can be classified as **Positive Feedback** or **Customer Satisfaction**.,bold markers; not a single label; two labels
+sentiment,v1,10,8,"The customer message can be classified as ""Positive Feedback"" or ""Customer Satisfaction.""",not a single label; two labels
+sentiment,v1,10,9,The customer message can be classified as positive feedback or a positive review.,not a single label; two labels
+sentiment,v1,10,10,The customer message can be classified as positive feedback or a positive review.,not a single label; two labels
+product,v1,10,1,"**Product Description: Wireless Ergonomic Mouse - $29.99**
+
+Experience seamless navigation and unmatched comfort with our Wireless Ergonomic Mouse, designed to elevate your productivity while reducing wrist strain. Priced at just $29.99, this sleek and stylish mouse combines functionality with an ergonomic design that fits perfectly in your hand, making it ideal for long hours of work or gaming.
+
+**Key Features:**
+
+- **Wireless Convenience:** Enjoy the freedom of movement without the hassle of tangled cords. Our advanced 2.4GHz wireless technology ensures a stable and reliable connection up to 33 feet away, giving you the flexibility to work from anywhere in the room.
+
+- **Ergonomic Design:** Sculpted to fit the natural shape of your hand, this mouse reduces fatigue and discomfort during extended use. The soft-touch surface and contoured grip provide a comfortable experience, whether you're working on spreadsheets or engaging in marathon gaming sessions.
+
+- **Precision Tracking:** Equipped with a high-precision optical sensor, our mouse delivers smooth and accurate tracking on various surfaces. Adjust the DPI settings (800/1200/1600) to suit your needs, whether you're navigating documents or playing fast-paced games.
+
+- **Long Battery Life:** Say goodbye to frequent battery changes! Our energy-efficient design ensures that your mouse lasts for months on a single AA battery, allowing you to focus on what matters most without interruptions.
+
+- **Plug-and-Play Simplicity:** Setting up your wireless mouse is a breeze. Simply plug the USB receiver into your computer, and you're ready to go! Compatible with Windows, macOS, and Linux, it works seamlessly with all major operating systems.
+
+- **Stylish and Compact:** With its modern design and lightweight construction, this mouse is not only functional but also a stylish addition to your workspace. Its compact size makes it easy to carry in your laptop bag for on-the-go use.
+
+Upgrade your computing experience with our Wireless Ergonomic Mouse. For just $29.99, enjoy the perfect blend of comfort, precision, and convenience. Order yours today and take the first step towards a more productive day!",bold markers; too long; invented specs
+product,v1,10,2,"**Product Description: Wireless Precision Mouse**
+
+Elevate your computing experience with our Wireless Precision Mouse, the perfect blend of style, functionality, and comfort—all for just $29.99!
+
+Designed for both work and play, this sleek wireless mouse features advanced optical tracking technology, ensuring smooth and accurate navigation on any surface. Its ergonomic shape fits comfortably in your hand, reducing strain during long hours of use. Whether you're at your desk or on the go, the lightweight design makes it easy to carry wherever you need to be.
+
+Key Features:
+
+- **Wireless Freedom**: Say goodbye to tangled cords! Enjoy a clutter-free workspace with our reliable 2.4 GHz wireless connection that provides a seamless range of up to 33 feet.
+- **Long-lasting Battery Life**: With an energy-efficient design, our mouse can last up to 12 months on a single AA battery (included), so you can focus on what matters without interruptions.
+- **Customizable Buttons**: Easily navigate your tasks with programmable buttons that allow you to set shortcuts for your most-used applications and commands.
+- **Plug and Play**: Get started in seconds! Simply plug the USB receiver into your computer and you're ready to go—no additional software required.
+- **Stylish Design**: Available in a variety of colors, this mouse not only performs well but looks great on any desk setup.
+
+Upgrade your productivity and style with the Wireless Precision Mouse. Perfect for students, professionals, or anyone who values efficiency and comfort in their daily computing tasks. 
+
+Order yours today for just $29.99 and experience the freedom of wireless technology!",bold markers; too long; invented specs
+product,v1,10,3,"**Product Description: Wireless Comfort Mouse - $29.99**
+
+Experience seamless navigation and enhanced productivity with our Wireless Comfort Mouse, designed for both work and play. Priced at just $29.99, this versatile mouse combines functionality with sleek aesthetics, making it the perfect addition to your tech arsenal.
+
+**Key Features:**
+
+- **Ergonomic Design**: Crafted with comfort in mind, the contoured shape fits perfectly in your hand, reducing strain during long hours of use.
+
+- **Wireless Connectivity**: Enjoy the freedom of movement with reliable 2.4GHz wireless technology. Say goodbye to tangled cords and hello to a clutter-free workspace.
+
+- **Long Battery Life**: Equipped with energy-efficient technology, our mouse offers extended battery life, ensuring you stay productive without the hassle of frequent replacements.
+
+- **Precision Tracking**: With adjustable DPI settings, switch between high-speed scrolling and precision tracking to suit your tasks, whether you're browsing, gaming, or designing.
+
+- **Plug-and-Play Convenience**: Simply plug the USB receiver into your computer and you're ready to go! No additional software or setup required.
+
+- **Compatibility**: Compatible with a wide range of operating systems, including Windows, macOS, and Linux, making it the ideal choice for any user.
+
+Elevate your computing experience with the Wireless Comfort Mouse. Perfect for home, office, or on-the-go, this stylish and functional mouse is just a click away at $29.99. Don’t miss out on the comfort and convenience—order yours today!",bold markers; too long; invented specs
+product,v1,10,4,"**Product Description: Wireless Precision Mouse**
+
+Elevate your computing experience with our sleek and stylish Wireless Precision Mouse, available for just $29.99. Designed for both comfort and functionality, this mouse is perfect for professionals, students, and casual users alike. 
+
+**Key Features:**
+
+- **Wireless Convenience:** Say goodbye to tangled cords! Our advanced 2.4 GHz wireless technology ensures a reliable connection with a range of up to 33 feet, giving you the freedom to move freely while you work or play.
+
+- **Ergonomic Design:** Crafted with user comfort in mind, the Wireless Precision Mouse features an ergonomic shape that fits snugly in your hand, reducing fatigue during long hours of use. Its textured grip ensures maximum control and comfort.
+
+- **High Precision Tracking:** Equipped with a high-precision optical sensor, this mouse offers adjustable DPI settings (800-1600 DPI) for smooth and accurate navigation across various surfaces. Whether you’re browsing the web or working on intricate design projects, enjoy seamless tracking and responsiveness.
+
+- **Long Battery Life:** Forget about constant battery changes! With its energy-efficient design, the Wireless Precision Mouse boasts an impressive battery life of up to 12 months on a single AA battery, ensuring you stay productive without interruptions.
+
+- **Plug-and-Play Simplicity:** Setting up your new mouse is a breeze. Simply plug the USB receiver into your computer, and you’re ready to go—no software installation required!
+
+- **Versatile Compatibility:** Compatible with Windows, macOS, and Linux, this mouse is the perfect companion for any device, making it a versatile addition to your tech arsenal.
+
+**Why Choose Our Wireless Precision Mouse?**
+
+At just $29.99, you’re not only investing in a high-quality mouse but also in a more comfortable and efficient working experience. Perfect for home offices, classrooms, or on-the-go productivity, this mouse combines style, functionality, and affordability in one sleek package.
+
+Upgrade your setup today with our Wireless Precision Mouse and enjoy the freedom of wireless convenience without breaking the bank!",bold markers; too long; invented specs
+product,v1,10,5,"**Product Description: Wireless Ergonomic Mouse - $29.99**
+
+Elevate your computing experience with our Wireless Ergonomic Mouse, designed for comfort and efficiency at an unbeatable price of just $29.99. Whether you're working from home, gaming, or browsing, this sleek and stylish mouse offers the perfect blend of functionality and comfort.
+
+**Key Features:**
+
+- **Ergonomic Design:** Crafted for prolonged use, our mouse fits comfortably in your hand, reducing strain and promoting a natural grip. Say goodbye to wrist fatigue during those long hours at the computer.
+
+- **Wireless Convenience:** Enjoy the freedom of wireless connectivity with a reliable 2.4 GHz technology. Experience seamless navigation without the hassle of tangled cords, making it perfect for both home and office use.
+
+- **Precision Tracking:** Equipped with a high-precision optical sensor, this mouse provides smooth tracking on various surfaces, ensuring accurate and responsive control whether you're editing documents or playing games.
+
+- **Long Battery Life:** Designed for efficiency, our wireless mouse boasts an impressive battery life that can last up to 12 months on a single AA battery, keeping you powered up without the constant need for replacements.
+
+- **Plug-and-Play Simplicity:** Setting up your new mouse is a breeze. Simply plug in the USB receiver, and you're ready to go—no software installation required!
+
+- **Sleek and Portable:** With a compact design, this mouse is easy to carry in your laptop bag or backpack, making it the perfect companion for on-the-go professionals and students alike.
+
+- **Customizable Buttons:** Tailor your experience with programmable buttons that allow you to assign shortcuts for your most-used functions, enhancing productivity and making your workflow smoother.
+
+Upgrade your desktop setup with our Wireless Ergonomic Mouse today and experience the ultimate in comfort, style, and convenience—all for just $29.99! Whether you're tackling a project or enjoying some leisure time, this mouse is your perfect partner. Order now and take the first step towards a more enjoyable computing experience!",bold markers; too long; invented specs
+product,v1,10,6,"**Product Description: Wireless Precision Mouse - $29.99**
+
+Elevate your computing experience with our Wireless Precision Mouse, designed for both comfort and performance. Priced at just $29.99, this sleek and stylish mouse combines modern technology with ergonomic design, making it the perfect companion for home, office, or on-the-go use.
+
+**Key Features:**
+
+- **Wireless Freedom**: Enjoy the convenience of a clutter-free workspace with advanced 2.4GHz wireless technology, ensuring a strong, reliable connection up to 33 feet away.
+  
+- **Ergonomic Design**: Crafted to fit comfortably in your hand, our mouse reduces strain during extended use, making it ideal for long work sessions or gaming marathons.
+
+- **High Precision Tracking**: With a high-DPI sensor, switch between 800, 1200, and 1600 DPI settings for smooth and accurate tracking on various surfaces, enhancing your productivity and gaming performance.
+
+- **Long Battery Life**: Equipped with energy-efficient technology, our wireless mouse lasts up to 12 months on a single AA battery, so you can focus on your tasks without worrying about constant recharging.
+
+- **Plug and Play Convenience**: Simply plug the USB receiver into your computer's USB port, and you're ready to go in seconds—no software installation required!
+
+- **Versatile Compatibility**: Compatible with Windows, macOS, and Linux, this mouse is perfect for any setup, whether you're using a laptop or desktop.
+
+- **Sleek Aesthetic**: Available in multiple colors, the Wireless Precision Mouse not only performs well but also adds a touch of style to your tech collection.
+
+Upgrade to the Wireless Precision Mouse today for just $29.99 and experience the perfect blend of functionality, comfort, and style. Say goodbye to tangled wires and hello to seamless navigation!",bold markers; too long; invented specs
+product,v1,10,7,"**Product Description: Wireless Comfort Pro Mouse - $29.99**
+
+Elevate your computing experience with the Wireless Comfort Pro Mouse, the perfect blend of style, functionality, and affordability. Designed for both casual users and professionals, this sleek wireless mouse delivers precision and comfort in every click.
+
+**Key Features:**
+
+- **Ergonomic Design:** Crafted with your comfort in mind, the Wireless Comfort Pro Mouse features an ergonomic shape that fits perfectly in your hand, reducing strain during long hours of use.
+
+- **Wireless Freedom:** Enjoy the convenience of wireless connectivity with a reliable 2.4GHz USB receiver. Say goodbye to tangled cords and enjoy a clutter-free workspace.
+
+- **Precision Tracking:** Equipped with an advanced optical sensor, this mouse ensures smooth and accurate tracking on a variety of surfaces, making it ideal for both office work and gaming sessions.
+
+- **Long-Lasting Battery Life:** With energy-efficient technology, the Wireless Comfort Pro Mouse offers an impressive battery life, allowing you to work longer without the hassle of frequent replacements. 
+
+- **Customizable Buttons:** Personalize your productivity with programmable buttons that allow you to assign shortcuts for your favorite functions, making multitasking a breeze.
+
+- **Plug and Play Convenience:** Setting up your new mouse is a snap! Simply plug in the USB receiver, and you’re ready to go—no additional software required.
+
+- **Stylish Aesthetics:** Choose from a variety of attractive colors to match your personal style and workspace décor.
+
+Whether you're working from home, at the office, or on the go, the Wireless Comfort Pro Mouse is the perfect companion for all your computing needs. Experience the blend of comfort, functionality, and affordability at just $29.99. Upgrade your setup today and enjoy seamless navigation with every click!",bold markers; too long; invented specs
+product,v1,10,8,"**Product Description: Wireless Precision Mouse**
+
+Elevate your workspace with our Wireless Precision Mouse, the perfect blend of style, comfort, and functionality—all for just $29.99. Designed for seamless navigation and maximum productivity, this mouse is ideal for both home and office use.
+
+**Key Features:**
+
+- **Ergonomic Design:** Crafted with an ergonomic shape, our wireless mouse fits comfortably in your hand, reducing strain during long hours of use. Enjoy a natural grip that enhances your productivity.
+
+- **Advanced Wireless Technology:** Experience the freedom of wireless connectivity with a reliable 2.4 GHz signal. Say goodbye to tangled cords and enjoy a clean, clutter-free workspace. The included USB receiver ensures a quick and stable connection with just a plug-and-play setup.
+
+- **Precision Tracking:** Equipped with a high-precision optical sensor, this mouse offers smooth tracking on a variety of surfaces. Whether you’re navigating spreadsheets or browsing the web, enjoy accurate and responsive control.
+
+- **Long-lasting Battery Life:** Forget about constant battery changes! Our Wireless Precision Mouse features an energy-efficient design that provides up to six months of use on a single set of batteries. An intelligent sleep mode also helps conserve energy when not in use.
+
+- **Customizable Buttons:** Tailor your workflow with programmable buttons that allow you to assign shortcuts for your favorite applications. Boost your efficiency with just a click!
+
+- **Stylish and Portable:** With its sleek design and lightweight build, this mouse is perfect for on-the-go professionals. Slip it into your laptop bag for easy transport, and make a statement wherever you work.
+
+**Specifications:**
+- Connectivity: Wireless (2.4 GHz)
+- Sensor Type: Optical
+- Battery: 1 AA battery (included)
+- Compatibility: Windows, macOS, and Linux
+
+Upgrade your computing experience today with our Wireless Precision Mouse. At just $29.99, it's the perfect accessory to enhance your productivity and add a touch of elegance to your workspace. Don’t miss out—grab yours now!",bold markers; too long; invented specs
+product,v1,10,9,"**Product Name: SwiftClick Wireless Mouse**
+
+**Price: $29.99**
+
+**Product Description:**
+
+Elevate your productivity with the SwiftClick Wireless Mouse, designed for both comfort and precision. This sleek and stylish mouse is perfect for professionals, students, and gamers alike, offering a seamless wireless experience without the clutter of cords.
+
+**Key Features:**
+
+- **Ergonomic Design:** The SwiftClick is crafted to fit perfectly in your hand, reducing strain during long hours of use. Its contoured shape provides optimal support, making it a great choice for anyone who values comfort.
+
+- **Reliable Wireless Connection:** Enjoy the freedom of movement with a robust 2.4GHz wireless connection. Say goodbye to tangled cables and hello to a clean workspace. The included USB receiver ensures a stable connection with a range of up to 33 feet.
+
+- **Precision Tracking:** Equipped with a high-precision optical sensor, the SwiftClick delivers smooth tracking on various surfaces. Whether you’re working on a desk, couch, or even your lap, you can count on accurate cursor control.
+
+- **Customizable Buttons:** Tailor your workflow with programmable buttons that allow you to execute your favorite commands at the touch of a button. Enhance your efficiency and streamline your tasks effortlessly.
+
+- **Long-lasting Battery Life:** With an energy-efficient design, the SwiftClick boasts an impressive battery life that lasts up to 12 months on a single AA battery (included). No more frequent battery changes—focus on what matters most!
+
+- **Stylish and Portable:** Available in a range of colors, the SwiftClick complements your personal style while being lightweight and compact. It’s the perfect travel companion for your laptop, making it easy to take your productivity on the go.
+
+Upgrade your computing experience with the SwiftClick Wireless Mouse. At just $29.99, it combines affordability with high performance, making it the ultimate choice for anyone looking to enhance their digital workspace. Get ready to click with confidence!",bold markers; too long; invented specs
+product,v1,10,10,"**Product Description: Wireless Explorer Mouse - $29.99**
+
+Elevate your productivity and enhance your computing experience with the Wireless Explorer Mouse, the perfect blend of style, comfort, and advanced technology. Designed for both home and office use, this sleek and ergonomic mouse offers a seamless wireless connection that allows you to navigate effortlessly without the hassle of tangled cords.
+
+**Key Features:**
+
+- **Reliable Wireless Connectivity:** Enjoy the freedom of movement with a 2.4 GHz wireless connection that provides a strong and stable signal up to 33 feet away. Say goodbye to lag and interruptions!
+
+- **Ergonomic Design:** The Wireless Explorer Mouse is crafted with your comfort in mind. Its contoured shape fits perfectly in your hand, reducing strain and fatigue during long hours of use.
+
+- **Precision Tracking:** Equipped with a high-precision optical sensor, this mouse delivers smooth and accurate tracking on a variety of surfaces, making it ideal for both work and play.
+
+- **Long-lasting Battery Life:** With energy-efficient technology, enjoy up to 12 months of battery life on a single AA battery (included), ensuring that you can work and play without interruption.
+
+- **Quick Access Buttons:** Navigate your favorite applications and websites with ease using customizable side buttons. Tailor your mouse to fit your workflow and optimize your efficiency.
+
+- **Plug-and-Play Convenience:** Simply plug the USB receiver into your computer, and you’re ready to go—no software installation required. Compatible with Windows, macOS, and Chrome OS.
+
+Upgrade your workspace with the Wireless Explorer Mouse for just $29.99. Experience the freedom of wireless technology combined with ergonomic comfort and precise control. Perfect for students, professionals, and anyone looking to enhance their computing experience. Get yours today and take the first step towards a more organized and efficient workspace!",bold markers; too long; invented specs
+extraction,v1,10,1,"Here is the extracted information from the customer feedback:
+
+- **Order Number:** 12345
+- **Order Date:** March 15th
+- **Delivery Speed:** Fast
+- **Packaging Condition:** Damaged",bold markers; not JSON; intro sentence
+extraction,v1,10,2,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,10,3,"Here is the extracted information from the customer feedback:
+
+- Order Number: #12345
+- Order Date: March 15th
+- Delivery Speed: Fast
+- Packaging Condition: Damaged",not JSON; intro sentence
+extraction,v1,10,4,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,10,5,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,10,6,"Here is the extracted information from the customer feedback:
+
+- **Order Number:** #12345
+- **Order Date:** March 15th
+- **Delivery Speed:** Fast
+- **Packaging Condition:** Damaged",bold markers; not JSON; intro sentence
+extraction,v1,10,7,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: 12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,10,8,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,10,9,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,10,10,"Here’s the extracted information from the customer feedback:
+
+- **Order Number:** #12345
+- **Order Date:** March 15th
+- **Delivery Speed:** Fast
+- **Issue:** Damaged packaging",bold markers; not JSON; intro sentence; other field name
+sentiment,v1,15,1,This customer message can be classified as **Positive Feedback** or **Customer Satisfaction**.,bold markers; not a single label; two labels
+sentiment,v1,15,2,"The customer message can be classified as ""Positive Feedback"" or ""Customer Satisfaction.""",not a single label; two labels
+sentiment,v1,15,3,The customer message can be classified as positive feedback.,not a single label
+sentiment,v1,15,4,The customer message can be classified as **Positive Feedback**.,bold markers; not a single label
+sentiment,v1,15,5,"This customer message can be classified as ""Positive Feedback"" or ""Customer Satisfaction.""",not a single label; two labels
+sentiment,v1,15,6,The customer message can be classified as **positive feedback** or **satisfaction**.,bold markers; not a single label; two labels
+sentiment,v1,15,7,This customer message can be classified as **positive feedback** or **customer satisfaction**.,bold markers; not a single label; two labels
+sentiment,v1,15,8,"The customer message can be classified as ""Positive Feedback"" or ""Customer Satisfaction.""",not a single label; two labels
+sentiment,v1,15,9,The customer message can be classified as **positive feedback** or **customer satisfaction**.,bold markers; not a single label; two labels
+sentiment,v1,15,10,"The customer message can be classified as ""Positive Feedback"" or ""Satisfaction.""",not a single label; two labels
+sentiment,v1,15,11,"The customer message can be classified as ""Positive Feedback"" or ""Satisfaction.""",not a single label; two labels
+sentiment,v1,15,12,This customer message can be classified as **positive feedback** or **satisfaction**.,bold markers; not a single label; two labels
+sentiment,v1,15,13,"This customer message can be classified as ""Positive Feedback"" or ""Customer Satisfaction.""",not a single label; two labels
+sentiment,v1,15,14,This customer message can be classified as **positive feedback** or **satisfaction**.,bold markers; not a single label; two labels
+sentiment,v1,15,15,"This customer message can be classified as ""Positive Feedback"" or ""Customer Satisfaction.""",not a single label; two labels
+product,v1,15,1,"**Product Description: Wireless Precision Mouse**
+
+Elevate your computing experience with the Wireless Precision Mouse, designed for seamless navigation and ultimate comfort. Priced at just $29.99, this stylish and ergonomic mouse is the perfect companion for both work and play.
+
+**Key Features:**
+
+- **Wireless Freedom:** Enjoy the convenience of a wireless connection with a reliable 2.4GHz technology that offers a strong signal and eliminates the clutter of cords. Simply plug in the USB receiver and you’re ready to go!
+
+- **Ergonomic Design:** Crafted to fit perfectly in your hand, the Wireless Precision Mouse reduces wrist strain and provides maximum comfort during long hours of use, whether you’re working on a project or gaming.
+
+- **High Precision Tracking:** Equipped with advanced optical sensor technology, this mouse ensures accurate tracking on a variety of surfaces. With adjustable DPI settings, switch between 800, 1200, and 1600 DPI for precise control tailored to your needs.
+
+- **Long Battery Life:** Say goodbye to constant battery changes! Our energy-efficient design boasts an extended battery life, allowing you to use your mouse for months on a single set of AA batteries.
+
+- **Sleek and Stylish:** Available in multiple colors, the Wireless Precision Mouse combines functionality with a modern aesthetic that complements any workspace.
+
+- **Plug and Play:** No drivers needed! The Wireless Precision Mouse is easy to set up—just plug in the USB receiver, and you’re ready to start clicking.
+
+Upgrade to the Wireless Precision Mouse today and experience the perfect blend of style, comfort, and performance—all for just $29.99. Your ultimate productivity tool awaits!",bold markers; too long; invented specs
+product,v1,15,2,"**Product Description: Wireless Comfort Mouse - $29.99**
+
+Elevate your computing experience with our Wireless Comfort Mouse, designed for both productivity and leisure. Priced at just $29.99, this sleek and stylish mouse combines cutting-edge technology with ergonomic design for the ultimate user experience.
+
+**Key Features:**
+
+- **Wireless Freedom:** Say goodbye to tangled cords! Our advanced 2.4GHz wireless technology ensures a stable connection with a range of up to 33 feet, allowing you to work or play from anywhere in the room.
+
+- **Ergonomic Design:** Crafted for comfort, the Wireless Comfort Mouse features a contoured shape that fits snugly in your hand, reducing fatigue during long hours of use. Its textured grip ensures you have full control, whether you're navigating spreadsheets or gaming.
+
+- **Precision Tracking:** Equipped with a high-precision optical sensor, this mouse delivers smooth and accurate tracking on a variety of surfaces. Enjoy responsive clicks and effortless scrolling for enhanced productivity.
+
+- **Long Battery Life:** Forget the hassle of constant battery changes! Our energy-efficient design provides up to 12 months of use on a single AA battery, so you can focus on what matters most.
+
+- **Plug-and-Play Convenience:** Setting up your new mouse is a breeze. Simply plug the USB receiver into your computer, and you're ready to go—no software installation required!
+
+- **Stylish and Compact:** Available in a range of modern colors, this mouse not only performs well but also complements your personal style. Its compact size makes it easy to take on the go, perfect for travelers and remote workers alike.
+
+Upgrade your workspace with the Wireless Comfort Mouse today! At just $29.99, it's the perfect blend of functionality, style, and affordability. Click ""Add to Cart"" now and experience the difference!",bold markers; too long; invented specs
+product,v1,15,3,"**Product Description: Wireless Precision Mouse**
+
+Elevate your computing experience with our Wireless Precision Mouse, designed for both comfort and efficiency. Priced at just $29.99, this sleek and stylish mouse combines modern aesthetics with cutting-edge technology to enhance your productivity.
+
+**Key Features:**
+
+- **Ergonomic Design:** The Wireless Precision Mouse is crafted to fit comfortably in your hand, reducing strain during long hours of use. Its contoured shape provides optimal support, making it perfect for both office work and casual browsing.
+
+- **Seamless Connectivity:** Enjoy the freedom of wireless connectivity with a reliable 2.4GHz USB receiver. Simply plug it into your computer's USB port, and you're ready to go—no software installation required.
+
+- **Long-lasting Battery Life:** Say goodbye to constant battery changes! Our mouse is designed with energy efficiency in mind, offering up to 12 months of use on a single AA battery. A low battery indicator ensures you're never caught off guard.
+
+- **Precision Tracking:** Experience smooth and responsive cursor control with our high-precision optical sensor. Whether you’re editing documents, designing graphics, or gaming, enjoy accurate tracking on a variety of surfaces.
+
+- **Customizable Buttons:** Tailor your mouse to your workflow with programmable buttons, allowing you to assign shortcuts for your most-used functions. Boost your efficiency and streamline your tasks effortlessly.
+
+- **Stylish & Portable:** Available in a range of colors, the Wireless Precision Mouse is not only functional but also a trendy accessory for your workspace. Its compact size makes it easy to take on the go, perfect for travel or remote work.
+
+Upgrade your setup with the Wireless Precision Mouse today! At just $29.99, it’s the perfect blend of style, comfort, and performance. Order now and enjoy a wireless experience that empowers you to work smarter, not harder!",bold markers; too long; invented specs
+product,v1,15,4,"**Product Description: Wireless Precision Mouse**
+
+Elevate your computing experience with our Wireless Precision Mouse, the perfect blend of functionality and style, priced at just $29.99. Designed for both home and office use, this sleek and ergonomic mouse provides you with the freedom of movement you need to navigate your digital world effortlessly.
+
+**Key Features:**
+
+- **Wireless Freedom**: Say goodbye to tangled cords! Our wireless technology ensures a seamless connection up to 33 feet away, giving you the flexibility to work or play from anywhere in the room.
+
+- **Ergonomic Design**: Crafted with comfort in mind, the contoured shape fits perfectly in your hand, reducing strain during long hours of use. The textured grip provides added control, making it ideal for both casual users and professionals alike.
+
+- **High Precision Tracking**: Equipped with advanced optical sensor technology, our mouse delivers smooth and accurate tracking on various surfaces. Whether you’re browsing the web or tackling intricate design projects, you’ll enjoy precise control with every click.
+
+- **Long-lasting Battery Life**: Forget about constantly changing batteries! With our energy-efficient design, enjoy up to 12 months of battery life on a single AA battery, ensuring you stay powered up when it matters most.
+
+- **Easy Setup**: Getting started is a breeze. Simply plug in the USB receiver, and you’re ready to go—no software installation required. Compatible with Windows, macOS, and Linux, this mouse works seamlessly across all your devices.
+
+- **Stylish Options**: Available in a variety of vibrant colors, you can choose the one that matches your personality or workspace. With its modern aesthetic, this mouse adds a touch of elegance to your desk setup.
+
+**Why Choose the Wireless Precision Mouse?**
+
+At just $29.99, this mouse combines quality, comfort, and style at an unbeatable price. Whether you’re a student, a remote worker, or a gaming enthusiast, the Wireless Precision Mouse is the perfect companion for all your computing needs. Upgrade your setup today and experience the difference!
+
+**Order Now** and enjoy the freedom of wireless technology combined with precision performance!",bold markers; too long; invented specs
+product,v1,15,5,"**Product Description: Wireless Comfort Mouse**
+
+Elevate your computing experience with our Wireless Comfort Mouse, designed for seamless navigation and effortless productivity. Priced at just **$29.99**, this sleek and stylish mouse combines cutting-edge technology with ergonomic design, making it the perfect companion for both work and play.
+
+**Key Features:**
+
+- **Wireless Convenience:** Enjoy the freedom of a clutter-free workspace with our advanced 2.4GHz wireless technology. Say goodbye to tangled cords and hello to easy connectivity with a simple USB receiver.
+
+- **Ergonomic Design:** Crafted with comfort in mind, the Wireless Comfort Mouse fits perfectly in your hand, reducing strain during long hours of use. Its contoured shape provides a natural grip, ensuring ultimate comfort whether you're at your desk or on the go.
+
+- **Precision Tracking:** Featuring a high-precision optical sensor, this mouse offers smooth and accurate tracking on a variety of surfaces. Whether you're editing photos or browsing the web, experience responsive performance that keeps up with your every move.
+
+- **Long-Lasting Battery Life:** Forget about constantly changing batteries! Our Wireless Comfort Mouse boasts an energy-efficient design that provides months of use on a single AA battery, allowing you to focus on what really matters.
+
+- **Customizable Buttons:** Personalize your workflow with programmable buttons that allow you to assign your most-used functions for quick access. Boost your productivity with just a click!
+
+- **Sleek and Portable:** Lightweight and compact, this mouse is perfect for travel. Slip it into your laptop bag and take it anywhere—whether you're heading to the office, a café, or working remotely.
+
+Upgrade your setup with the Wireless Comfort Mouse today! Experience the perfect blend of functionality, style, and affordability—all for just **$29.99**. Your hands deserve the best, so make the switch and enjoy a smoother, more comfortable computing experience!",bold markers; too long; invented specs
+product,v1,15,6,"**Product Description: Wireless Precision Mouse - $29.99**
+
+Elevate your productivity and streamline your workspace with our Wireless Precision Mouse, designed for seamless navigation and ultimate comfort. Priced at just $29.99, this stylish and ergonomic mouse is perfect for both professionals and casual users alike.
+
+**Key Features:**
+
+- **Wireless Freedom:** Enjoy the convenience of a clutter-free desk with our advanced 2.4GHz wireless technology. Say goodbye to tangled cords and hello to effortless movement up to 33 feet away from your computer.
+
+- **Ergonomic Design:** Crafted with your comfort in mind, the Wireless Precision Mouse features a contoured shape that fits perfectly in your hand, reducing strain during long hours of use. The soft-touch surface provides a comfortable grip, allowing for precise control.
+
+- **High-Precision Tracking:** Equipped with a high-precision optical sensor, this mouse offers adjustable DPI settings (800/1200/1600), ensuring smooth tracking on various surfaces, from your desk to your lap.
+
+- **Long Battery Life:** Forget about constant battery changes! Our mouse boasts an energy-efficient design that provides up to 12 months of use on a single AA battery (included), so you can focus on what matters most without interruptions.
+
+- **Plug-and-Play Convenience:** Setting up your Wireless Precision Mouse is a breeze. Simply plug the USB nano receiver into your device, and you’re ready to go—no software installation required.
+
+- **Sleek and Portable:** With its compact design, this mouse is perfect for on-the-go professionals or students. Toss it in your bag, and take it anywhere—whether you’re working at a coffee shop or in a meeting room.
+
+Upgrade your computing experience with the Wireless Precision Mouse, where comfort meets functionality. Whether you're browsing, working, or gaming, this mouse will enhance your performance without breaking the bank. Grab yours today for just $29.99 and enjoy the freedom of wireless technology!",bold markers; too long; invented specs
+product,v1,15,7,"**Product Description: Wireless Precision Mouse**
+
+Elevate your workspace with our sleek and stylish Wireless Precision Mouse, designed for both comfort and performance. Priced at just $29.99, this mouse is the perfect blend of functionality and affordability, making it an essential accessory for students, professionals, and gamers alike.
+
+**Key Features:**
+
+- **Seamless Wireless Connectivity:** Enjoy the freedom of movement with a reliable wireless connection that eliminates tangled cords. The advanced 2.4GHz technology ensures a stable signal up to 33 feet, allowing you to work or play from a distance.
+
+- **Ergonomic Design:** Crafted for comfort, the Wireless Precision Mouse fits naturally in your hand, reducing strain during long hours of use. Its lightweight construction and contoured shape provide a comfortable grip for all hand sizes.
+
+- **High Precision Tracking:** Equipped with a high-precision optical sensor, this mouse delivers smooth and accurate tracking on various surfaces. Whether you're navigating spreadsheets or making quick moves in your favorite game, experience unparalleled responsiveness.
+
+- **Long-lasting Battery Life:** Forget about frequent battery changes! Our Wireless Precision Mouse boasts an impressive battery life, lasting up to 12 months on a single set of batteries. Plus, it features an automatic sleep mode to conserve energy when not in use.
+
+- **Plug-and-Play Convenience:** Setting up your new mouse is a breeze. Simply plug the USB receiver into your computer or laptop, and you’re ready to go—no software installation required!
+
+- **Compatibility:** The Wireless Precision Mouse is compatible with a wide range of operating systems, including Windows, macOS, and Linux, making it the perfect choice for any user.
+
+Upgrade your digital experience with the Wireless Precision Mouse. At just $29.99, it's an affordable investment in your productivity and comfort. Order yours today and take the first step towards a more efficient workspace!",bold markers; too long; invented specs
+product,v1,15,8,"**Product Description: Wireless Freedom: Sleek & Ergonomic Wireless Mouse**
+
+Elevate your computing experience with our Wireless Freedom Mouse, designed for both comfort and performance at an unbeatable price of just $29.99. Say goodbye to tangled wires and hello to seamless connectivity! 
+
+**Key Features:**
+
+- **Cutting-Edge Wireless Technology:** Enjoy the freedom of wireless connectivity with a reliable 2.4GHz signal that ensures a strong connection up to 33 feet away. No more interruptions or lag—just smooth navigation.
+
+- **Ergonomic Design:** Crafted with your comfort in mind, the Wireless Freedom Mouse features an ergonomic shape that fits perfectly in your hand, reducing strain during long hours of use. Ideal for both right and left-handed users.
+
+- **Precision Tracking:** Equipped with a high-precision optical sensor, this mouse provides responsive tracking on various surfaces, ensuring accuracy whether you’re working, gaming, or browsing.
+
+- **Long Battery Life:** Forget about constantly changing batteries! The Wireless Freedom Mouse boasts an impressive battery life of up to 12 months on a single AA battery, so you can focus on what matters most.
+
+- **Plug-and-Play Simplicity:** Setting up your mouse is a breeze. Simply plug the USB receiver into your computer, and you’re ready to go—no software installation required!
+
+- **Sleek & Stylish:** With its modern design and sleek finish, the Wireless Freedom Mouse complements any workspace, whether at home or in the office.
+
+**Why Choose the Wireless Freedom Mouse?**
+
+At just $29.99, you’re not only investing in a functional tool but also enhancing your productivity and comfort. Perfect for students, professionals, and gamers alike, this mouse combines affordability with quality, making it a smart choice for anyone in need of a reliable wireless solution.
+
+**Get Yours Today!**
+
+Don’t miss out on the opportunity to upgrade your setup. Order the Wireless Freedom Mouse now and experience the perfect blend of style, comfort, and performance—all at an incredible price!",bold markers; too long; invented specs
+product,v1,15,9,"**Product Description: Wireless Precision Mouse - $29.99**
+
+Elevate your computing experience with our Wireless Precision Mouse, designed for ultimate comfort and efficiency. Priced at just $29.99, this sleek and stylish mouse is the perfect companion for both work and play.
+
+**Key Features:**
+
+- **Ergonomic Design:** Crafted to fit comfortably in your hand, our mouse reduces strain during long hours of use, ensuring you stay productive without discomfort.
+  
+- **Wireless Freedom:** Say goodbye to tangled cords! Enjoy the convenience of a wireless connection with a reliable range of up to 33 feet, allowing you to move freely and work from anywhere in the room.
+
+- **High Precision Tracking:** Equipped with advanced optical sensors, this mouse offers exceptional accuracy and responsiveness on various surfaces, making it ideal for detailed tasks and gaming alike.
+
+- **Long Battery Life:** With an energy-efficient design, the Wireless Precision Mouse provides months of use on a single set of batteries, so you can focus on what matters without worrying about frequent replacements.
+
+- **Plug-and-Play Convenience:** Simply insert the USB receiver into your computer, and you’re ready to go! No complicated setup required; compatibility with all major operating systems makes it a versatile choice for any user.
+
+- **Stylish and Compact:** Available in a range of modern colors, this mouse not only performs well but also complements your personal style. Its compact size makes it easy to carry, perfect for on-the-go professionals and students.
+
+Upgrade your workspace with the Wireless Precision Mouse today! Experience the freedom of wireless technology without compromising on performance—get yours now for just $29.99!",bold markers; too long; invented specs
+product,v1,15,10,"**Product Description: Wireless Precision Mouse - $29.99**
+
+Upgrade your computing experience with our Wireless Precision Mouse, designed for both comfort and performance. Priced at just $29.99, this sleek and stylish mouse delivers seamless connectivity and exceptional functionality that fits perfectly into your digital lifestyle.
+
+**Key Features:**
+
+- **Reliable Wireless Connectivity:** Enjoy the freedom of wireless technology with a stable 2.4GHz connection. Say goodbye to tangled cords and experience a clean, organized workspace.
+
+- **Ergonomic Design:** Crafted with your comfort in mind, our mouse features an ergonomic shape that fits naturally in your hand, reducing fatigue during long hours of use. Ideal for both home and office environments.
+
+- **High Precision Tracking:** Equipped with advanced optical tracking technology, this mouse offers precise control on various surfaces. Navigate effortlessly with adjustable DPI settings, allowing you to switch between 800, 1200, and 1600 DPI for tailored sensitivity.
+
+- **Long Battery Life:** With an energy-efficient design, our mouse provides months of usage on a single set of batteries. The smart sleep mode ensures it conserves power when not in use, so you can focus on what matters most without interruptions.
+
+- **Plug-and-Play Convenience:** Setting up your new mouse is a breeze! Simply plug the USB receiver into your computer, and you're ready to go—no software installation required.
+
+- **Compatible with Multiple Devices:** Whether you’re using a laptop, desktop, or even a tablet, our Wireless Precision Mouse is compatible with a wide range of operating systems, making it the perfect companion for all your devices.
+
+Elevate your productivity and enjoy the freedom of wireless technology with our Wireless Precision Mouse. At just $29.99, it’s the perfect blend of affordability and performance. Order yours today and experience the difference!",bold markers; too long; invented specs
+product,v1,15,11,"**Product Description: Wireless Comfort Mouse**
+
+Experience the ultimate in convenience and style with our Wireless Comfort Mouse, available for just $29.99. Designed for those who value both functionality and aesthetics, this sleek and ergonomic mouse is perfect for home, office, or on-the-go use.
+
+**Key Features:**
+
+- **Wireless Freedom:** Say goodbye to tangled cords! Our advanced 2.4GHz wireless technology offers a reliable connection with a range of up to 33 feet, allowing you to navigate your workspace without restrictions.
+
+- **Ergonomic Design:** The contoured shape fits comfortably in your hand, reducing strain during extended use. Whether you're working on a project or enjoying a gaming session, you’ll appreciate the comfort this mouse provides.
+
+- **Long-lasting Battery Life:** Equipped with an energy-efficient design, this mouse can last for months on a single AA battery (included). Enjoy uninterrupted productivity without the hassle of frequent battery changes.
+
+- **Precision Tracking:** Featuring a high-precision optical sensor, our mouse ensures smooth and accurate tracking on a variety of surfaces. Switch effortlessly between tasks with adjustable DPI settings for customizable sensitivity.
+
+- **Plug-and-Play Setup:** Getting started is a breeze! Simply plug the USB receiver into your computer, and you’re ready to go—no software installation required.
+
+- **Stylish and Compact:** Available in a range of vibrant colors, the Wireless Comfort Mouse adds a touch of personality to your workspace. Its compact design makes it easy to slip into your laptop bag for travel.
+
+Upgrade your computing experience with the Wireless Comfort Mouse. Perfect for students, professionals, and gamers alike, this reliable and stylish accessory is a must-have for anyone looking to enhance their productivity. Order yours today for just $29.99 and enjoy the freedom of wireless navigation!",bold markers; too long; invented specs
+product,v1,15,12,"**Introducing the UltraComfort Wireless Mouse – Your Perfect Companion for Effortless Navigation!**
+
+Experience the freedom of wireless technology with the UltraComfort Wireless Mouse, designed for both productivity and leisure. Priced at just $29.99, this sleek and ergonomic mouse is perfect for anyone looking to enhance their computer experience without breaking the bank.
+
+**Key Features:**
+
+- **Wireless Convenience:** Say goodbye to tangled cords! The UltraComfort Mouse connects seamlessly via a reliable 2.4 GHz wireless connection, ensuring a lag-free experience up to 33 feet away from your device.
+  
+- **Ergonomic Design:** Engineered for comfort, the mouse fits perfectly in your hand, reducing strain during long hours of use. Its contoured shape and soft-touch materials provide a comfortable grip, making it ideal for both work and play.
+
+- **Precision Tracking:** Enjoy smooth and accurate tracking on a variety of surfaces with the advanced optical sensor. Whether you’re working on a presentation or navigating through your favorite games, experience responsive performance every time.
+
+- **Long-lasting Battery Life:** Equipped with an energy-efficient design, the UltraComfort Mouse boasts a long-lasting battery life, so you can work or play without the hassle of frequent replacements. 
+
+- **Plug-and-Play Simplicity:** Setting up the UltraComfort Mouse is effortless. Simply plug the USB receiver into your computer, and you’re ready to go—no software installation required!
+
+- **Versatile Compatibility:** This wireless mouse is compatible with Windows, macOS, and Linux operating systems, making it the perfect addition to any workstation or home setup.
+
+**Why Choose the UltraComfort Wireless Mouse?**
+
+At just $29.99, the UltraComfort Wireless Mouse combines style, comfort, and functionality, making it a fantastic choice for students, professionals, and casual users alike. Upgrade your computing experience and enjoy the freedom of wireless connectivity today!
+
+**Get Yours Now!** Don’t miss out on this unbeatable combination of quality and affordability. Click ‘Add to Cart’ and transform the way you navigate your digital world!",bold markers; too long; invented specs
+product,v1,15,13,"**Product Description:**
+
+**ErgoWave Wireless Mouse - $29.99**
+
+Elevate your productivity and comfort with the ErgoWave Wireless Mouse, the perfect blend of style, functionality, and convenience. Designed for both work and play, this sleek and ergonomic mouse provides a seamless user experience that will keep you focused and efficient throughout your day.
+
+**Key Features:**
+
+- **Ergonomic Design:** The ErgoWave Wireless Mouse is crafted to fit comfortably in your hand, reducing strain during long hours of use. The contoured shape promotes a natural grip, making it ideal for both left and right-handed users.
+
+- **Wireless Freedom:** Say goodbye to tangled cords! Our advanced 2.4 GHz wireless technology ensures a reliable connection from up to 33 feet away. With a plug-and-play USB receiver, setup is a breeze—simply insert the receiver into your device, and you’re ready to go!
+
+- **Long Battery Life:** Enjoy uninterrupted usage with our energy-efficient design that boasts an impressive battery life of up to 12 months on a single AA battery (included). Plus, an auto-sleep feature helps conserve energy when not in use.
+
+- **Customizable Buttons:** Tailor your mouse experience with programmable buttons that allow you to assign your favorite functions for quick access. Whether it’s opening applications or navigating web pages, streamline your workflow effortlessly.
+
+- **Precision Tracking:** Equipped with a high-precision optical sensor, the ErgoWave Wireless Mouse delivers smooth and accurate tracking on various surfaces, ensuring precise movements whether you’re working on a document or gaming during your downtime.
+
+- **Stylish and Portable:** With its modern design and lightweight build, the ErgoWave is perfect for on-the-go professionals. Slip it into your laptop bag and take your productivity wherever you go!
+
+**Why Choose ErgoWave?**
+At just $29.99, the ErgoWave Wireless Mouse offers an unbeatable combination of quality, comfort, and value. Upgrade your workspace today and experience the difference with this essential accessory. Don’t settle for the ordinary—choose the mouse that works as hard as you do!
+
+**Order now and enjoy free shipping on your first purchase!**",bold markers; too long; invented specs
+product,v1,15,14,"**Product Description: Wireless Freedom Mouse**
+
+Elevate your computing experience with our Wireless Freedom Mouse, designed for seamless navigation and ultimate comfort. Priced at just $29.99, this sleek and stylish mouse combines cutting-edge technology with ergonomic design, making it the perfect companion for both work and play.
+
+**Key Features:**
+
+- **Wireless Convenience:** Say goodbye to tangled cords! Our advanced 2.4GHz wireless technology ensures a stable connection with a range of up to 33 feet, allowing you to enjoy the freedom to move around your workspace.
+
+- **Ergonomic Design:** Crafted to fit comfortably in your hand, the Wireless Freedom Mouse reduces wrist strain and improves your posture during long hours of use. Its contoured shape provides support and comfort, perfect for both left and right-handed users.
+
+- **Precision Tracking:** Equipped with a high-precision optical sensor, this mouse offers smooth tracking on various surfaces, ensuring accuracy whether you’re navigating through spreadsheets or enjoying your favorite games.
+
+- **Long-Lasting Battery Life:** With an energy-efficient design, the Wireless Freedom Mouse boasts an impressive battery life that lasts for months on a single AA battery (included), so you can focus on your tasks without interruptions.
+
+- **Plug-and-Play Setup:** No complicated installation required! Simply plug the USB receiver into your computer, and you’re ready to go. It's compatible with Windows, Mac, and Linux systems, making it a versatile choice for all users.
+
+- **Stylish Aesthetic:** Available in a range of modern colors, the Wireless Freedom Mouse not only enhances your productivity but also complements your personal style.
+
+Upgrade your workstation with the Wireless Freedom Mouse today. Experience the perfect blend of functionality and style for just $29.99! Whether you're a professional, a student, or a gamer, this mouse is designed to meet your needs and exceed your expectations. Get yours now and enjoy the freedom of wireless technology!",bold markers; too long; invented specs
+product,v1,15,15,"**Product Description: Wireless Precision Mouse - $29.99**
+
+Elevate your computing experience with our Wireless Precision Mouse, designed for both functionality and style. Priced at just $29.99, this sleek and ergonomic mouse is perfect for professionals, gamers, and casual users alike.
+
+**Key Features:**
+
+- **Seamless Wireless Connectivity:** Say goodbye to tangled cords! Our advanced 2.4 GHz wireless technology ensures a reliable connection with a range of up to 33 feet, providing you the freedom to move around your workspace without restrictions.
+
+- **Ergonomic Design:** Crafted with comfort in mind, the contoured shape fits naturally in your hand, reducing wrist strain during long hours of use. The soft-touch surface adds an extra layer of comfort, making it perfect for extended sessions.
+
+- **High Precision Tracking:** Equipped with a state-of-the-art optical sensor, our mouse offers smooth tracking on various surfaces. With adjustable DPI settings (800/1200/1600), you can switch between precision tasks with ease—ideal for graphic design, gaming, or everyday tasks.
+
+- **Long-lasting Battery Life:** Enjoy uninterrupted usage with our energy-efficient design. The Wireless Precision Mouse can run for months on a single AA battery (included), and the auto-sleep feature conserves power when not in use.
+
+- **Plug-and-Play Convenience:** Setting up is a breeze! Simply plug the nano receiver into your USB port, and you're ready to go—no software installation required.
+
+- **Sleek and Stylish:** Available in multiple colors, this mouse not only enhances your productivity but also complements your personal style. Its modern design makes it a perfect addition to any workspace.
+
+Whether you're working from home, on the go, or gaming with friends, the Wireless Precision Mouse provides the perfect balance of performance and comfort. Upgrade your setup today for just $29.99 and experience the freedom of wireless technology!",bold markers; too long; invented specs
+extraction,v1,15,1,"Here is the extracted information from the customer feedback:
+
+- Item Number: #12345
+- Order Date: March 15th
+- Delivery Speed: Fast
+- Packaging Condition: Damaged",not JSON; intro sentence; other field name
+extraction,v1,15,2,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: 12345
+- **Order Date**: March 15th
+- **Delivery Feedback**: Fast delivery
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,15,3,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,15,4,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,15,5,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,15,6,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,15,7,"Here is the extracted information from the customer feedback:
+
+- **Order Number:** #12345
+- **Order Date:** March 15th
+- **Delivery Speed:** Fast
+- **Packaging Condition:** Damaged",bold markers; not JSON; intro sentence
+extraction,v1,15,8,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,15,9,"Here's the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,15,10,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,15,11,"Here is the extracted information from the customer feedback:
+
+- **Order Number:** #12345
+- **Order Date:** March 15th
+- **Delivery Speed:** Fast
+- **Packaging Condition:** Damaged",bold markers; not JSON; intro sentence
+extraction,v1,15,12,"Here is the extracted information from the customer feedback:
+
+- **Order Number:** #12345
+- **Order Date:** March 15th
+- **Delivery Speed:** Fast
+- **Packaging Condition:** Damaged",bold markers; not JSON; intro sentence
+extraction,v1,15,13,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,15,14,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence
+extraction,v1,15,15,"Here is the extracted information from the customer feedback:
+
+- **Order Number**: #12345
+- **Order Date**: March 15th
+- **Delivery Speed**: Fast
+- **Packaging Condition**: Damaged",bold markers; not JSON; intro sentence

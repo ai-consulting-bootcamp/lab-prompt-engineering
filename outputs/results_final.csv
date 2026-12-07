@@ -1,0 +1,694 @@
+task,version,test,run,output,failure
+sentiment,v3_final,15,1,positive,
+sentiment,v3_final,15,2,positive,
+sentiment,v3_final,15,3,positive,
+sentiment,v3_final,15,4,positive,
+sentiment,v3_final,15,5,positive,
+sentiment,v3_final,15,6,positive,
+sentiment,v3_final,15,7,positive,
+sentiment,v3_final,15,8,positive,
+sentiment,v3_final,15,9,positive,
+sentiment,v3_final,15,10,positive,
+sentiment,v3_final,15,11,positive,
+sentiment,v3_final,15,12,positive,
+sentiment,v3_final,15,13,positive,
+sentiment,v3_final,15,14,positive,
+sentiment,v3_final,15,15,positive,
+product,v3_final,15,1,"Headline: Effortless Navigation at Your Fingertips  
+Description: Experience seamless control with this wireless mouse, designed for comfort and efficiency. At $29.99, it’s the perfect addition to enhance your computing experience.  
+Features:  
+- Wireless connectivity for freedom of movement  
+- Ergonomic design for comfortable use  
+- Compatible with various devices  ",outside 50-70 words
+product,v3_final,15,2,"Headline: Effortless Navigation, Stylish Design  
+Description: Upgrade your computing experience with this wireless mouse, designed for comfort and precision. Priced at $29.99, it enhances productivity while adding a touch of style to your setup.  
+Features:  
+- Wireless convenience  
+- Ergonomic shape  
+- Sleek design  ",outside 50-70 words
+product,v3_final,15,3,"Headline: Effortless Navigation with Style  
+Description: Enhance your computing experience with this sleek wireless mouse, designed for comfort and precision. At $29.99, it combines functionality with modern aesthetics.  
+Features:  
+- Wireless connectivity for easy use  
+- Ergonomic design for comfortable handling  
+- Compatible with various devices  ",outside 50-70 words
+product,v3_final,15,4,"Headline: Effortless Navigation at Your Fingertips  
+Description: Upgrade your workspace with this wireless mouse, designed for comfort and precision. At $29.99, it offers a seamless experience for both work and play.  
+Features:  
+- Wireless connectivity for freedom of movement  
+- Ergonomic design for comfortable use  
+- Compatible with multiple devices  ",
+product,v3_final,15,5,"Headline: Navigate with Ease and Style  
+Description: Experience seamless control with this wireless mouse, designed for comfort and efficiency. Priced at $29.99, it's perfect for both work and play.  
+Features:  
+- Ergonomic design for comfort  
+- Wireless connectivity for freedom  
+- Compatible with various devices  ",outside 50-70 words
+product,v3_final,15,6,"Headline: Effortless Navigation, Modern Design  
+Description: Enhance your computing experience with this wireless mouse, designed for comfort and precision. At $29.99, it seamlessly combines style and functionality for any workspace.  
+Features:  
+- Ergonomic shape for comfortable use  
+- Wireless technology for easy connectivity  
+- Sleek design that complements any setup  ",
+product,v3_final,15,7,"Headline: Navigate with Ease  
+Description: Experience seamless control with this wireless mouse, designed for comfort and efficiency. At $29.99, it enhances your productivity whether at home or in the office.  
+Features:  
+- Ergonomic design for comfortable use  
+- Wireless connectivity for clutter-free workspace  
+- Compatible with various devices  ",outside 50-70 words
+product,v3_final,15,8,"Headline: Effortless Navigation at Your Fingertips  
+Description: Enhance your productivity with this wireless mouse, designed for seamless navigation. Priced at $29.99, it offers convenience and comfort for all your computing needs.  
+Features:  
+- Wireless connectivity for easy use  
+- Ergonomic design for comfort  
+- Compatible with various devices  ",outside 50-70 words
+product,v3_final,15,9,"Headline: Effortless Control at Your Fingertips  
+Description: Enhance your computing experience with this wireless mouse, designed for comfort and precision. Priced at $29.99, it's the perfect accessory for any workspace.  
+Features:  
+- Ergonomic design for comfort  
+- Wireless connectivity for convenience  
+- Compatible with various devices  ",outside 50-70 words
+product,v3_final,15,10,"Headline: Navigate with Ease  
+Description: Experience seamless control with this wireless mouse, designed for comfort and efficiency. At $29.99, it’s perfect for both work and leisure.  
+Features:  
+- Wireless connectivity  
+- Ergonomic design  
+- Compatible with various devices  ",outside 50-70 words
+product,v3_final,15,11,"Headline: Navigate with Ease and Style  
+Description: Experience seamless control with this wireless mouse, designed for comfort and efficiency. Priced at $29.99, it enhances your productivity at home or in the office.  
+Features:  
+- Ergonomic design for comfort  
+- Wireless connectivity for convenience  
+- Compatible with multiple devices  ",outside 50-70 words
+product,v3_final,15,12,"Headline: Navigate with Ease and Style  
+Description: Enhance your computing experience with this sleek wireless mouse, designed for comfort and precision. At $29.99, it offers a seamless connection for both work and play.  
+Features:  
+- Ergonomic design for comfortable use  
+- Wireless connectivity for freedom of movement  
+- Compatible with various devices  ",
+product,v3_final,15,13,"Headline: Navigate with Ease and Comfort  
+Description: Enhance your computing experience with this wireless mouse, designed for seamless navigation. At $29.99, it offers both convenience and style for any workspace.  
+Features:  
+- Wireless connectivity for freedom of movement  
+- Ergonomic design for comfortable use  
+- Compatible with various devices  ",outside 50-70 words
+product,v3_final,15,14,"Headline: Navigate with Ease  
+Description: Enhance your computing experience with this wireless mouse, designed for comfort and efficiency. At $29.99, it offers seamless navigation without the clutter of wires.  
+Features:  
+- Ergonomic design for comfortable use  
+- Wireless connectivity for freedom of movement  
+- Compatible with various devices  ",outside 50-70 words
+product,v3_final,15,15,"Headline: Navigate with Ease  
+Description: Enhance your computing experience with this wireless mouse, designed for comfort and precision. Priced at $29.99, it offers the freedom of movement without the hassle of cords.  
+Features:  
+- Wireless connectivity  
+- Ergonomic design  
+- Compatible with various devices  ",outside 50-70 words
+extraction_hard,v3_final,15,1,"1. List every order number in the feedback with its date:
+   - Keyboard: #12345 on March 15th
+   - Mouse: #67890 on March 18th
+
+2. For each order, quote the words of the feedback about its delivery and about its packaging:
+   - Keyboard (#12345): 
+     - Delivery: ""arrived fast""
+     - Packaging: ""the keyboard box was fine""
+   - Mouse (#67890): 
+     - Delivery: ""the mouse took almost three weeks""
+     - Packaging: ""the mouse box was crushed""
+
+3. Decide the value for each field:
+   - Keyboard (#12345):
+     - Delivery: ""fast""
+     - Packaging: ""intact""
+   - Mouse (#67890):
+     - Delivery: ""slow""
+     - Packaging: ""damaged""
+
+FINAL JSON: {""orders"": [{""order_number"": ""#12345"", ""order_date"": ""March 15th"", ""delivery"": ""fast"", ""packaging"": ""intact""}, {""order_number"": ""#67890"", ""order_date"": ""March 18th"", ""delivery"": ""slow"", ""packaging"": ""damaged""}]}",
+extraction_hard,v3_final,15,2,"1. Orders listed with their dates:
+   - Order #12345: March 15th
+   - Order #67890: March 18th
+
+2. Feedback about delivery and packaging for each order:
+   - For order #12345:
+     - Delivery: ""The keyboard arrived fast.""
+     - Packaging: ""The keyboard box was fine.""
+   - For order #67890:
+     - Delivery: ""The mouse took almost three weeks."" (implying slow delivery)
+     - Packaging: ""The mouse box was crushed."" (implying damaged packaging)
+
+3. Decided values:
+   - Order #12345:
+     - order_number: ""#12345""
+     - order_date: ""March 15th""
+     - delivery: ""fast""
+     - packaging: ""intact""
+   - Order #67890:
+     - order_number: ""#67890""
+     - order_date: ""March 18th""
+     - delivery: ""slow""
+     - packaging: ""damaged""
+
+FINAL JSON: {""orders"": [{""order_number"": ""#12345"", ""order_date"": ""March 15th"", ""delivery"": ""fast"", ""packaging"": ""intact""}, {""order_number"": ""#67890"", ""order_date"": ""March 18th"", ""delivery"": ""slow"", ""packaging"": ""damaged""}]}",
+extraction_hard,v3_final,15,3,"1. List every order number in the feedback with its date:
+   - Order #12345, Date: March 15th
+   - Order #67890, Date: March 18th
+
+2. For each order, quote the words of the feedback about its delivery and about its packaging:
+   - Order #12345:
+     - Delivery: ""The keyboard arrived fast""
+     - Packaging: ""the keyboard box was fine""
+   - Order #67890:
+     - Delivery: ""the mouse took almost three weeks""
+     - Packaging: ""the mouse box was crushed""
+
+3. Decide the value for each field:
+   - Order #12345:
+     - Delivery: ""fast""
+     - Packaging: ""intact""
+   - Order #67890:
+     - Delivery: ""slow""
+     - Packaging: ""damaged""
+
+FINAL JSON: {""orders"": [{""order_number"": ""#12345"", ""order_date"": ""March 15th"", ""delivery"": ""fast"", ""packaging"": ""intact""}, {""order_number"": ""#67890"", ""order_date"": ""March 18th"", ""delivery"": ""slow"", ""packaging"": ""damaged""}]}",
+extraction_hard,v3_final,15,4,"1. List of order numbers with their dates:
+   - Order #12345 on March 15th
+   - Order #67890 on March 18th
+
+2. Feedback quotes:
+   - For order #12345: ""The keyboard arrived fast"" (delivery), ""the keyboard box was fine"" (packaging)
+   - For order #67890: ""the mouse took almost three weeks"" (delivery), ""the mouse box was crushed"" (packaging)
+
+3. Deciding the values for each field:
+   - Order #12345:
+     - Delivery: ""fast""
+     - Packaging: ""intact"" (since ""fine"" suggests no damage)
+   - Order #67890:
+     - Delivery: ""slow"" (since it took almost three weeks)
+     - Packaging: ""damaged"" (since ""crushed"" indicates damage)
+
+FINAL JSON: {""orders"": [{""order_number"": ""#12345"", ""order_date"": ""March 15th"", ""delivery"": ""fast"", ""packaging"": ""intact""}, {""order_number"": ""#67890"", ""order_date"": ""March 18th"", ""delivery"": ""slow"", ""packaging"": ""damaged""}]}",
+extraction_hard,v3_final,15,5,"1. The orders in the feedback are:
+   - Order number: #12345, Order date: March 15th
+   - Order number: #67890, Order date: March 18th
+
+2. For each order:
+   - Order #12345:
+     - Delivery: ""The keyboard arrived fast""
+     - Packaging: ""The keyboard box was fine""
+   - Order #67890:
+     - Delivery: ""the mouse took almost three weeks""
+     - Packaging: ""the mouse box was crushed""
+
+3. Based on the quotes:
+   - Order #12345:
+     - Delivery: fast
+     - Packaging: intact
+   - Order #67890:
+     - Delivery: slow
+     - Packaging: damaged
+
+FINAL JSON: {""orders"": [{""order_number"": ""#12345"", ""order_date"": ""March 15th"", ""delivery"": ""fast"", ""packaging"": ""intact""}, {""order_number"": ""#67890"", ""order_date"": ""March 18th"", ""delivery"": ""slow"", ""packaging"": ""damaged""}]}",
+extraction_hard,v3_final,15,6,"1. The orders in the feedback are:
+   - Order #12345 on March 15th
+   - Order #67890 on March 18th
+
+2. For each order:
+   - Order #12345:
+     - Delivery: ""The keyboard arrived fast.""
+     - Packaging: ""the keyboard box was fine.""
+   - Order #67890:
+     - Delivery: ""the mouse took almost three weeks.""
+     - Packaging: ""the mouse box was crushed.""
+
+3. Deciding the values:
+   - For Order #12345:
+     - Delivery: ""fast"" (as stated in the feedback)
+     - Packaging: ""intact"" (the box was fine)
+   - For Order #67890:
+     - Delivery: ""slow"" (took almost three weeks)
+     - Packaging: ""damaged"" (the box was crushed)
+
+FINAL JSON: {""orders"": [{""order_number"": ""#12345"", ""order_date"": ""March 15th"", ""delivery"": ""fast"", ""packaging"": ""intact""}, {""order_number"": ""#67890"", ""order_date"": ""March 18th"", ""delivery"": ""slow"", ""packaging"": ""damaged""}]}",
+extraction_hard,v3_final,15,7,"1. The order numbers and their corresponding dates are:
+   - Keyboard: #12345 on March 15th
+   - Mouse: #67890 on March 18th
+
+2. For each order, the relevant feedback is:
+   - Keyboard (#12345): ""The keyboard arrived fast"" (delivery), ""the keyboard box was fine"" (packaging)
+   - Mouse (#67890): ""the mouse took almost three weeks"" (delivery), ""the mouse box was crushed"" (packaging)
+
+3. Based on the feedback:
+   - For the keyboard (#12345):
+     - Delivery: ""fast""
+     - Packaging: ""intact""
+   - For the mouse (#67890):
+     - Delivery: ""slow""
+     - Packaging: ""damaged""
+
+FINAL JSON: {""orders"": [{""order_number"": ""#12345"", ""order_date"": ""March 15th"", ""delivery"": ""fast"", ""packaging"": ""intact""}, {""order_number"": ""#67890"", ""order_date"": ""March 18th"", ""delivery"": ""slow"", ""packaging"": ""damaged""}]}",
+extraction_hard,v3_final,15,8,"1. The orders listed in the feedback are:
+   - Order #12345 on March 15th
+   - Order #67890 on March 18th
+
+2. For each order:
+   - Order #12345:
+     - Delivery: ""The keyboard arrived fast""
+     - Packaging: ""the keyboard box was fine""
+   - Order #67890:
+     - Delivery: ""the mouse took almost three weeks""
+     - Packaging: ""the mouse box was crushed""
+
+3. Based on the quotes:
+   - For order #12345:
+     - Delivery: ""fast""
+     - Packaging: ""intact""
+   - For order #67890:
+     - Delivery: ""slow""
+     - Packaging: ""damaged""
+
+FINAL JSON: {""orders"": [{""order_number"": ""#12345"", ""order_date"": ""March 15th"", ""delivery"": ""fast"", ""packaging"": ""intact""}, {""order_number"": ""#67890"", ""order_date"": ""March 18th"", ""delivery"": ""slow"", ""packaging"": ""damaged""}]}",
+extraction_hard,v3_final,15,9,"1. List of order numbers with their dates:
+   - Order #12345 on March 15th
+   - Order #67890 on March 18th
+
+2. Feedback quotes for each order:
+   - Order #12345: 
+     - Delivery: ""The keyboard arrived fast""
+     - Packaging: ""the keyboard box was fine""
+   - Order #67890:
+     - Delivery: ""the mouse took almost three weeks""
+     - Packaging: ""the mouse box was crushed""
+
+3. Decide the values for each field:
+   - Order #12345:
+     - Delivery: ""fast"" (based on the feedback)
+     - Packaging: ""intact"" (the box was fine)
+   - Order #67890:
+     - Delivery: ""slow"" (it took almost three weeks)
+     - Packaging: ""damaged"" (the box was crushed)
+
+FINAL JSON: {""orders"": [{""order_number"": ""#12345"", ""order_date"": ""March 15th"", ""delivery"": ""fast"", ""packaging"": ""intact""}, {""order_number"": ""#67890"", ""order_date"": ""March 18th"", ""delivery"": ""slow"", ""packaging"": ""damaged""}]}",
+extraction_hard,v3_final,15,10,"1. Order numbers and dates:
+   - Order #12345 on March 15th
+   - Order #67890 on March 18th
+
+2. Feedback about delivery and packaging:
+   - For order #12345:
+     - Delivery: ""The keyboard arrived fast""
+     - Packaging: ""the keyboard box was fine""
+   - For order #67890:
+     - Delivery: ""the mouse took almost three weeks""
+     - Packaging: ""the mouse box was crushed""
+
+3. Deciding the values:
+   - Order #12345:
+     - Delivery: ""fast""
+     - Packaging: ""intact""
+   - Order #67890:
+     - Delivery: ""slow""
+     - Packaging: ""damaged""
+
+FINAL JSON: {""orders"": [{""order_number"": ""#12345"", ""order_date"": ""March 15th"", ""delivery"": ""fast"", ""packaging"": ""intact""}, {""order_number"": ""#67890"", ""order_date"": ""March 18th"", ""delivery"": ""slow"", ""packaging"": ""damaged""}]}",
+extraction_hard,v3_final,15,11,"1. The order numbers and their corresponding dates are:
+   - Keyboard: #12345 on March 15th
+   - Mouse: #67890 on March 18th
+
+2. For the keyboard (#12345):
+   - Delivery: ""arrived fast""
+   - Packaging: ""the keyboard box was fine""
+
+   For the mouse (#67890):
+   - Delivery: ""the mouse took almost three weeks"" (implying slow delivery)
+   - Packaging: ""the mouse box was crushed""
+
+3. Based on the feedback:
+   - For the keyboard (#12345):
+     - Delivery: ""fast""
+     - Packaging: ""intact""
+   - For the mouse (#67890):
+     - Delivery: ""slow""
+     - Packaging: ""damaged""
+
+FINAL JSON: {""orders"": [{""order_number"": ""#12345"", ""order_date"": ""March 15th"", ""delivery"": ""fast"", ""packaging"": ""intact""}, {""order_number"": ""#67890"", ""order_date"": ""March 18th"", ""delivery"": ""slow"", ""packaging"": ""damaged""}]}",
+extraction_hard,v3_final,15,12,"1. The order numbers and their dates:
+   - Keyboard: #12345 on March 15th
+   - Mouse: #67890 on March 18th
+
+2. Feedback about delivery and packaging:
+   - Keyboard (#12345): 
+     - Delivery: ""arrived fast""
+     - Packaging: ""The keyboard box was fine""
+   - Mouse (#67890): 
+     - Delivery: ""took almost three weeks""
+     - Packaging: ""the mouse box was crushed""
+
+3. Deciding the values:
+   - For the keyboard (#12345):
+     - Delivery: ""fast""
+     - Packaging: ""intact""
+   - For the mouse (#67890):
+     - Delivery: ""slow""
+     - Packaging: ""damaged""
+
+FINAL JSON: {""orders"": [{""order_number"": ""#12345"", ""order_date"": ""March 15th"", ""delivery"": ""fast"", ""packaging"": ""intact""}, {""order_number"": ""#67890"", ""order_date"": ""March 18th"", ""delivery"": ""slow"", ""packaging"": ""damaged""}]}",
+extraction_hard,v3_final,15,13,"1. The order numbers and dates extracted from the feedback are:
+   - Keyboard: #12345 on March 15th
+   - Mouse: #67890 on March 18th
+
+2. For each order:
+   - Keyboard (#12345):
+     - Delivery: ""The keyboard arrived fast""
+     - Packaging: ""the keyboard box was fine""
+   - Mouse (#67890):
+     - Delivery: ""the mouse took almost three weeks""
+     - Packaging: ""the mouse box was crushed""
+
+3. Based on the feedback:
+   - For the keyboard (#12345):
+     - Delivery: fast
+     - Packaging: intact
+   - For the mouse (#67890):
+     - Delivery: slow
+     - Packaging: damaged
+
+FINAL JSON: {""orders"": [{""order_number"": ""#12345"", ""order_date"": ""March 15th"", ""delivery"": ""fast"", ""packaging"": ""intact""}, {""order_number"": ""#67890"", ""order_date"": ""March 18th"", ""delivery"": ""slow"", ""packaging"": ""damaged""}]}",
+extraction_hard,v3_final,15,14,"1. The order numbers and their dates from the feedback are:
+   - #12345 on March 15th
+   - #67890 on March 18th
+
+2. For each order, the feedback mentions:
+   - Order #12345: Delivery - ""arrived fast"", Packaging - ""the keyboard box was fine""
+   - Order #67890: Delivery - ""took almost three weeks"", Packaging - ""the mouse box was crushed""
+
+3. Based on the quotes:
+   - For order #12345:
+     - Delivery: ""fast""
+     - Packaging: ""intact"" (the box was fine)
+   - For order #67890:
+     - Delivery: ""slow"" (took almost three weeks)
+     - Packaging: ""damaged"" (the box was crushed)
+
+FINAL JSON: {""orders"": [{""order_number"": ""#12345"", ""order_date"": ""March 15th"", ""delivery"": ""fast"", ""packaging"": ""intact""}, {""order_number"": ""#67890"", ""order_date"": ""March 18th"", ""delivery"": ""slow"", ""packaging"": ""damaged""}]}",
+extraction_hard,v3_final,15,15,"1. Order numbers and dates:
+   - Keyboard: #12345, March 15th
+   - Mouse: #67890, March 18th
+
+2. Feedback about delivery and packaging:
+   - For keyboard (#12345): 
+     - Delivery: ""arrived fast""
+     - Packaging: ""the keyboard box was fine""
+   - For mouse (#67890):
+     - Delivery: ""took almost three weeks""
+     - Packaging: ""the mouse box was crushed""
+
+3. Deciding the values:
+   - Keyboard (#12345):
+     - Delivery: ""fast""
+     - Packaging: ""intact""
+   - Mouse (#67890):
+     - Delivery: ""slow""
+     - Packaging: ""damaged""
+
+FINAL JSON: {""orders"": [{""order_number"": ""#12345"", ""order_date"": ""March 15th"", ""delivery"": ""fast"", ""packaging"": ""intact""}, {""order_number"": ""#67890"", ""order_date"": ""March 18th"", ""delivery"": ""slow"", ""packaging"": ""damaged""}]}",
+extraction_hard,v1,15,1,"Here is the extracted information from the customer feedback:
+
+- **Items Ordered**:
+  - **Keyboard**: 
+    - Order Number: #12345
+    - Order Date: March 15th
+    - Arrival Status: Arrived quickly
+    - Condition of Box: Fine
+  - **Mouse**: 
+    - Order Number: #67890
+    - Order Date: March 18th
+    - Arrival Status: Took almost three weeks to arrive
+    - Condition of Box: Crushed",not valid JSON
+extraction_hard,v1,15,2,"Here is the extracted information from the customer feedback:
+
+- **Items Ordered**:
+  1. Keyboard
+     - Order Number: #12345
+     - Order Date: March 15th
+     - Arrival: Fast
+     - Box Condition: Fine
+  2. Mouse
+     - Order Number: #67890
+     - Order Date: March 18th
+     - Arrival: Took almost three weeks
+     - Box Condition: Crushed",not valid JSON
+extraction_hard,v1,15,3,"Here is the extracted information from the customer feedback:
+
+- **Items Ordered**:
+  - Keyboard
+    - Order Number: #12345
+    - Order Date: March 15th
+    - Delivery: Arrived fast
+    - Box Condition: Fine
+  - Mouse
+    - Order Number: #67890
+    - Order Date: March 18th
+    - Delivery: Took almost three weeks
+    - Box Condition: Crushed",not valid JSON
+extraction_hard,v1,15,4,"Here is the extracted information from the customer feedback:
+
+- **Items Ordered**:
+  - Keyboard
+    - Order Number: #12345
+    - Order Date: March 15th
+    - Delivery: Arrived fast
+    - Box Condition: Fine
+  - Mouse
+    - Order Number: #67890
+    - Order Date: March 18th
+    - Delivery: Took almost three weeks
+    - Box Condition: Crushed",not valid JSON
+extraction_hard,v1,15,5,"Here is the extracted information from the customer feedback:
+
+- **Items Ordered:**
+  1. Keyboard
+     - Order Number: #12345
+     - Order Date: March 15th
+     - Delivery Status: Arrived fast
+     - Box Condition: Fine
+  2. Mouse
+     - Order Number: #67890
+     - Order Date: March 18th
+     - Delivery Status: Took almost three weeks
+     - Box Condition: Crushed",not valid JSON
+extraction_hard,v1,15,6,"Here is the extracted information from the customer feedback:
+
+- **Items Ordered**:
+  - Keyboard
+    - Order Number: #12345
+    - Order Date: March 15th
+    - Delivery: Arrived fast
+    - Box Condition: Fine
+  - Mouse
+    - Order Number: #67890
+    - Order Date: March 18th
+    - Delivery: Took almost three weeks
+    - Box Condition: Crushed",not valid JSON
+extraction_hard,v1,15,7,"Here is the extracted information from the customer feedback:
+
+- **Items Ordered**: 
+  - Keyboard (#12345)
+    - Order Date: March 15th
+    - Delivery: Arrived fast
+    - Box Condition: Fine
+  - Mouse (#67890)
+    - Order Date: March 18th
+    - Delivery: Took almost three weeks
+    - Box Condition: Crushed",not valid JSON
+extraction_hard,v1,15,8,"Here is the extracted information from the customer feedback:
+
+- **Items ordered:**
+  - Keyboard
+    - Item Number: #12345
+    - Order Date: March 15th
+    - Delivery: Arrived fast
+    - Box Condition: Fine
+  - Mouse
+    - Item Number: #67890
+    - Order Date: March 18th
+    - Delivery: Took almost three weeks
+    - Box Condition: Crushed",not valid JSON
+extraction_hard,v1,15,9,"Here is the extracted information from the customer feedback:
+
+- **Items Ordered:**
+  - Keyboard
+    - Order Number: #12345
+    - Order Date: March 15th
+    - Delivery Status: Arrived fast
+    - Box Condition: Fine
+  - Mouse
+    - Order Number: #67890
+    - Order Date: March 18th
+    - Delivery Status: Took almost three weeks
+    - Box Condition: Crushed",not valid JSON
+extraction_hard,v1,15,10,"Here is the extracted information from the customer feedback:
+
+- **Items Ordered**:
+  1. **Keyboard**
+     - Order Number: #12345
+     - Order Date: March 15th
+     - Delivery Status: Arrived fast
+     - Condition of Box: Fine
+  2. **Mouse**
+     - Order Number: #67890
+     - Order Date: March 18th
+     - Delivery Status: Took almost three weeks
+     - Condition of Box: Crushed",not valid JSON
+extraction_hard,v1,15,11,"Here is the extracted information from the customer feedback:
+
+- **Ordered Items:**
+  - **Keyboard**
+    - Order Number: #12345
+    - Order Date: March 15th
+    - Arrival: Fast
+    - Box Condition: Fine
+  - **Mouse**
+    - Order Number: #67890
+    - Order Date: March 18th
+    - Arrival: Took almost three weeks
+    - Box Condition: Crushed",not valid JSON
+extraction_hard,v1,15,12,"Here’s the extracted information from the customer feedback:
+
+- **Items Ordered**: 
+  - Keyboard (#12345)
+    - Order Date: March 15th
+    - Delivery: Arrived quickly
+    - Box Condition: Fine
+  - Mouse (#67890)
+    - Order Date: March 18th
+    - Delivery: Took almost three weeks
+    - Box Condition: Crushed",not valid JSON
+extraction_hard,v1,15,13,"Here is the extracted information from the customer feedback:
+
+- **Items Ordered**: 
+  - Keyboard
+    - Order Number: #12345
+    - Order Date: March 15th
+    - Delivery Status: Arrived fast
+    - Box Condition: Fine
+  - Mouse
+    - Order Number: #67890
+    - Order Date: March 18th
+    - Delivery Status: Took almost three weeks
+    - Box Condition: Crushed",not valid JSON
+extraction_hard,v1,15,14,"Here is the extracted information from the customer feedback:
+
+- **Items Ordered**:
+  - Keyboard
+    - Order Number: #12345
+    - Order Date: March 15th
+    - Delivery: Fast
+    - Box Condition: Fine
+  - Mouse
+    - Order Number: #67890
+    - Order Date: March 18th
+    - Delivery: Took almost three weeks
+    - Box Condition: Crushed",not valid JSON
+extraction_hard,v1,15,15,"Here is the extracted information from the customer feedback:
+
+- **Items Ordered**:
+  - Keyboard
+    - Order Number: #12345
+    - Order Date: March 15th
+    - Arrival: Fast
+    - Box Condition: Fine
+  - Mouse
+    - Order Number: #67890
+    - Order Date: March 18th
+    - Arrival: Took almost three weeks
+    - Box Condition: Crushed",not valid JSON
+product,v3b_final,15,1,"Headline: Navigate with Ease and Style  
+Description: Experience seamless control with this wireless mouse, designed for comfort and precision in your daily tasks. At $29.99, it combines functionality with a sleek design, making it a perfect addition to your workspace.  
+Features:  
+- Ergonomic design for comfortable use  
+- Convenient wireless connectivity  
+- Compatible with various devices  ",
+product,v3b_final,15,2,"Headline: Navigate with Precision and Ease  
+Description: Experience effortless navigation with this wireless mouse, designed for comfort and accuracy. At a price of $29.99, it enhances your productivity whether at home or in the office.  
+Features:  
+- Ergonomic design for comfortable use  
+- Wireless connectivity for hassle-free operation  
+- Compatible with various devices and operating systems  ",
+product,v3b_final,15,3,"Headline: Navigate with Ease and Style  
+Description: Experience seamless movement with this stylish wireless mouse, designed for comfort and precision. At just $29.99, it enhances your productivity while adding a modern touch to your workspace.  
+Features:  
+- Ergonomic design for comfortable use  
+- Wireless connectivity for clutter-free workspaces  
+- Compatible with most operating systems  ",
+product,v3b_final,15,4,"Headline: Effortless Control, Wireless Freedom  
+Description: Enhance your productivity with this sleek wireless mouse, designed for comfort and precision. At $29.99, it offers a seamless experience for both work and play, keeping your desktop clutter-free.  
+Features:  
+- Ergonomic design for comfortable use  
+- Wireless connectivity for easy mobility  
+- Compatible with various devices",
+product,v3b_final,15,5,"Headline: Effortless Navigation, Uncluttered Space  
+Description: Enhance your computing experience with this sleek wireless mouse, designed for comfort and ease of use. At just $29.99, it eliminates the hassle of tangled cords and offers a modern touch to your workspace.  
+Features:  
+- Ergonomic design for comfortable use  
+- Wireless technology for hassle-free connectivity  
+- Compatible with various devices and operating systems  ",
+product,v3b_final,15,6,"Headline: Effortless Navigation at Your Fingertips  
+Description: Enhance your computing experience with this sleek wireless mouse, designed for comfort and precision. Available for $29.99, it offers the freedom of movement without the hassle of tangled cords.  
+Features:  
+- Ergonomic design for comfortable use  
+- Wireless connectivity for easy mobility  
+- Compatible with various devices  ",
+product,v3b_final,15,7,"Headline: Navigate with Ease and Style  
+Description: Experience seamless control with this stylish wireless mouse, designed for comfort and precision. Priced at $29.99, it enhances your productivity while adding a sleek touch to your workspace.  
+Features:  
+- Ergonomic design for comfortable use  
+- Wireless connectivity for a clutter-free desk  
+- Compatible with various devices and operating systems  ",
+product,v3b_final,15,8,"Headline: Smooth Navigation, Effortless Control  
+Description: Experience seamless computing with this wireless mouse, designed for comfort and precision. At $29.99, it offers a clutter-free workspace while enhancing your productivity.  
+Features:  
+- Ergonomic design for comfortable use  
+- Wireless connectivity for a tidy desk  
+- Compatible with various devices  ",outside 50-70 words
+product,v3b_final,15,9,"Headline: Effortless Navigation, Anywhere You Go  
+Description: Experience seamless control with this wireless mouse, designed for comfort and efficiency. Priced at $29.99, it’s the perfect companion for both work and play.  
+Features:  
+- Ergonomic design for comfortable use  
+- Wireless connectivity for freedom of movement  
+- Compact size for easy portability  ",
+product,v3b_final,15,10,"Headline: Effortless Navigation, Maximum Comfort  
+Description: Experience seamless control with this wireless mouse, designed for both comfort and precision. At $29.99, it enhances your productivity whether at home or in the office.  
+Features:  
+- Ergonomic design for comfortable use  
+- Wireless connectivity for freedom of movement  
+- Compatible with various devices and operating systems  ",
+product,v3b_final,15,11,"Headline: Enhance Your Productivity with Ease  
+Description: Upgrade your workspace with this sleek wireless mouse, designed for smooth navigation and comfort. At just $29.99, it offers a clutter-free experience for both work and play.  
+Features:  
+- Ergonomic design for comfortable use  
+- Wireless connectivity for easy movement  
+- Compatible with various devices",
+product,v3b_final,15,12,"Headline: Navigate with Ease and Style  
+Description: Experience effortless control with this wireless mouse, designed for both comfort and precision. At $29.99, it enhances your productivity whether at home or in the office.  
+Features:  
+- Ergonomic design for comfortable use  
+- Wireless connectivity for freedom of movement  
+- Compatible with various devices and operating systems  ",
+product,v3b_final,15,13,"Headline: Effortless Control at Your Fingertips  
+Description: Enhance your computing experience with this wireless mouse, designed for seamless navigation and comfort. Priced at $29.99, it offers a perfect blend of style and functionality for any workspace.  
+Features:  
+- Wireless design for freedom of movement  
+- Ergonomic shape for comfortable use  
+- Compatible with various devices  ",
+product,v3b_final,15,14,"Headline: Navigate with Ease and Comfort  
+Description: Experience effortless control with this wireless mouse, designed for both comfort and precision. At $29.99, it's the perfect companion for your computer, enhancing your productivity while reducing clutter.  
+Features:  
+- Ergonomic shape for comfortable use  
+- Wireless design for a tidy workspace  
+- Compatible with various devices  ",
+product,v3b_final,15,15,"Headline: Effortless Precision at Your Fingertips  
+Description: Enhance your productivity with this sleek wireless mouse, designed for comfort and efficiency. At just $29.99, it offers a seamless connection and responsive performance for all your computing needs.  
+Features:  
+- Ergonomic design for comfortable use  
+- Wireless connectivity for freedom of movement  
+- Compatible with various operating systems  ",

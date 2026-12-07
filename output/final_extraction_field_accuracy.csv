@@ -1,0 +1,9 @@
+Field,Correct Runs,Total Runs,Accuracy (%)
+product_name,15,15,100.0
+product_reference,15,15,100.0
+order_date,15,15,100.0
+price,0,15,0.0
+currency,15,15,100.0
+delivery_duration,15,15,100.0
+requested_solution,15,15,100.0
+order_id,15,15,100.0

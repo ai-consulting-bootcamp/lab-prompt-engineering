@@ -1,0 +1,8 @@
+Failure Pattern,5 Runs,10 Runs,15 Runs
+Required sentiment category adherence,0/5,0/10,0/15
+Outdated water resistance,3/5,8/10,14/15
+Incorrect date position,0/5,5/10,2/15
+Incorrect case diameter,0/5,1/10,1/15
+Extreme power reserve hallucination,0/5,0/10,1/15
+Assumed currency,5/5,10/10,15/15
+Nested extraction structure,0/5,4/10,2/15

@@ -1,0 +1,49 @@
+Task,Version,Metric,Score (%)
+Sentiment Analysis,V1,Exact-match consistency,6.67
+Sentiment Analysis,V1,Strict classification accuracy,0.0
+Sentiment Analysis,V1,Format adherence,0.0
+Product Description,V1,Exact-match consistency,6.67
+Product Description,V1,Structure adherence,0.0
+Product Description,V1,Extended pass rate,0.0
+Product Description,V1,No detected generic phrases,6.67
+Data Extraction,V1,Exact-match consistency,6.67
+Data Extraction,V1,JSON validity,0.0
+Data Extraction,V1,Structure adherence,0.0
+Data Extraction,V1,Field-level accuracy,0.0
+Data Extraction,V1,Complete record pass rate,0.0
+Sentiment Analysis,V2,Exact-match consistency,100.0
+Sentiment Analysis,V2,Strict classification accuracy,100.0
+Sentiment Analysis,V2,Format adherence,100.0
+Product Description,V2,Exact-match consistency,6.67
+Product Description,V2,Structure adherence,100.0
+Product Description,V2,Extended pass rate,60.0
+Product Description,V2,No detected generic phrases,13.33
+Data Extraction,V2,Exact-match consistency,73.33
+Data Extraction,V2,JSON validity,100.0
+Data Extraction,V2,Structure adherence,100.0
+Data Extraction,V2,Field-level accuracy,77.5
+Data Extraction,V2,Complete record pass rate,0.0
+Sentiment Analysis,V3,Exact-match consistency,100.0
+Sentiment Analysis,V3,Strict classification accuracy,100.0
+Sentiment Analysis,V3,Format adherence,100.0
+Product Description,V3,Exact-match consistency,6.67
+Product Description,V3,Structure adherence,100.0
+Product Description,V3,Extended pass rate,46.67
+Product Description,V3,No detected generic phrases,66.67
+Data Extraction,V3,Exact-match consistency,86.67
+Data Extraction,V3,JSON validity,100.0
+Data Extraction,V3,Structure adherence,100.0
+Data Extraction,V3,Field-level accuracy,87.5
+Data Extraction,V3,Complete record pass rate,0.0
+Sentiment Analysis,V3 Final,Exact-match consistency,100.0
+Sentiment Analysis,V3 Final,Strict classification accuracy,100.0
+Sentiment Analysis,V3 Final,Format adherence,100.0
+Product Description,V3 Final,Exact-match consistency,6.67
+Product Description,V3 Final,Structure adherence,93.33
+Product Description,V3 Final,Extended pass rate,40.0
+Product Description,V3 Final,No detected generic phrases,60.0
+Data Extraction,V3 Final,Exact-match consistency,86.67
+Data Extraction,V3 Final,JSON validity,100.0
+Data Extraction,V3 Final,Structure adherence,100.0
+Data Extraction,V3 Final,Field-level accuracy,87.5
+Data Extraction,V3 Final,Complete record pass rate,0.0

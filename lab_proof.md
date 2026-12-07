@@ -229,6 +229,26 @@ Result: the single test returned 49 words in the requested structure.
 
 ![Step 11, part 3: product v1, v2 and v3](proof_images/step11_part3.png)
 
+Run (revision after the review): I added the revised prompt `product_prompt_v3b` below the first Step 11 test and kept the first attempt as it was. The examples now have 59 and 63 words (the middle of the 50 to 70 range) and the length rule is firmer: "55 to 65 words in total, count every word including the labels, never fewer than 55". The structure rules are the same as in v3. I tested it once and then 15 times with `run_n(product_prompt_v3b, 15)` (`gpt-4o-mini`, `temperature=0.7`, 16 API calls, 0 errors) and saved the runs in [outputs/results_v3b.csv](outputs/results_v3b.csv). I measured v1, v2, v3 and v3b with the same rules (`product_v3_failures`).
+
+Result (revision):
+
+| Version | Unique texts | Length in words | Pass rate | Failures (15 runs) |
+|---|---|---|---|---|
+| Product v1 | 15 of 15 | 257 to 335 | 0.0% | outside 50-70 words 15, wrong structure 15, bold markers 15, invented specs 15 |
+| Product v2 | 15 of 15 | 48 to 60 | 86.7% (13 of 15) | outside 50-70 words 2 |
+| Product v3 | 15 of 15 | 45 to 51 | 46.7% (7 of 15) | outside 50-70 words 8 |
+| Product v3b | 15 of 15 | 48 to 61 | 93.3% (14 of 15) | outside 50-70 words 1 |
+
+- The pass rate went from 46.7% (v3) to 93.3% (v3b); the only failure is one text with 48 words. Structure, headline, sentences, bold markers and invented specs failed in 0 of 15 runs.
+- I changed the examples and the length rule together, so I cannot say which change helped more. I tested v3b on the wireless mouse only.
+
+![Step 11 revision, part 4: revised prompt v3b and one test](proof_images/step11_part4.png)
+
+![Step 11 revision, part 5: v3b failure rules and 15 runs saved](proof_images/step11_part5.png)
+
+![Step 11 revision, part 6: product v1, v2, v3 and v3b](proof_images/step11_part6.png)
+
 Run: Step 12 code cells in `prompt_engineering_lab.ipynb`. I tested my best prompts on variations of all three tasks, 10 runs for every prompt and case (200 API calls, 0 errors, `gpt-4o-mini`, `temperature=0.7`, a few cents at most). The first cell copies the prompts and the failure rules of Steps 6 to 11 (definitions only, no API calls). The runs are in the `results` table as the tasks `sentiment_var`, `product_var` and `extraction_var` (with a new `case` column) and saved in [outputs/results_v2.csv](outputs/results_v2.csv) and [outputs/results_v3.csv](outputs/results_v3.csv).
 - Sentiment (v2 and v3 prompts): four messages, a negative one, a neutral one, a sarcastic one ("Oh great, another update that breaks everything. Thanks a lot.") and a mixed one ("Great design, but the battery died after one week."). The right labels are my own choice, and the mixed message has no single right label, so for it I only check the format.
 - Product description (v2 and v3 prompts): three other products, a stainless steel water bottle (750 ml, $24.50), noise-cancelling headphones ($199.00) and a yoga mat ($35.00), with the same rules as in Step 11.
@@ -297,37 +317,56 @@ Result:
 
 ![Step 13, part 4: target check and average pass rate on the variations](proof_images/step13_part4.png)
 
-## 3. Final output
-The three final v3 prompts are in the notebook: the few-shot sentiment prompt (Step 9, `sentiment_prompt_v3`), the Chain-of-Thought extraction prompt (Step 10, `extraction_prompt_v3`) and the few-shot product description prompt (Step 11, `product_prompt_v3`). The final 15-run test of Step 13 gave:
+Run (revision after the review): I ran the revised product prompt `product_prompt_v3b` 15 more times as the final run (`v3b_final`, 15 API calls, 0 errors) and added the rows to [outputs/results_final.csv](outputs/results_final.csv); the earlier final runs were not repeated and their numbers did not change. I extended the report with the columns v3b and v3b final run, and the final prompt of the product description is now v3b.
 
-| Task | v1 | v2 | v3 | v3 final run | Improvement v1 to final (points) |
-|---|---|---|---|---|---|
-| Sentiment | 0.0% | 100.0% | 100.0% | 100.0% | +100.0 |
-| Product description | 0.0% | 86.7% | 46.7% | 20.0% | +20.0 |
-| Extraction (harder text) | 0.0% | 100.0% | 100.0% | 100.0% | +100.0 |
+Result (revision):
+
+| Task | v1 | v2 | v3 | v3 final run | v3b (revised) | v3b final run | Final prompt | Improvement v1 to final (points) |
+|---|---|---|---|---|---|---|---|---|
+| Sentiment | 0.0% | 100.0% | 100.0% | 100.0% | not tested | not tested | v3 | +100.0 |
+| Product description | 0.0% | 86.7% | 46.7% | 20.0% | 93.3% | 93.3% | v3b | +93.3 |
+| Extraction (harder text) | 0.0% | 100.0% | 100.0% | 100.0% | not tested | not tested | v3 | +100.0 |
+
+- The product description with v3b: 93.3% (14 of 15) in the final run, and 93.3% in the first test of Step 11 (48 to 61 words in both). The only failure in each run is one text with 48 words. All three tasks now reach more than 80% on the 15-run inputs.
+- I did not test v3b on the 3 other products of Step 12, so it is confirmed only on the wireless mouse.
+
+![Step 13, part 5: v3b final run saved](proof_images/step13_part5.png)
+
+![Step 13, part 6: comparison report with v3b](proof_images/step13_part6.png)
+
+![Step 13, part 7: target check with v3b](proof_images/step13_part7.png)
+
+## 3. Final output
+The three final prompts are in the notebook: the few-shot sentiment prompt (Step 9, `sentiment_prompt_v3`), the Chain-of-Thought extraction prompt (Step 10, `extraction_prompt_v3`) and the revised few-shot product description prompt (Step 11, `product_prompt_v3b`, added after the review). The final 15-run test of Step 13 gave:
+
+| Task | v1 | v2 | v3 | v3 final run | v3b (revised) | v3b final run | Final prompt | Improvement v1 to final (points) |
+|---|---|---|---|---|---|---|---|---|
+| Sentiment | 0.0% | 100.0% | 100.0% | 100.0% | not tested | not tested | v3 | +100.0 |
+| Product description | 0.0% | 86.7% | 46.7% | 20.0% | 93.3% | 93.3% | v3b | +93.3 |
+| Extraction (harder text) | 0.0% | 100.0% | 100.0% | 100.0% | not tested | not tested | v3 | +100.0 |
 
 (Pass rate over 15 runs, valid format and right answer; the consistency of sentiment and extraction went from 20.0% to 100.0%.)
 
 One final output of each task:
 - Sentiment (message "I love this product! It's exactly what I needed."): `positive`, the same word in 15 of 15 runs. In v1 the answer was a sentence such as "The customer message can be classified as **positive feedback** or **customer satisfaction**."
 - Extraction (the feedback with two orders): the line after `FINAL JSON:` is the same in 15 of 15 runs: `{"orders": [{"order_number": "#12345", "order_date": "March 15th", "delivery": "fast", "packaging": "intact"}, {"order_number": "#67890", "order_date": "March 18th", "delivery": "slow", "packaging": "damaged"}]}`
-- Product description (one of the 3 of 15 texts that pass the rules, 52 words):
+- Product description (one of the 14 of 15 texts of the v3b final run that pass the rules):
 
 ```text
-Headline: Effortless Navigation at Your Fingertips
-Description: Upgrade your workspace with this wireless mouse, designed for comfort and precision. At $29.99, it offers a seamless experience for both work and play.
+Headline: Navigate with Ease and Style
+Description: Experience seamless control with this wireless mouse, designed for comfort and precision in your daily tasks. At $29.99, it combines functionality with a sleek design, making it a perfect addition to your workspace.
 Features:
-- Wireless connectivity for freedom of movement
 - Ergonomic design for comfortable use
-- Compatible with multiple devices
+- Convenient wireless connectivity
+- Compatible with various devices
 ```
 
-All results are in [outputs/](./outputs/): `results_v1.csv`, `results_v2.csv`, `results_v3.csv` and `results_final.csv`. Cost: about 465 API calls in total (my count of the calls in each step), all with `gpt-4o-mini`. I did not check the bill, and each step above notes a few cents at most.
+All results are in [outputs/](./outputs/): `results_v1.csv`, `results_v2.csv`, `results_v3.csv`, `results_v3b.csv` and `results_final.csv`. Cost: about 496 API calls in total (my count of the calls in each step, plus 31 for the v3b revision), all with `gpt-4o-mini`. I did not check the bill, and each step above notes a few cents at most.
 
 ## 4. One failure or limitation
-Limitation: the product description prompt does not reach the target of more than 80% across 15 runs. The final v3 run scored 20.0% (3 of 15), and the same prompt scored 46.7% in Step 11, so the result moved by about 27 points between two tests. The only failure is the length: 12 of 15 texts have fewer than 50 words (range 38 to 52), although the examples in the prompt have 56 and 58 words. The best older prompt, v2, scored 86.7% on the wireless mouse, but I measured it only once, and on the 3 other products of Step 12 the average pass rate was 23.3% for v2 and 13.3% for v3: v2 loses the labels `Headline:` and `Description:`, v3 keeps the structure but is too short. My guess is that the model writes less when it has few facts (only a name and a price), but I did not test that. Other limits: one input per task for the 15-run tests, one model, `temperature=0.7`, and the right answers and the 50-word minimum are my own choice. Chain-of-Thought gave no measurable gain on any text I tried.
+Limitation: the revised product prompt v3b is confirmed on one product only. The first product prompt (v3) did not reach the target: 46.7% in Step 11 and 20.0% in the final run, because 8 and 12 of 15 texts had fewer than 50 words, although the examples had 56 and 58 words. After the review I made the examples longer (59 and 63 words) and the length rule firmer ("55 to 65 words, never fewer than 55"), and v3b scored 93.3% (14 of 15) in both 15-run tests on the wireless mouse; the only failure each time is one text with 48 words. I changed both things together, so I do not know which one helped more. I did not test v3b on the 3 other products of Step 12, where v2 and v3 had an average pass rate of 23.3% and 13.3%, so it may still fail on other products. Other limits: one input per task for the 15-run tests, one model, `temperature=0.7`, and the right answers and the 50-word minimum are my own choice. Chain-of-Thought gave no measurable gain on any text I tried.
 
 ## 5. One reusable rule for my next lab
-Before I call a prompt "final", I run the same prompt a second time and I test it on other inputs, because one 15-run score can look good and not hold (product v2: 86.7% on the mouse, but 23.3% on three other products; product v3: 46.7% and then 20.0%).
+Before I call a prompt "final", I run the same prompt a second time and I test it on other inputs, because one 15-run score can look good and not hold (product v2: 86.7% on the mouse, but 23.3% on three other products; product v3: 46.7% and then 20.0%). When a prompt fails on length, I make the examples match the target length and write the minimum as a firm number: that moved the product prompt from 46.7% to 93.3%.
 
 I also save every run to a CSV right away and write the failure rules before I run the test, so that I can measure all versions with the same rules and never pay twice for the same run.

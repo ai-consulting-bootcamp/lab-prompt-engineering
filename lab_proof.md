@@ -9,7 +9,7 @@ Workflow: simple v1 prompt → repeated runs (5, 10, 15) → failure analysis �
 
 ## 1. Lab goal and file changed
 Goal: improve the three TechFlow Solutions chatbot prompts (sentiment analysis, product description, data extraction) by testing each prompt many times and fixing the failure patterns.
-Files: `prompt_engineering_lab.ipynb`.
+Files: `prompt_engineering_lab.ipynb` and the results in `outputs/`.
 
 ## 2. One run and its evidence
 Run: Step 1 code cells in `prompt_engineering_lab.ipynb`. I imported `OpenAI`, `load_dotenv`, `ThreadPoolExecutor` and `Counter`, created the OpenAI client from the key in `.env`, and set `MODEL = "gpt-4o-mini"` (the model of the lessons notebook, used for the whole lab). I added the lesson helpers `call_openai` (`temperature=0.7` by default) and `display_response`, and wrote three helpers myself: `run_n(prompt, n)` runs the same prompt `n` times at the same time (5 workers), `consistency(responses)` gives the share of the most common response, and `pass_rate(responses, check)` gives the share of responses that pass a format check. This step makes no API call, so it cost nothing.
@@ -265,21 +265,69 @@ Result:
 
 ![Step 12, part 5: summary table, failures and sentiment answers](proof_images/step12_part5.png)
 
-Run: Step 13 (final evaluation, 15 runs each). (Setup.)
+Run: Step 13 code cells in `prompt_engineering_lab.ipynb`. I ran the final v3 prompts 15 times each on the same inputs as before (`run_n(prompt, 15)`, `gpt-4o-mini`, `temperature=0.7`, 60 API calls, 0 errors): sentiment v3 (Step 9), product description v3 (Step 11) and the Chain-of-Thought extraction prompt v3 (Step 10, on the harder text with two orders). I also ran the extraction prompt v1 on the same harder text, so that all three extraction versions are measured on the same text. The runs are saved in [outputs/results_final.csv](outputs/results_final.csv). I measured every version of a task with the same rules (`failures_for`): valid format and the right answer, and for the product description the length, structure, headline, sentences, bold markers and invented specs. Then I printed the pass rate, the consistency and the failures of the final runs, checked each task against the target of more than 80% across 15 runs, and added the average pass rate on the variations of Step 12.
 
-Result: (Final numbers.)
+Result:
+
+| Task | v1 | v2 | v3 | v3 final run | Improvement v1 to final (points) |
+|---|---|---|---|---|---|
+| Sentiment | 0.0% | 100.0% | 100.0% | 100.0% | +100.0 |
+| Product description | 0.0% | 86.7% | 46.7% | 20.0% | +20.0 |
+| Extraction (harder text) | 0.0% | 100.0% | 100.0% | 100.0% | +100.0 |
+
+(Pass rate over 15 runs: valid format and right answer.)
+
+| Task | Consistency v1 | v2 | v3 | v3 final run |
+|---|---|---|---|---|
+| Sentiment | 20.0% | 100.0% | 100.0% | 100.0% |
+| Extraction (harder text) | 20.0% | 100.0% | 100.0% | 100.0% |
+
+(For the product description the consistency is not meaningful, because every text differs, so I use the pass rate.)
+
+- Sentiment and extraction reach more than 80% (100.0% in the final run). The product description does not: 20.0% (3 of 15), and the only failure is the length (12 of 15 texts have fewer than 50 words, range 38 to 52).
+- The same prompt `product_prompt_v3` scored 46.7% in Step 11 and 20.0% here, so the result moved by about 27 points between two 15-run tests (average 33.3%). The texts end just below the minimum of 50 words, so a few words decide pass or fail. The 86.7% of the product v2 prompt was measured once.
+- Extraction v1 on the harder text has a pass rate of 0.0%: all 15 answers are not valid JSON (13 different texts, mostly nested Markdown lists).
+- On the variations of Step 12 the average pass rate was 100% for sentiment and extraction and 23.3% (v2) and 13.3% (v3) for the product description.
+
+![Step 13, part 1: setup cell, saved runs loaded](proof_images/step13_part1.png)
+
+![Step 13, part 2: final runs saved](proof_images/step13_part2.png)
+
+![Step 13, part 3: pass rate, consistency and failures of the final runs](proof_images/step13_part3.png)
+
+![Step 13, part 4: target check and average pass rate on the variations](proof_images/step13_part4.png)
 
 ## 3. Final output
-(Final v3 prompts and the comparison table, with the cost of all API calls.)
+The three final v3 prompts are in the notebook: the few-shot sentiment prompt (Step 9, `sentiment_prompt_v3`), the Chain-of-Thought extraction prompt (Step 10, `extraction_prompt_v3`) and the few-shot product description prompt (Step 11, `product_prompt_v3`). The final 15-run test of Step 13 gave:
 
-| Task | v1 | v2 | v3 | Improvement |
-|---|---|---|---|---|
-| Sentiment | | | | |
-| Product description | | | | |
-| Data extraction | | | | |
+| Task | v1 | v2 | v3 | v3 final run | Improvement v1 to final (points) |
+|---|---|---|---|---|---|
+| Sentiment | 0.0% | 100.0% | 100.0% | 100.0% | +100.0 |
+| Product description | 0.0% | 86.7% | 46.7% | 20.0% | +20.0 |
+| Extraction (harder text) | 0.0% | 100.0% | 100.0% | 100.0% | +100.0 |
+
+(Pass rate over 15 runs, valid format and right answer; the consistency of sentiment and extraction went from 20.0% to 100.0%.)
+
+One final output of each task:
+- Sentiment (message "I love this product! It's exactly what I needed."): `positive`, the same word in 15 of 15 runs. In v1 the answer was a sentence such as "The customer message can be classified as **positive feedback** or **customer satisfaction**."
+- Extraction (the feedback with two orders): the line after `FINAL JSON:` is the same in 15 of 15 runs: `{"orders": [{"order_number": "#12345", "order_date": "March 15th", "delivery": "fast", "packaging": "intact"}, {"order_number": "#67890", "order_date": "March 18th", "delivery": "slow", "packaging": "damaged"}]}`
+- Product description (one of the 3 of 15 texts that pass the rules, 52 words):
+
+```text
+Headline: Effortless Navigation at Your Fingertips
+Description: Upgrade your workspace with this wireless mouse, designed for comfort and precision. At $29.99, it offers a seamless experience for both work and play.
+Features:
+- Wireless connectivity for freedom of movement
+- Ergonomic design for comfortable use
+- Compatible with multiple devices
+```
+
+All results are in [outputs/](./outputs/): `results_v1.csv`, `results_v2.csv`, `results_v3.csv` and `results_final.csv`. Cost: about 465 API calls in total (my count of the calls in each step), all with `gpt-4o-mini`. I did not check the bill, and each step above notes a few cents at most.
 
 ## 4. One failure or limitation
-(One failure, limitation or unanswered question.)
+Limitation: the product description prompt does not reach the target of more than 80% across 15 runs. The final v3 run scored 20.0% (3 of 15), and the same prompt scored 46.7% in Step 11, so the result moved by about 27 points between two tests. The only failure is the length: 12 of 15 texts have fewer than 50 words (range 38 to 52), although the examples in the prompt have 56 and 58 words. The best older prompt, v2, scored 86.7% on the wireless mouse, but I measured it only once, and on the 3 other products of Step 12 the average pass rate was 23.3% for v2 and 13.3% for v3: v2 loses the labels `Headline:` and `Description:`, v3 keeps the structure but is too short. My guess is that the model writes less when it has few facts (only a name and a price), but I did not test that. Other limits: one input per task for the 15-run tests, one model, `temperature=0.7`, and the right answers and the 50-word minimum are my own choice. Chain-of-Thought gave no measurable gain on any text I tried.
 
 ## 5. One reusable rule for my next lab
-(One rule.)
+Before I call a prompt "final", I run the same prompt a second time and I test it on other inputs, because one 15-run score can look good and not hold (product v2: 86.7% on the mouse, but 23.3% on three other products; product v3: 46.7% and then 20.0%).
+
+I also save every run to a CSV right away and write the failure rules before I run the test, so that I can measure all versions with the same rules and never pay twice for the same run.

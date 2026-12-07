@@ -1,0 +1,27 @@
+table,task_or_prompt,version,step,input,passes,runs,exact_match_pct,unique
+version,sentiment,v1,5,original,0,15,20,12
+version,sentiment,v2,6,original,15,15,100,1
+version,sentiment,v3 few-shot,9,original,15,15,100,1
+version,sentiment,FINAL v3,13,original,15,15,100,1
+version,product_description,v1,5,original,0,15,7,15
+version,product_description,v2,7,original,10,15,7,15
+version,product_description,v3 few-shot,11,original,15,15,7,15
+version,product_description,FINAL v3,13,original,15,15,7,15
+version,data_extraction,v1,5,original,0,15,13,13
+version,data_extraction,v2,8,original,15,15,100,1
+version,data_extraction,v3 CoT,10,original,15,15,100,1
+version,data_extraction,FINAL v2,13,original,15,15,100,1
+robustness,sentiment v3,final,,original (positive),15,15,100,1
+robustness,sentiment v3,final,,mixed (neutral),14,15,93,2
+robustness,sentiment v3,final,,sarcasm (negative),15,15,100,1
+robustness,sentiment v3,final,,question (neutral),15,15,100,1
+robustness,sentiment v3,final,,spanish (negative),15,15,100,1
+robustness,product v3,final,,wireless mouse,15,15,7,15
+robustness,product v3,final,,yoga mat,15,15,7,15
+robustness,product v3,final,,bluetooth speaker,15,15,7,15
+robustness,product v3,final,,office chair,15,15,7,15
+robustness,extraction v2,final,,original,15,15,100,1
+robustness,extraction v2,final,,hard (3 traps),0,15,100,1
+robustness,extraction v2,final,,missing_fields,15,15,100,1
+robustness,extraction v2,final,,relative_date,15,15,100,1
+robustness,extraction v2,final,,not_mentioned,15,15,100,1

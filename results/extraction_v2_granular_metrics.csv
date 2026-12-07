@@ -1,0 +1,10 @@
+Metric,Matching Outputs,Total Valid Outputs,Adherence (%)
+Valid JSON,15,15,100.0
+Schema Adherence,15,15,100.0
+Field Order Adherence,15,15,100.0
+Data Type Adherence,15,15,100.0
+Correct Item ID,15,15,100.0
+Correct Order Date,15,15,100.0
+Correct Delivery Speed,15,15,100.0
+Correct Packaging Condition,15,15,100.0
+All Values Correct,15,15,100.0

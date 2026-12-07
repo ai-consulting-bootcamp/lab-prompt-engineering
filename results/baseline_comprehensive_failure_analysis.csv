@@ -1,0 +1,9 @@
+Task,Failure Pattern,Affected Runs,Observed Evidence,Proposed V2 Improvement,Total Runs,Frequency (%)
+Sentiment,Non-standard classification format,15,Explanatory sentence,Require a single-word label,15,100.0
+Sentiment,Multiple classification labels,14,Positive Feedback or Customer Satisfaction,Define three permitted categories,15,93.33
+Product,Unsupported product specifications,15,Ergonomic design,Use only supplied product facts,15,100.0
+Product,Uncontrolled response length,15,200 to 340 words,Specify a word-count range,15,100.0
+Product,Contradictory battery information,3,"Battery included versus not included (runs 7, 11, 15)",Prohibit invented specifications,15,20.0
+Extraction,Item ID mislabeled as order ID,12,Order Number: 12345,Define explicit field meanings,15,80.0
+Extraction,Non-JSON output,15,Markdown bullet lists,Require a fixed JSON schema,15,100.0
+Extraction,ID prefix variation,2,12345 instead of #12345,Specify ID formatting,15,13.33

@@ -1,0 +1,6 @@
+,Unique Outputs,Unique Outputs,Unique Outputs,Exact Consistency (%),Exact Consistency (%),Exact Consistency (%),Average Word Count,Average Word Count,Average Word Count
+Total Runs,5,10,15,5,10,15,5,10,15
+Task,,,,,,,,,
+Data Extraction,4.0,7.0,9.0,40.0,40.0,40.0,26.0,25.9,25.47
+Product Description,5.0,10.0,15.0,20.0,10.0,6.67,283.8,286.3,292.53
+Sentiment Analysis,5.0,7.0,7.0,20.0,20.0,33.33,12.2,11.6,11.8

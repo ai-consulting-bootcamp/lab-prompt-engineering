@@ -1,0 +1,23 @@
+Total Runs,Valid Outputs,API Failures,Unique Outputs,Most Common Count,Exact Consistency (%),Average Word Count,Most Common Output,Version
+5,5,0,4,2,40.0,26.0,"Here is the extracted information from the customer feedback:
+
+- **Order Number:** #12345
+- **Order Date:** March 15th
+- **Delivery Speed:** Fast
+- **Packaging Condition:** Damaged",V1
+5,5,0,2,3,60.0,12.6,"```json
+{
+  ""order_id"": ""12345"",
+  ""order_date"": ""March 15th"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}
+```",V2a
+5,5,0,1,5,100.0,13.0,"```json
+{
+  ""item_id"": ""12345"",
+  ""order_date"": ""March 15th"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}
+```",V2b

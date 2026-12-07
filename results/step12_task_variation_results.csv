@@ -1,0 +1,49 @@
+Run,Output,Temperature,Word Count,Status,Task,Variation,Test Input,Expected,Format Adherence,Content Correctness,Passed
+1,Negative,0.7,1,Success,Sentiment,1,The product stopped working after two days. Very disappointed.,Negative,True,True,True
+1,Neutral,0.7,1,Success,Sentiment,2,My order arrived on Tuesday.,Neutral,True,True,True
+1,Positive,0.7,1,Success,Sentiment,3,"Delivery was slightly late, but I absolutely love the product.",Positive,True,True,True
+1,"Product Name: Bluetooth Speaker  
+Price: $49.99  
+
+Description:  
+This Bluetooth speaker is priced at $49.99, providing an affordable option for those seeking a wireless audio solution. It allows users to enjoy their favorite music without the hassle of cords, making it suitable for various settings.
+
+Key Benefits:  
+1. Wireless connectivity enables easy pairing with devices.  
+2. The competitive price supports budget-friendly purchasing decisions.",0.7,62,Success,Product,1,"Bluetooth speaker, $49.99","{""Product"": ""Bluetooth speaker"", ""Price"": ""$49.99""}",True,True,True
+1,"Product Name: USB-C Charging Cable  
+Price: $12.99  
+
+Description:  
+This USB-C charging cable is priced at $12.99 and offers a reliable solution for charging compatible devices. With its convenient length and robust design, it is suitable for everyday use.
+
+Key Benefits:  
+1. USB-C connectivity supports a wide range of modern devices.  
+2. The affordable price allows for easy integration into your charging solutions.  ",0.7,62,Success,Product,2,"USB-C charging cable, $12.99","{""Product"": ""USB-C charging cable"", ""Price"": ""$12.99""}",True,True,True
+1,"Product Name: Ceramic Coffee Mug  
+Price: $9.99  
+
+Description:  
+This ceramic coffee mug is priced at $9.99, making it an affordable choice for enjoying your favorite beverages. Its classic design is suitable for everyday use, whether at home or in the office.  
+
+Key Benefits:  
+1. The ceramic material provides a stable surface for hot beverages.  
+2. The price point allows for easy budget management when purchasing.",0.7,65,Success,Product,3,"Ceramic coffee mug, $9.99","{""Product"": ""Ceramic coffee mug"", ""Price"": ""$9.99""}",True,True,True
+1,"{
+  ""item_id"": ""#67890"",
+  ""order_date"": ""June 10"",
+  ""delivery_speed"": ""slow"",
+  ""packaging_condition"": ""intact""
+}",0.7,11,Success,Extraction,1,I ordered item #67890 on June 10th. Delivery was slow but the packaging was intact.,"{""item_id"": ""#67890"", ""order_date"": ""June 10"", ""delivery_speed"": ""slow"", ""packaging_condition"": ""intact""}",True,True,True
+1,"{
+  ""item_id"": ""Item #54321"",
+  ""order_date"": null,
+  ""delivery_speed"": ""quickly"",
+  ""packaging_condition"": null
+}",0.7,11,Success,Extraction,2,Item #54321 arrived quickly.,"{""item_id"": ""#54321"", ""order_date"": null, ""delivery_speed"": ""quickly"", ""packaging_condition"": null}",True,False,False
+1,"{
+  ""item_id"": ""#24680"",
+  ""order_date"": ""April 20"",
+  ""delivery_speed"": ""late"",
+  ""packaging_condition"": ""damaged""
+}",0.7,11,Success,Extraction,3,"Order #99999 contained item #24680, ordered on April 20th. Delivery was late and the packaging was damaged.","{""item_id"": ""#24680"", ""order_date"": ""April 20"", ""delivery_speed"": ""late"", ""packaging_condition"": ""damaged""}",True,True,True

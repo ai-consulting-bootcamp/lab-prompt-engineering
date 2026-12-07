@@ -1,0 +1,55 @@
+Run,Output,Temperature,Word Count,Status,Length Adherence
+1,"Product Name:  
+Wireless Precision Mouse  
+
+Price:  
+$29.99  
+
+Description:  
+Enhance your productivity with our Wireless Precision Mouse, designed for seamless navigation and comfort. Its ergonomic shape fits perfectly in your hand, while the advanced optical sensor ensures smooth tracking on any surface.  
+
+Key Benefits:  
+1. **Wireless Convenience**: Enjoy a clutter-free workspace with reliable wireless connectivity.  
+2. **Long Battery Life**: Stay powered longer with energy-efficient technology, reducing the need for frequent replacements.",0.7,70,Success,True
+2,"**Product Name:** SwiftClick Wireless Mouse  
+**Price:** $29.99  
+**Description:** Experience seamless navigation with the SwiftClick Wireless Mouse. Designed for comfort and precision, this sleek mouse features a wireless connection for clutter-free workspaces and a long-lasting battery for extended use.  
+**Key Benefits:**  
+1. Enhanced mobility with a reliable wireless connection.  
+2. Ergonomic design ensures comfort during long hours of use.  ",0.7,58,Success,False
+3,"Product Name:  
+Wireless Freedom Mouse  
+
+Price:  
+$29.99  
+
+Description:  
+Experience seamless navigation with the Wireless Freedom Mouse, designed for comfort and efficiency. Its ergonomic shape fits perfectly in your hand, while the advanced wireless technology ensures a reliable connection without the clutter of cords.  
+
+Key Benefits:  
+1. **Enhanced Comfort**: Ergonomic design reduces strain during long hours of use.  
+2. **Long Battery Life**: Enjoy uninterrupted productivity with an extended battery life that keeps you connected for weeks.  ",0.7,75,Success,True
+4,"Product Name:  
+ErgoWave Wireless Mouse  
+
+Price:  
+$29.99  
+
+Description:  
+Experience seamless navigation with the ErgoWave Wireless Mouse, designed for comfort and efficiency. Its ergonomic shape fits naturally in your hand, reducing strain during extended use. With a reliable wireless connection and long-lasting battery life, it’s perfect for both work and play.  
+
+Key Benefits:  
+1. Ergonomic design promotes comfort and reduces wrist strain.  
+2. Wireless connectivity offers freedom of movement without tangled cords.  ",0.7,71,Success,True
+5,"Product Name:  
+ErgoWave Wireless Mouse  
+
+Price:  
+$29.99  
+
+Description:  
+Experience seamless navigation with the ErgoWave Wireless Mouse, designed for comfort and precision. Its sleek, ergonomic shape fits perfectly in your hand, reducing strain during prolonged use. Equipped with advanced wireless technology, enjoy a lag-free connection up to 33 feet away.  
+
+Key Benefits:  
+1. Ergonomic design minimizes wrist strain for comfortable long-term use.  
+2. Reliable wireless connectivity ensures freedom of movement without tangled cords.",0.7,72,Success,True

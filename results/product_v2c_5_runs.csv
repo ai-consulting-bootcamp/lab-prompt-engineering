@@ -1,0 +1,61 @@
+Run,Output,Temperature,Word Count,Status
+1,"Product Name:  
+Wireless Precision Mouse  
+
+Price:  
+$29.99  
+
+Description:  
+The Wireless Precision Mouse offers seamless connectivity and reliable performance for everyday use. Its ergonomic design ensures comfort during extended periods of work, while the compact size makes it easy to carry.  
+
+Key Benefits:  
+1. Wireless connectivity eliminates cable clutter and allows for greater mobility.  
+2. Long-lasting battery life ensures uninterrupted usage for your daily tasks.  ",0.7,64,Success
+2,"Product Name:  
+Wireless Precision Mouse  
+
+Price:  
+$29.99  
+
+Description:  
+The Wireless Precision Mouse offers seamless connectivity and ergonomic design for comfortable use. Ideal for both work and leisure, this mouse features a responsive optical sensor for accurate tracking on various surfaces.  
+
+Key Benefits:  
+1. Cordless convenience allows for easy mobility and a clutter-free workspace.  
+2. Long-lasting battery life ensures reliable performance without frequent replacements.  ",0.7,63,Success
+3,"Product Name:  
+Wireless Precision Mouse  
+
+Price:  
+$29.99  
+
+Description:  
+The Wireless Precision Mouse offers a reliable and comfortable solution for everyday computing needs. Its ergonomic design ensures comfort during extended use, while the wireless connectivity provides freedom from clutter.  
+
+Key Benefits:  
+1. Smooth, responsive tracking for enhanced productivity.  
+2. Long-lasting battery life for uninterrupted usage.  ",0.7,54,Success
+4,"Product Name:  
+Wireless Ergonomic Mouse  
+
+Price:  
+$29.99  
+
+Description:  
+The Wireless Ergonomic Mouse offers a comfortable grip and precise control for everyday tasks. Designed for both home and office use, it features a reliable wireless connection and a long-lasting battery.  
+
+Key Benefits:  
+1. Ergonomic design reduces hand fatigue during extended use.  
+2. Wireless connectivity provides freedom of movement without tangled cords.  ",0.7,60,Success
+5,"Product Name:  
+Wireless Precision Mouse  
+
+Price:  
+$29.99  
+
+Description:  
+The Wireless Precision Mouse offers seamless navigation with a reliable wireless connection, making it ideal for home or office use. Its ergonomic design ensures comfort during extended use, while the compact size allows for easy portability.  
+
+Key Benefits:  
+1. Reliable wireless technology for uninterrupted performance.  
+2. Ergonomic shape designed for comfort during long hours of use.  ",0.7,64,Success

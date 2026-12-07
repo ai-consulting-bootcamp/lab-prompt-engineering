@@ -1,0 +1,17 @@
+Total Runs,Valid Outputs,API Failures,Unique Outputs,Most Common Count,Exact Consistency (%),Average Word Count,Most Common Output,Task,Version
+15,15,0,1,15,100.0,1.0,Positive,Sentiment,Final V3
+15,15,0,15,1,6.67,61.4,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is available for $29.99, offering a convenient solution for users who prefer a cable-free workspace. It is designed to enhance productivity by providing seamless navigation without the clutter of wires.
+
+Key Benefits:  
+1. Wireless functionality allows for greater freedom of movement.  
+2. The price point makes it an accessible option for budget-conscious consumers.",Product,Final V3
+15,15,0,1,15,100.0,11.0,"{
+  ""item_id"": ""#12345"",
+  ""order_date"": ""March 15"",
+  ""delivery_speed"": ""fast"",
+  ""packaging_condition"": ""damaged""
+}",Extraction,Final V3

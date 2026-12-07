@@ -1,0 +1,13 @@
+Task,Version,Total Runs,Valid Outputs,API Failures,Unique Outputs,Exact Consistency (%),Average Word Count
+Sentiment,V1,15,15,0,7,33.33,11.8
+Sentiment,V2,15,15,0,1,100.0,1.0
+Sentiment,V3,15,15,0,1,100.0,1.0
+Product,V1,15,15,0,15,6.67,292.53
+Product,V2,15,15,0,15,6.67,59.4
+Product,V3,15,15,0,15,6.67,63.13
+Extraction,V1,15,15,0,9,40.0,25.47
+Extraction,V2,15,15,0,1,100.0,11.0
+Extraction,V3,15,15,0,1,100.0,11.0
+Sentiment,Final V3,15,15,0,1,100.0,1.0
+Product,Final V3,15,15,0,15,6.67,61.4
+Extraction,Final V3,15,15,0,1,100.0,11.0

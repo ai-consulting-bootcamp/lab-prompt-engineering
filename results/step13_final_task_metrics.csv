@@ -1,0 +1,4 @@
+Task,Exact Consistency (%),Format Adherence (%),Core Content Consistency (%),Accuracy (%),Consistency Target Achieved
+Sentiment,100.0,100.0,100.0,100.0,True
+Product,6.67,100.0,100.0,100.0,True
+Extraction,100.0,100.0,100.0,100.0,True

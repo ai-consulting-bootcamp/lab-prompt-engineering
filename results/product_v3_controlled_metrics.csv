@@ -1,0 +1,7 @@
+Metric,Passed Runs,Total Runs,Adherence (%),Target Achieved
+Structure Adherence,15,15,100.0,True
+Length Adherence,15,15,100.0,True
+Numbered Benefits Adherence,15,15,100.0,True
+Correct Product and Price,15,15,100.0,True
+Prohibited Vocabulary Check,15,15,100.0,True
+Joint Automated Adherence,15,15,100.0,True

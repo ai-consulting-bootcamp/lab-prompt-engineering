@@ -1,0 +1,6 @@
+Evaluation Metric,Matching Outputs,Total Valid Outputs,Adherence (%)
+Structure Adherence,15,15,100.0
+Length Adherence,8,15,53.33
+Correct Product,15,15,100.0
+Correct Price,15,15,100.0
+No Exclamation Marks,15,15,100.0

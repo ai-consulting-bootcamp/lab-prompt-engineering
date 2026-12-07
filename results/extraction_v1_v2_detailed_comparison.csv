@@ -1,0 +1,10 @@
+Metric,V1,V2
+Exact Consistency (%),40.0,100.0
+Unique Outputs,9.0,1.0
+Average Word Count,25.47,11.0
+Valid JSON Adherence (%),0.0,100.0
+Schema Adherence (%),0.0,100.0
+Correct Item ID Interpretation (%),20.0,100.0
+All Values Correct in Required JSON (%),0.0,100.0
+Canonical JSON Consistency (%),,100.0
+Schema Consistency (%),,100.0

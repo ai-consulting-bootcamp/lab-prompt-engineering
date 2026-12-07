@@ -1,0 +1,136 @@
+Run,Output,Temperature,Word Count,Status,Structure Adherence,Length Adherence,Numbered Benefits Adherence,Correct Product and Price,Prohibited Vocabulary Check,Joint Automated Adherence,Strict Factual Grounding,Core Content Consistency,Full Joint Adherence
+1,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is a pointing device that operates without a wired connection to the computer during use. Its listed purchase price is $29.99, which supports budget planning for potential buyers.  
+
+Key Benefits:  
+1. Wireless operation does not require a wired connection to the computer during use.  
+2. The stated purchase price provides a reference amount for budget planning.  ",0.7,66,Success,True,True,True,True,True,True,True,True,True
+2,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is a pointing device that operates without a wired connection to the computer during use. Its listed purchase price is $29.99, which provides a specific amount for buyers to consider when planning their expenditure.  
+
+Key Benefits:  
+1. Wireless operation does not require a wired connection to the computer during use.  
+2. The stated purchase price offers a clear reference for effective budget planning.",0.7,73,Success,True,True,True,True,True,True,True,True,True
+3,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is a pointing device that operates without a wired connection to the computer during use. Its listed purchase price is $29.99, which allows buyers to effectively plan their budget.
+
+Key Benefits:  
+1. Wireless operation does not require a wired connection to the computer during use.  
+2. The stated purchase price provides a reference amount for budget planning.",0.7,67,Success,True,True,True,True,True,True,True,True,True
+4,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is a pointing device that operates without a wired connection to the computer during use. Its listed purchase price is $29.99, which aids buyers in planning their budget effectively.  
+
+Key Benefits:  
+1. Wireless operation does not require a wired connection to the computer during use.  
+2. The stated purchase price supports effective budget planning.  ",0.7,64,Success,True,True,True,True,True,True,True,True,True
+5,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is a pointing device that operates without a wired connection to the computer during use. Its listed purchase price is $29.99, which offers a clear figure for buyers to consider when planning their expenses.  
+
+Key Benefits:  
+1. Wireless operation eliminates the need for a wired connection to the computer during use.  
+2. The stated purchase price supports effective budget planning for consumers.  ",0.7,72,Success,True,True,True,True,True,True,True,True,True
+6,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is a pointing device that functions without a wired connection to the computer during use. Its listed purchase price is $29.99, allowing buyers to incorporate this amount into their budget planning.  
+
+Key Benefits:  
+1. Wireless operation does not require a wired connection to the computer during use.  
+2. The stated purchase price provides a reference amount for budget planning.",0.7,69,Success,True,True,True,True,True,True,True,True,True
+7,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse operates without a wired connection to the computer during use. Priced at $29.99, it presents a clear amount for buyers to consider in their budget planning.  
+
+Key Benefits:  
+1. Wireless operation does not require a wired connection to the computer during use.  
+2. The stated purchase price provides a reference amount for budget planning.",0.7,64,Success,True,True,True,True,True,True,True,True,True
+8,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is a pointing device that operates without a wired connection to the computer during use. Its listed purchase price is $29.99, which provides a specific amount for buyers to consider when planning their expenditure.  
+
+Key Benefits:  
+1. Wireless operation does not require a wired connection to the computer during use.  
+2. The stated purchase price supports effective budget planning.",0.7,69,Success,True,True,True,True,True,True,True,True,True
+9,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is a pointing device that operates without a wired connection to the computer during use. Its listed purchase price is $29.99, providing a clear amount for buyers to consider while planning their budget.  
+
+Key Benefits:  
+1. Wireless operation does not require a wired connection to the computer during use.  
+2. The stated purchase price supports effective budget planning.",0.7,68,Success,True,True,True,True,True,True,True,True,True
+10,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is a pointing device that operates without a wired connection to the computer during use. Its purchase price is set at $29.99, allowing buyers to effectively plan their budget around this expenditure.  
+
+Key Benefits:  
+1. Wireless operation does not require a wired connection to the computer during use.  
+2. The stated purchase price supports budget planning.",0.7,66,Success,True,True,True,True,True,True,True,True,True
+11,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is a pointing device that operates without a wired connection to the computer during use. The listed purchase price of $29.99 offers a clear figure for consumers to consider when planning their budget.  
+
+Key Benefits:  
+1. Wireless operation does not require a wired connection to the computer during use.  
+2. The stated purchase price provides a reference amount for budget planning.  ",0.7,71,Success,True,True,True,True,True,True,True,True,True
+12,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is a pointing device that operates without a wired connection to the computer during use. Its listed purchase price is $29.99, providing a clear figure for consumers to incorporate into their budget planning.  
+
+Key Benefits:  
+1. Wireless operation does not require a wired connection to the computer during use.  
+2. The stated purchase price offers a specific amount for effective budget planning.  ",0.7,72,Success,True,True,True,True,True,True,True,True,True
+13,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is a pointing device that operates without a wired connection to the computer during use. Its listed purchase price is $29.99, which provides a specific amount for buyers to consider when planning their expenditure.  
+
+Key Benefits:  
+1. Wireless operation does not require a wired connection to the computer during use.  
+2. The stated purchase price provides a reference amount for budget planning.  ",0.7,72,Success,True,True,True,True,True,True,True,True,True
+14,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is a pointing device that functions without a wired connection to the computer during use. Its purchase price of $29.99 offers a clear figure for consumers to consider when planning their budget.
+
+Key Benefits:  
+1. Wireless operation eliminates the need for a wired connection to the computer during use.  
+2. The stated purchase price aids in effective budget planning.",0.7,69,Success,True,True,True,True,True,True,True,True,True
+15,"Product Name: Wireless Mouse  
+Price: $29.99  
+
+Description:  
+This wireless mouse is a pointing device that operates without a wired connection to the computer during use. Its listed purchase price is $29.99, which assists buyers in planning their budget effectively.  
+
+Key Benefits:  
+1. Wireless operation does not require a wired connection to the computer during use.  
+2. The stated purchase price supports effective budget planning.",0.7,64,Success,True,True,True,True,True,True,True,True,True

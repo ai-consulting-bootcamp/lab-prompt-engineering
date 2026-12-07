@@ -1,0 +1,429 @@
+{
+  "results": {
+    "sentiment_v1_5": {
+      "label": "sentiment_v1",
+      "runs": 5,
+      "valid_pct": 0.0,
+      "unique_responses": 5,
+      "top_response_pct": 20.0,
+      "outputs": [
+        "The customer message can be classified as \"Positive Feedback.\"",
+        "This customer message can be classified as a positive feedback or compliment.",
+        "The customer message can be classified as a Positive Feedback.",
+        "This customer message can be classified as positive feedback or a positive review.",
+        "The customer message can be classified as a \"Positive Feedback\" or \"Praise.\""
+      ]
+    },
+    "description_v1_5": {
+      "label": "description_v1",
+      "runs": 5,
+      "valid_pct": 0.0,
+      "unique_responses": 5,
+      "top_response_pct": 20.0,
+      "outputs": [
+        "Introducing the UltraGlide Wireless Mouse, your ultimate companion for seamless navigation and unparalleled convenience, all for just $29.99. Designed with elegance in mind, this sleek and ergonomic mouse fits comfortably in your hand, ensuring smooth and strain-free use during long hours of work or play.\n\nKey Features:\n\n- **Wireless Freedom**: Enjoy the liberty of movement with a reliable 2.4GHz wireless connection that works up to 33 feet away. No more tangled wires, just pure, unrestricted control.\n\n- **Precision Tracking**: Experience smooth and precise cursor control with sensitive optical tracking technology. Perfect for both high-stakes gaming and detailed design work.\n\n- **Plug-and-Play Simplicity**: Set up in seconds with the included USB nano receiver\u2014no drivers or software required. Simply plug it in, and you're ready to go.\n\n- **Extended Battery Life**: Equipped with energy-efficient technology, the UltraGlide Wireless Mouse can last up to 18 months on a single AA battery, making constant battery changes a thing of the past. A smart sleep mode conserves power when the mouse is not in use.\n\n- **Universal Compatibility**: Whether you're a Windows, Mac, or Linux user, our mouse works seamlessly with your operating system, ensuring versatility and ease of use across multiple devices.\n\n- **Adjustable DPI Settings**: Easily switch between three DPI levels (800, 1200, 1600) to suit your preference\u2014whether you need fast, responsive movements",
+        "**Product Name: SwiftMove Wireless Mouse**\n\n**Price: $29.99**\n\n**Product Description:**\n\nElevate your computing experience with the SwiftMove Wireless Mouse, where precision meets comfort at an unbeatable price. Designed for both professionals and casual users, this wireless mouse is the perfect blend of style, function, and technology.\n\n**Key Features:**\n\n- **Ergonomic Design:** Crafted to fit comfortably in your hand, the SwiftMove is lightweight and ergonomically shaped to reduce strain during extended use. Its elegantly contoured design ensures effortless grip and supreme comfort, making it an ideal companion for long work sessions and gaming marathons.\n\n- **Reliable Wireless Connectivity:** Experience the freedom of movement with advanced 2.4GHz wireless technology that provides a stable connection up to 33 feet (10 meters) away, eliminating the hassle of tangled cords and messy desktops.\n\n- **Precision Tracking:** Equipped with a high-resolution optical sensor, this mouse offers smooth and accurate cursor control on most surfaces, making it ideal for both detailed design work and quick browsing.\n\n- **Plug-and-Play Simplicity:** Setting up your SwiftMove is a breeze. Simply plug the nano receiver into a USB port, and you're ready to go\u2014no software installation required. Enjoy seamless connectivity that's compatible with virtually all operating systems.\n\n- **Long-lasting Battery:** With energy-efficient engineering, enjoy up to 12 months of consistent battery life from a single AA battery (included), ensuring you're always powered and ready for action.\n\n",
+        "Introducing the sleek and stylish Innovo Wireless Mouse, your perfect companion for streamlined computing and seamless navigation. Designed with both comfort and efficiency in mind, this wireless mouse delivers precision performance at an unbeatable price of just $29.99.\n\n**Key Features:**\n\n- **Ergonomic Design:** With its contoured shape and soft-touch finish, the Innovo Wireless Mouse fits naturally in your hand for hours of comfortable use, reducing strain and enhancing productivity.\n\n- **Wireless Freedom:** Say goodbye to tangled cords with reliable 2.4GHz wireless connectivity that offers a stable connection up to 33 feet away from your device. Enjoy the freedom to work or play from anywhere in the room.\n\n- **Plug and Play Simplicity:** Effortlessly set up within seconds. Just plug the nano receiver into your USB port, and you\u2019re ready to go. No drivers or additional software needed.\n\n- **High-Precision Tracking:** Featuring advanced optical tracking technology, the Innovo Mouse provides smooth cursor control and precise tracking on a wide range of surfaces, perfect for both professional tasks and casual browsing.\n\n- **Extended Battery Life:** With the energy-efficient design, enjoy up to 18 months of battery life from a single AA battery (included), so you can focus on what matters without frequent interruptions.\n\n- **Customizable DPI Settings:** Easily adjust your sensitivity with three DPI settings (800/1200/1600) for a personalized experience, whether you\u2019re working on detailed design projects or simply surfing the web",
+        "Introducing the sleek and stylish AeroClick Wireless Mouse \u2013 your ultimate companion for seamless navigation and enhanced productivity. Priced at just $29.99, this cutting-edge gadget is designed to cater to all your computing needs with elegance and efficiency.\n\nKey Features:\n\n- **Ergonomic Design**: Crafted to fit comfortably in your hand, the AeroClick Wireless Mouse ensures smooth and fatigue-free navigation, perfect for long hours of work or play.\n\n- **Advanced Optical Sensor**: Experience precise control and accuracy with the advanced optical sensor, ensuring seamless tracking on a wide variety of surfaces.\n\n- **Wireless Freedom**: Enjoy the convenience of wireless connectivity with a robust 2.4GHz connection, offering a reliable range of up to 33 feet without the hassle of tangled cords.\n\n- **Plug-and-Play Simplicity**: The AeroClick connects effortlessly to your device with a simple USB nano receiver \u2013 no software installation required. Just plug it in, and you're ready to go!\n\n- **Adjustable DPI Settings**: With three DPI settings (800/1200/1600), customize your cursor sensitivity for everything from precise tasks to swift browsing.\n\n- **Long-lasting Battery Life**: Equipped with energy-efficient technology, this mouse offers up to 12 months of use on a single AA battery, with a convenient auto-sleep mode to conserve power.\n\n- **Silent Clicks**: Enjoy a quieter working environment with silent click technology, ideal for shared spaces and late-night sessions.\n\n- **Universal",
+        "Introducing the SwiftGlide Pro Wireless Mouse \u2013 ergonomically designed for seamless performance and comfort at just $29.99. Perfect for both work and play, this wireless mouse promises precision and convenience at your fingertips.\n\n### Key Features:\n\n- **Ergonomic Design**: Shaped to fit comfortably in your hand, the SwiftGlide Pro reduces strain during prolonged use, making it an ideal choice for both office environments and gaming sessions.\n\n- **2.4 GHz Wireless Connectivity**: Enjoy a stable and reliable connection with up to 33 feet of wireless range. No more tangled cords cluttering your workspace.\n\n- **Adjustable DPI Settings**: Tailor your experience to your needs with adjustable DPI settings (800/1200/1600), ensuring accurate tracking and smooth cursor control.\n\n- **Energy Efficient**: With an intelligent sleep mode, the SwiftGlide Pro conserves battery life, providing up to 12 months of use from a single AA battery (included).\n\n- **Plug & Play Simplicity**: Simply plug in the nano USB receiver (conveniently stored in the mouse) into your device, and you\u2019re ready to go \u2013 no additional software required!\n\n- **Sleek and Stylish**: Available in a modern matte black finish, the SwiftGlide Pro complements any setup, whether it\u2019s your home office, a gaming rig, or on-the-go with your laptop.\n\n- **Wide Compatibility**: Compatible with Windows, macOS, and Linux operating"
+      ]
+    },
+    "extraction_v1_5": {
+      "label": "extraction_v1",
+      "runs": 5,
+      "valid_pct": 0.0,
+      "unique_responses": 5,
+      "top_response_pct": 20.0,
+      "outputs": [
+        "- Item ordered: #12345\n- Order date: March 15th\n- Delivery feedback: Fast\n- Issue reported: Damaged packaging",
+        "Order date: March 15th  \nItem number: #12345  \nDelivery speed: Fast  \nPackaging condition: Damaged",
+        "Order Date: March 15th  \nItem Number: #12345  \nFeedback on Delivery: Fast  \nFeedback on Packaging: Damaged",
+        "- Order Information:\n  - Item Number: #12345\n  - Order Date: March 15th\n\n- Feedback:\n  - Delivery Speed: Fast\n  - Packaging Condition: Damaged",
+        "- Order Date: March 15th\n- Item Number: #12345\n- Delivery Feedback: Fast delivery\n- Packaging Feedback: Damaged packaging"
+      ]
+    },
+    "sentiment_v1_10": {
+      "label": "sentiment_v1",
+      "runs": 10,
+      "valid_pct": 0.0,
+      "unique_responses": 9,
+      "top_response_pct": 20.0,
+      "outputs": [
+        "This customer message can be classified as a \"Positive Feedback.\"",
+        "The customer message can be classified as positive feedback.",
+        "The customer message can be classified as positive feedback or a positive review.",
+        "This customer message can be classified as a positive feedback or compliment.",
+        "This customer message can be classified as a positive feedback or compliment.",
+        "This customer message can be classified as positive feedback.",
+        "The customer message can be classified as a \"positive feedback.\"",
+        "This customer message can be classified as a \"positive feedback\" or \"satisfaction.\"",
+        "The customer message can be classified as positive feedback or a compliment.",
+        "This customer message can be classified as a \"positive feedback\" or \"compliment.\""
+      ]
+    },
+    "description_v1_10": {
+      "label": "description_v1",
+      "runs": 10,
+      "valid_pct": 0.0,
+      "unique_responses": 10,
+      "top_response_pct": 10.0,
+      "outputs": [
+        "Introducing the SleekTech Wireless Mouse, the perfect blend of style, precision, and convenience\u2014all for just $29.99. Designed for both work and play, this state-of-the-art mouse offers a seamless user experience with its ergonomic design and responsive performance.\n\n**Key Features:**\n\n- **Ergonomic Design:** Comfort meets functionality with an ergonomic shape that fits perfectly in your hand, reducing strain during extended use.\n  \n- **Wireless Convenience:** Say goodbye to tangled cords with the advanced 2.4GHz wireless technology, providing a reliable connection up to 33 feet away.\n\n- **Precision Tracking:** Enjoy smooth and accurate tracking on virtually any surface with the high-performance optical sensor. Perfect for precise tasks and responsive gaming.\n\n- **Plug-and-Play:** Easy setup with no additional software required. Simply plug the nano receiver into any USB port, and you're ready to go.\n\n- **Long Battery Life:** With its efficient power-saving mode, enjoy up to 12 months of use on a single AA battery (not included).\n\n- **Compact and Portable:** Lightweight and easy to carry, this mouse is ideal for travel or switching between devices quickly.\n\nAvailable in a variety of colors, the SleekTech Wireless Mouse is the perfect accessory to enhance your productivity and style. Upgrade your mouse today and experience the ultimate in wireless freedom for just $29.99!",
+        "Introducing the SleekTech Wireless Optical Mouse \u2013 Precision and Comfort at Your Fingertips for Just $29.99!\n\nElevate your computing experience with our SleekTech Wireless Optical Mouse, designed for those who value both style and functionality. This lightweight, ergonomic mouse seamlessly combines precision with effortless navigation, making it the perfect choice for both work and play.\n\nKey Features:\n\n1. **Wireless Freedom:** Enjoy the convenience of wireless connectivity with a powerful 2.4 GHz USB receiver, offering you a tangle-free workspace and a reliable connection up to 10 meters away.\n\n2. **Ergonomic Design:** Crafted with a focus on comfort, its contoured shape fits perfectly in your hand, reducing strain during extended use.\n\n3. **High-Precision Tracking:** Featuring cutting-edge optical technology, experience smooth and accurate tracking on virtually any surface, empowering you to work or game with confidence.\n\n4. **Adjustable DPI Settings:** Customize your cursor speed with three adjustable DPI levels (800/1200/1600), tailor-made for precision tasks or rapid browsing.\n\n5. **Long-Lasting Battery Life:** Our energy-efficient design provides up to 12 months of use on a single AA battery (included), with an intelligent auto-sleep mode to extend battery life.\n\n6. **Plug and Play Simplicity:** Begin using your SleekTech Wireless Mouse right out of the box with no additional software required. Compatible with Windows, macOS, and Linux.\n\n7. **Sle",
+        "**Product Name: SwiftGlide Wireless Mouse**\n\n**Price: $29.99**\n\n**Product Description:**\n\nElevate your computing experience with the SwiftGlide Wireless Mouse, where innovative technology meets sleek design. Perfectly crafted for both work and play, this wireless mouse offers precision, comfort, and convenience at an unbeatable price of $29.99.\n\n**Key Features:**\n\n- **Wireless Freedom:** Enjoy the liberty of a tangle-free workspace with a powerful 2.4GHz wireless connection that ensures reliable and smooth performance up to 33 feet away.\n\n- **Ergonomic Design:** The SwiftGlide is designed to fit naturally in your hand, providing comfort and reducing strain during prolonged use. Its contoured shape is suitable for both right- and left-handed users, making it versatile for everyone.\n\n- **High-Precision Tracking:** Equipped with advanced optical tracking technology, this mouse ensures accurate and seamless navigation across various surfaces, from your desk to a coffee shop table.\n\n- **Adjustable DPI Settings:** Customize your cursor speed with adjustable DPI settings (800, 1200, 1600), making it easy to switch between precise tasks and quick movements.\n\n- **Plug-and-Play Simplicity:** The easy-to-install USB nano receiver instantly connects the SwiftGlide to your device. Plug it in once, and forget about it!\n\n- **Energy Efficient:** With its smart sleep mode and an on/off switch, extend your battery life to last up to 12 months",
+        "Introducing the SwiftClick Wireless Mouse \u2013 the perfect blend of style, precision, and convenience, all for just $29.99!\n\nDesigned for both professionals and casual users, the SwiftClick Wireless Mouse brings seamless navigation and reliable performance right to your fingertips. Whether you\u2019re working at the office, browsing at home, or gaming on the go, this mouse offers top-tier functionality without the clutter of cords.\n\n**Key Features:**\n\n- **Ergonomic Design:** Crafted to fit comfortably in your hand, this mouse reduces strain and enhances productivity during extended use.\n\n- **Precision Tracking:** Equipped with advanced optical sensor technology, the SwiftClick delivers accurate and smooth tracking on virtually any surface.\n\n- **Plug-and-Play Convenience:** With an easy-to-use USB receiver, set-up is a breeze. Simply plug it into your computer, and you're ready to click and scroll.\n\n- **Long-Lasting Battery Life:** Forget the constant battery changes. This mouse is engineered to last, supporting up to 12 months of usage on a single battery.\n\n- **Reliable Wireless Connection:** Enjoy lag-free connectivity with a robust 2.4 GHz wireless signal, ensuring steadfast performance within a 10-meter range.\n\n- **Customizable Buttons:** Personalize your workflow with easily programmable buttons that speed up your daily tasks.\n\n- **Sleek Aesthetic:** Available in a variety of modern colors, the SwiftClick not only performs superbly but also complements your workspace with its sleek, minimalist design.\n\nUpgrade your tech setup",
+        "Introducing the SleekGlide Wireless Mouse, the perfect companion for your digital lifestyle, priced affordably at just $29.99. Designed for both comfort and precision, this wireless mouse seamlessly blends innovation with style, making it an essential tool for both work and play.\n\nWith its ergonomic design, the SleekGlide fits naturally into your hand, reducing strain during extended use. Its lightweight and contoured shape ensures smooth navigation, whether you\u2019re scrolling through documents or diving into intense gaming sessions.\n\nThe SleekGlide Wireless Mouse features advanced 2.4 GHz wireless technology, providing a stable and interference-free connection up to 10 meters away. Simply plug the nano USB receiver into your device, and you\u2019re ready to go\u2014no additional software needed. It's compatible with Windows, macOS, and Linux, offering versatile connectivity with most laptops and desktops.\n\nExperience precise control with high-definition optical tracking, featuring adjustable DPI settings (800/1200/1600) that let you customize the sensitivity to match your personal preference. The durable build and silent click buttons offer a noiseless experience while ensuring durability for up to 3 million clicks.\n\nForget about tangles and clutter\u2014our energy-efficient design ensures that the battery lasts up to 12 months on a single AA battery (included), with an intelligent auto-sleep feature to conserve power when not in use.\n\nAvailable in a variety of vibrant colors, the SleekGlide Wireless Mouse is more than just a tool; it\u2019s an expression of",
+        "**Product Name:** SwiftX Wireless Mouse\n\n**Price:** $29.99\n\n**Product Description:**\n\nElevate your computing experience with the SwiftX Wireless Mouse, where innovation meets affordability. Perfectly crafted for both home and office use, this sleek wireless mouse delivers unparalleled precision and comfort, all for just $29.99.\n\n**Key Features:**\n\n- **Effortless Connectivity:** Enjoy a seamless connection with advanced 2.4GHz wireless technology that offers a stable and reliable connection up to 33 feet away. Simply plug the nano USB receiver into your device, and you're ready to go\u2014no drivers required.\n\n- **Ergonomic Design:** Designed for extended use, the SwiftX contours effortlessly to the hand, reducing strain and providing a natural grip. Its ambidextrous design is perfect for both right-handed and left-handed users.\n\n- **Precision Performance:** Equipped with adjustable DPI settings (800/1200/1600), this mouse allows you to tailor your cursor speed to match your personal or professional needs, ensuring smooth navigation across all your tasks.\n\n- **Long-Lasting Battery:** Powered by a single AA battery (included), the SwiftX boasts an impressive battery life that keeps you productive longer. The smart sleep mode conserves energy, automatically putting the mouse to sleep when not in use.\n\n- **Portable & Lightweight:** Weighing in at just 3 ounces, the SwiftX is the ideal travel companion. Slip it into your laptop bag or backpack with",
+        "Introducing the SwiftClick Wireless Mouse \u2013 where cutting-edge technology meets sleek design, offering unparalleled efficiency for both work and play, all for just $29.99. Crafted with precision and ergonomics in mind, this mouse provides a seamless experience, ensuring comfort during extended use.\n\nKey Features:\n\n- **Reliable Connection:** Enjoy a stable and quick connection through 2.4 GHz wireless technology, eliminating lag and dropouts, with a range of up to 33 feet (10 meters).\n\n- **Ergonomic Design:** The sculpted shape supports your hand for comfortable use, reducing strain and fatigue during long sessions. Its lightweight structure ensures effortless mobility.\n\n- **Battery Efficiency:** Say goodbye to frequent battery changes. The SwiftClick boasts a long-lasting battery life of up to 18 months on a single AA battery, along with an intelligent power-saving mode.\n\n- **Precision Tracking:** With adjustable DPI settings ranging from 800 to 1600, customize your sensitivity for perfect control, whether you're working on detailed projects or navigating your favorite games.\n\n- **Plug-and-Play Convenience:** Easy setup with a simple USB receiver. No additional software or drivers required. Compatible with multiple operating systems including Windows, macOS, and Linux.\n\n- **Portable and Durable:** A sleek, compact design makes it easy to slip into a laptop bag, and its durability ensures it stands the test of time, even with daily use.\n\nElevate your productivity and enhance your computing experience with the SwiftClick Wireless Mouse. Perfect for students",
+        "Introducing the SwiftClick\u2122 Wireless Mouse, a perfect blend of style, precision, and convenience, now available for just $29.99. Designed for both productivity enthusiasts and casual users, the SwiftClick\u2122 effortlessly enhances your computing experience with its sleek, ergonomic design and advanced wireless technology.\n\nKey Features:\n\n- **Seamless Wireless Connectivity**: Say goodbye to tangled cables with 2.4 GHz wireless technology that provides a stable and reliable connection, allowing you to work from a distance of up to 10 meters.\n\n- **Ergonomic Design**: Sculpted to fit comfortably in your hand, the SwiftClick\u2122 ensures smooth and fatigue-free operation, making it ideal for long hours of use whether you're at home or in the office.\n\n- **Precision Tracking**: Equipped with high-definition optical tracking (up to 1600 DPI), this mouse offers precise and responsive cursor control, perfect for both detailed tasks and fast browsing.\n\n- **Long Battery Life**: Featuring an energy-efficient design, the SwiftClick\u2122 can last for months on a single battery, with an auto-sleep feature to conserve energy when not in use.\n\n- **Plug-and-Play Simplicity**: Quick and easy setup with no additional software required. Just plug the tiny, unobtrusive nano-receiver into your computer's USB port and start scrolling.\n\n- **Universal Compatibility**: Works seamlessly with both Windows and Mac operating systems, making it a versatile choice for students, professionals, and gamers alike.\n\n-",
+        "Introducing the GlidePro Wireless Mouse - the ultimate companion for your digital needs at just $29.99. Designed with precision and comfort in mind, this sleek and stylish mouse is perfect for both work and play. With its ergonomic shape and lightweight construction, the GlidePro fits comfortably in your hand, reducing strain during long hours of use.\n\nSay goodbye to tangled cords with the GlidePro's seamless wireless connectivity. Simply plug in the tiny USB receiver, and you're ready to go. The mouse boasts a reliable 2.4 GHz wireless connection that ensures a stable and smooth performance with a range of up to 10 meters, allowing you the freedom to navigate your device from anywhere in the room.\n\nFeaturing advanced optical tracking technology, this mouse delivers precise cursor control on almost any surface, enhancing your productivity and gaming experience. Effortlessly switch between 3 DPI settings (800/1200/1600) to customize your sensitivity and find the perfect level of control.\n\nThe GlidePro Wireless Mouse also comes with a long-lasting battery life of up to 12 months, thanks to its intelligent power-saving mode and on/off switch. Never worry about abrupt interruptions during important tasks; simply replace the AA battery when needed, and keep going.\n\nAvailable in a range of vibrant colors to suit your style, the GlidePro is as much a statement piece as it is a functional tool. Upgrade your work-from-home setup or add a touch of flair to your office space with this dependable and affordable wireless mouse.\n\nExperience the blend",
+        "Introducing the SwiftGlide Wireless Mouse \u2013 your perfect companion for seamless productivity and effortless navigation. Priced at just $29.99, this sleek and ergonomically designed mouse combines style and functionality to elevate your computing experience.\n\nCrafted for comfort, the SwiftGlide Wireless Mouse fits perfectly in your hand, providing hours of fatigue-free usage. Whether you\u2019re working on a project, surfing the web, or enjoying your favorite games, its responsive cursor control and smooth scrolling are designed to meet all your needs with precision.\n\nEquipped with advanced 2.4GHz wireless technology, this mouse ensures a dependable connection up to 10 meters away, freeing you from tangled cords and cluttered workspaces. With its easy plug-and-play setup, simply connect the tiny USB receiver to your device and start using your mouse instantly. No additional drivers or software are required \u2013 convenience at your fingertips.\n\nThe SwiftGlide also features a long-lasting battery life that can go months without needing a replacement, thanks to its energy-efficient engineering and automatic sleep mode. Compatible with a wide range of devices, including Windows, macOS, and Linux systems, this wireless mouse is as versatile as it is reliable.\n\nAvailable in a sleek matte finish, the SwiftGlide Wireless Mouse perfectly complements any workspace or desktop aesthetic, making it a stylish yet practical addition to your tech collection. Enhance your digital interactions with a tool that embodies precision, comfort, and efficiency \u2013 all without breaking the bank. Elevate your computing with the SwiftGlide"
+      ]
+    },
+    "extraction_v1_10": {
+      "label": "extraction_v1",
+      "runs": 10,
+      "valid_pct": 0.0,
+      "unique_responses": 9,
+      "top_response_pct": 20.0,
+      "outputs": [
+        "- Order Date: March 15th\n- Item Number: #12345\n- Delivery Speed: Fast\n- Issue: Packaging was damaged",
+        "Order date: March 15th  \nItem number: #12345  \nDelivery feedback: Fast delivery  \nPackaging feedback: Damaged packaging",
+        "- Order Date: March 15th\n- Item Number: #12345\n- Delivery Speed: Fast\n- Issue: Packaging was damaged",
+        "- Order date: March 15th\n- Item number: 12345\n- Delivery experience: Fast\n- Packaging condition: Damaged",
+        "- Order Date: March 15th\n- Item Number: #12345\n- Delivery Experience: Fast\n- Packaging Condition: Damaged",
+        "- Order Date: March 15th\n- Item Number: #12345\n- Delivery Feedback: Fast\n- Packaging Feedback: Damaged",
+        "- **Order Date:** March 15th\n- **Item Number:** #12345\n- **Delivery Feedback:** Fast\n- **Packaging Feedback:** Damaged",
+        "- Order date: March 15th\n- Item number: #12345\n- Delivery experience: Fast\n- Packaging condition: Damaged",
+        "- Order Date: March 15th\n- Item Number: #12345\n- Positive Feedback: Fast delivery\n- Negative Feedback: Packaging was damaged",
+        "- Order Number: #12345\n- Order Date: March 15th\n- Feedback on Delivery: Fast\n- Feedback on Packaging: Damaged"
+      ]
+    },
+    "sentiment_v1_15": {
+      "label": "sentiment_v1",
+      "runs": 15,
+      "valid_pct": 0.0,
+      "unique_responses": 8,
+      "top_response_pct": 26.7,
+      "outputs": [
+        "This customer message can be classified as positive feedback.",
+        "This customer message can be classified as a positive feedback or compliment.",
+        "This customer message can be classified as positive feedback.",
+        "The customer message can be classified as \"Positive Feedback\" or \"Positive Review.\"",
+        "The customer message can be classified as \"Positive feedback\" or \"Positive sentiment.\"",
+        "The message can be classified as positive feedback.",
+        "The customer message can be classified as positive feedback.",
+        "The customer message can be classified as positive feedback.",
+        "This customer message can be classified as positive feedback or a positive customer review.",
+        "This customer message can be classified as positive feedback or a positive review.",
+        "The customer message can be classified as positive feedback.",
+        "This customer message can be classified as positive feedback.",
+        "This customer message can be classified as positive feedback.",
+        "This customer message can be classified as positive feedback or a positive review.",
+        "This customer message can be classified as positive feedback or a positive review."
+      ]
+    },
+    "description_v1_15": {
+      "label": "description_v1",
+      "runs": 15,
+      "valid_pct": 0.0,
+      "unique_responses": 15,
+      "top_response_pct": 6.7,
+      "outputs": [
+        "Introducing the sleek and stylish Wireless Precision Mouse, the perfect companion for tech enthusiasts and professionals alike, all for just $29.99. Designed with both functionality and comfort in mind, this mouse features a modern ergonomic design that fits perfectly in your hand, reducing strain during extended use.\n\nWith its advanced optical tracking technology, the Wireless Precision Mouse ensures smooth and accurate cursor control on a wide range of surfaces. The adaptable DPI settings allow for quick sensitivity adjustments, making it ideal for both detailed design work and fast-paced gaming.\n\nFreedom from tangled wires is yours thanks to a reliable 2.4GHz wireless connection, offering a seamless range of up to 33 feet. The compact, USB nano receiver ensures easy plug-and-play installation and can be conveniently stored inside the mouse when not in use.\n\nThe Wireless Precision Mouse offers long-lasting battery life, powered by a single AA battery (included), and includes a power-saving mode to maximize usage time. Customize your workflow with six responsive buttons, including a convenient scroll wheel and two side buttons for effortless navigation and commands.\n\nExperience the perfect blend of performance, affordability, and ergonomic comfort with the Wireless Precision Mouse. Elevate your computing experience today for just $29.99!",
+        "Introducing the PrecisionPro Wireless Mouse, where innovative design meets superior functionality for an unbeatable $29.99! Engineered with your productivity in mind, this sleek mouse offers a seamless experience for both office and home use.\n\n**Key Features:**\n\n- **Ergonomic Design:** Crafted to fit comfortably in your hand, the PrecisionPro reduces wrist strain with its contoured shape, making it perfect for extended use.\n\n- **Reliable Wireless Connectivity:** Say goodbye to tangled wires. With an impressive wireless range of up to 33 feet, this mouse uses advanced 2.4GHz technology to ensure a stable and lag-free connection.\n\n- **High-Precision Tracking:** Featuring a high-definition optical sensor with adjustable DPI settings (800/1200/1600), you can enjoy smooth and accurate cursor control on almost any surface.\n\n- **Long Battery Life:** Equipped with an energy-efficient power system, the PrecisionPro promises up to 18 months of battery life on a single AA battery (included), with automatic sleep mode to further extend usage time.\n\n- **Plug-and-Play Simplicity:** No drivers needed! Simply plug the USB receiver into your device and start navigating instantly. Compatible with Windows, Mac, and Linux.\n\n- **Additional Features:** Enjoy silent clicking for a more enjoyable and quiet working environment, and switch between pages effortlessly with its convenient side buttons.\n\nWhether you're tackling daily tasks or diving into creative projects, the PrecisionPro Wireless Mouse delivers precise control, comfortable handling, and reliable performance, all",
+        "Introducing the SwiftClick Wireless Mouse \u2013 the perfect blend of precision, comfort, and convenience, all for just $29.99. Designed for both the everyday user and the tech-savvy professional, this sleek device offers seamless functionality in a stylish, ergonomic design.\n\nKey Features:\n\n- **Plug-and-Play Simplicity**: Get started instantly with easy USB connectivity. Simply plug the nano receiver into your device, and you're ready to go\u2014no drivers or software required.\n\n- **Advanced Optical Tracking**: Experience smooth and accurate cursor control on virtually any surface with our cutting-edge optical sensor technology. Whether you're browsing, designing, or gaming, the SwiftClick ensures precision with every move.\n\n- **Ergonomic Design**: Keeping comfort in mind, the SwiftClick's contoured shape supports your hand for long hours of use without strain. Its lightweight build makes it ideal for portability, fitting comfortably in your hand or laptop bag.\n\n- **Long Battery Life**: Forget frequent battery changes. With its energy-efficient design, the SwiftClick offers up to 12 months of battery life on a single AA battery, complete with an auto-sleep function to conserve power further.\n\n- **Adjustable DPI Settings**: Customize your experience and switch between different sensitivity levels with the easy-to-access DPI button, offering up to 1600 DPI for various tasks.\n\n- **Reliable Wireless Connection**: Enjoy the freedom of a strong, 2.4GHz wireless connection that ensures a stable and lag-free experience",
+        "Introducing the sleek and stylish SwiftClick Wireless Mouse, your go-to accessory for seamless navigation and precision performance at an unbeatable price of just $29.99. Designed to enhance your productivity with its ergonomic build, this mouse promises comfort for hours on end, whether you\u2019re working from home, at the office, or on the go.\n\n### Key Features:\n\n- **Effortless Connectivity:** Say goodbye to tangled wires and complicated setups. Our wireless mouse uses advanced 2.4GHz technology to provide a stable, lag-free connection up to 10 meters away. Just plug in the nano receiver into your device's USB port, and you're ready to work or play.\n\n- **Precision Control:** Equipped with a high-definition optical sensor, the SwiftClick offers smooth tracking and rapid responses. With adjustable DPI settings (800, 1200, 1600), tailor your cursor speed to suit your working style, whether you're designing intricate graphics or navigating spreadsheets.\n\n- **Ergonomic Design:** With its contoured shape, this mouse fits comfortably under your palm, reducing hand fatigue for extended usage. The soft-touch finish and anti-slip grips provide an excellent hold, ensuring it remains secure and comfortable in your hand.\n\n- **Long-lasting Battery Life:** Enjoy uninterrupted efficiency with only a single AA battery (included), which powers the mouse for up to 12 months, thanks to its energy-efficient design and intelligent sleep mode.\n\n- **Universal Compatibility:** The SwiftClick Wireless Mouse is compatible with Windows, MacOS,",
+        "Introducing the SwiftClick Wireless Mouse \u2013 a perfect blend of functionality and style for every computer user. Priced at just $29.99, this sleek, ergonomic accessory offers seamless navigation with precision and comfort.\n\nKey Features:\n\n1. **Universal Compatibility**: Effortlessly connect to any device with Bluetooth capability \u2013 be it Windows, Mac, or Linux. Enjoy smooth operation without fuss or additional drivers.\n\n2. **Ergonomic Design**: Crafted to fit comfortably in your hand, its contoured shape reduces wrist strain and enhances productivity, making it ideal for extended use whether you\u2019re working, gaming, or browsing.\n\n3. **Reliable Wireless Connection**: Experience the freedom and convenience of an uninterrupted wireless range up to 33 feet, ensuring stable connectivity from wherever you are in the room.\n\n4. **Precision Tracking**: Equipped with a responsive optical sensor, the SwiftClick delivers exceptional accuracy on a variety of surfaces, whether you\u2019re at your desk, on the couch, or on the go.\n\n5. **Long-lasting Battery Life**: Powered by a single AA battery, the mouse is designed for efficiency, offering up to 12 months of use without the need for frequent replacements. A convenient battery indicator ensures you\u2019re never caught off guard.\n\n6. **Customizable Buttons**: Featuring customizable side buttons, tailor your mouse to suit your personal workflow and enhance your productivity with shortcuts tailored to you.\n\n7. **Sleek and Stylish**: Available in an array of colors, the",
+        "**Product Name: SwiftGlide Wireless Optical Mouse**\n\n**Price: $29.99**\n\n**Product Description:**\n\nUpgrade your workspace with the SwiftGlide Wireless Optical Mouse, a fusion of style, functionality, and convenience, perfect for enhancing your digital experience. Designed for both precision and comfort, this wireless mouse introduces a seamless way to navigate through your tasks, whether you're at home, in the office, or on the go.\n\n**Key Features:**\n\n- **Ergonomic Design**: Meticulously crafted to fit the natural curve of your hand, the SwiftGlide ensures maximum comfort even during extended use. The sleek and modern contour prevents strain, making it the ideal companion for work and play.\n\n- **Wireless Freedom**: Ditch the tangled cables and embrace wireless efficiency with a reliable 2.4 GHz connection. Enjoy a hassle-free user experience with a range of up to 33 feet, allowing you greater flexibility and freedom to move.\n\n- **Optical Precision**: Equipped with high-definition optical tracking technology, the SwiftGlide delivers smooth and accurate cursor control on a variety of surfaces. Easily switch between DPI settings to suit your specific needs, whether it's precise design work or fast-paced gaming.\n\n- **Plug-and-Play Convenience**: Simply insert the USB receiver into your device, and you're ready to go. Compatible with Windows, macOS, and Linux, this mouse is designed for universal adaptability without the need for additional drivers or software.\n\n- **Extended Battery Life**",
+        "Introducing the SwiftGlide Pro Wireless Mouse \u2013 an elegant blend of style, precision, and convenience at an unbeatable price of $29.99. Engineered to enhance your computing experience, this sleek mouse offers seamless connectivity and exceptional performance, perfect for both work and play.\n\n**Key Features:**\n\n- **Ergonomic Design:** Crafted to fit naturally in your hand, the SwiftGlide Pro ensures comfort for prolonged use, reducing strain and maximizing productivity.\n  \n- **Advanced Optical Tracking:** Experience pinpoint accuracy with advanced optical tracking, allowing smooth navigation across different surfaces, whether you\u2019re designing, browsing, or gaming.\n\n- **Wireless Freedom:** Enjoy hassle-free, clutter-free operation with a reliable wireless connection up to a range of 33 feet. No more tangled cords \u2013 just plug in the nano receiver and get going!\n\n- **Long-lasting Battery Life:** Featuring energy-efficient technology, the mouse delivers up to 12 months of battery life, ensuring uninterrupted performance day after day.\n\n- **Customizable Buttons:** Tailor the experience with programmable buttons that can easily adapt to your workflow, letting you toggle functions and shortcuts at your fingertips.\n\n- **Universal Compatibility:** Compatible with Windows, Mac, and Linux operating systems, this versatile mouse integrates seamlessly with your device, enhancing your digital world without a hitch.\n\n- **Stylish Aesthetics:** With a modern, sleek design available in a variety of colors, the SwiftGlide Pro complements any workspace, making it the perfect accessory for any desktop or laptop setup",
+        "**Product Name:** SwiftGlide Wireless Mouse\n\n**Price:** $29.99\n\nDiscover seamless productivity with the SwiftGlide Wireless Mouse. Designed for both comfort and precision, this sleek accessory is the perfect companion for your computer setup. Whether you're working long hours at the office or on-the-go, the SwiftGlide adapts to your lifestyle with its versatile features and stylish design:\n\n- **Ergonomic Design:** Crafted to provide a comfortable grip, the SwiftGlide reduces hand fatigue, allowing you to work or play for extended periods without discomfort.\n\n- **Precise Control:** Featuring high-definition optical tracking technology, this mouse offers smooth, responsive cursor control, making it ideal for everything from detailed graphic design work to casual browsing.\n\n- **Plug-and-Play Convenience:** Say goodbye to installation hassles. Simply plug the included USB receiver into your computer, and the SwiftGlide is ready to go. Compatible with Windows, macOS, and Linux systems.\n\n- **Wireless Freedom:** With a reliable 2.4 GHz wireless connection, enjoy a clutter-free workspace and the flexibility to navigate up to 33 feet away from your device.\n\n- **Long-Lasting Battery:** Equipped with a power-saving mode and an impressive battery life, the SwiftGlide keeps you powered through your busiest days. One AA battery is included to get you started right away.\n\n- **Compact and Portable:** Its lightweight, compact design allows you to easily slip it into your bag or backpack, perfect for on-the",
+        "Introducing the SleekTouch Wireless Mouse \u2013 the perfect blend of style, precision, and convenience, all at an unbeatable price of just $29.99. Designed for both productivity enthusiasts and casual users, this ergonomic mouse offers a seamless experience whether you're navigating spreadsheets, editing photos, or simply browsing the web.\n\nKey Features:\n- **Ergonomic Design:** Crafted for comfort, the SleekTouch Mouse fits perfectly in your hand, reducing strain and enhancing productivity during extended use.\n- **Precision Tracking:** Equipped with advanced optical tracking technology, enjoy smooth and accurate cursor control on almost any surface.\n- **Wireless Freedom:** With a robust 2.4 GHz wireless connection, say goodbye to tangled cords and enjoy a 10-meter range for unrestricted movement.\n- **Adjustable DPI Settings:** Easily switch between 800, 1200, and 1600 DPI to suit your specific needs, whether you're working on detailed graphics or navigating through documents.\n- **Long-lasting Battery Life:** With energy-efficient engineering, enjoy up to 12 months of use on a single set of batteries.\n- **Plug-and-Play Simplicity:** Featuring a compact USB nano receiver that connects seamlessly to your device, set up is instantaneous \u2013 no additional software required.\n- **Modern Aesthetics:** With its sleek and minimalist design, the SleekTouch Wireless Mouse not only performs beautifully but also complements any workspace with elegance.\n\nWhether you're working at the office, studying in your favorite coffee shop, or just lounging at home",
+        "Introducing the Ergonomic Ultra-Precision Wireless Mouse - your perfect partner for productivity and seamless navigation, now available for just $29.99!\n\nElevate your computing experience with this sleek and stylish wireless mouse, designed to enhance efficiency and comfort throughout your day. Whether you're working from home, in the office, or on the go, this mouse offers superior functionality and versatility.\n\nKey Features:\n\n1. **Ergonomic Design**: Crafted to fit comfortably in your hand, reducing strain and fatigue, allowing for hours of use without discomfort.\n\n2. **Advanced Precision**: Equipped with high-definition optical tracking, this mouse offers smooth, precise cursor control, ensuring exceptional accuracy for both work tasks and leisure activities.\n\n3. **Wireless Freedom**: Enjoy the convenience of a reliable 2.4GHz wireless connection with a range of up to 33 feet. No more tangled cords or restricted movements\u2014simply plug in the nano receiver and you're set.\n\n4. **Adjustable DPI Levels**: Customize your cursor sensitivity with multiple DPI settings, giving you the flexibility to easily switch between tasks that require varying degrees of precision.\n\n5. **Long Battery Life**: Powered by efficient battery technology, this mouse offers extended usage time. Plus, the smart sleep mode helps conserve battery when not in use.\n\n6. **Universal Compatibility**: Works seamlessly across a variety of operating systems including Windows, macOS, and Linux, making it an ideal choice for any workstation.\n\n7. **Plug and Play**:",
+        "**Product Name: GlideTech Wireless Mouse**\n\n**Price: $29.99**\n\n**Product Description:**\n\nElevate your computing experience with the sleek and versatile GlideTech Wireless Mouse, expertly designed for both productivity enthusiasts and casual users alike. Say goodbye to tangled wires and hello to seamless, clutter-free navigation at your fingertips.\n\n**Key Features:**\n\n- **Ergonomic Design:** Crafted with your comfort in mind, the GlideTech Wireless Mouse features a contoured shape and soft-touch finish, ensuring maximum comfort even during extended use. Its ambidextrous design makes it ideal for both left- and right-handed users.\n\n- **Precision Tracking:** Employing advanced optical sensor technology, the GlideTech provides accurate and responsive tracking on nearly any surface, enhancing your precision whether at work, school, or play.\n\n- **Reliable Connectivity:** With a robust 2.4GHz wireless connection, enjoy uninterrupted and lag-free performance up to 33 feet away. The included USB nano receiver ensures easy setup and can be conveniently stored within the mouse itself when not in use.\n\n- **Long Battery Life:** Powered by a single AA battery (included), the GlideTech Wireless Mouse boasts an impressive battery life of up to 12 months, so you can focus more on what matters without the constant worry of needing replacements.\n\n- **Customize Your Experience:** Equipped with adjustable DPI settings (800, 1200, 1600), tailor your mouse sensitivity to match your personal preference and the task at hand, ensuring smooth",
+        "Introducing the SleekGlide Wireless Mouse, the perfect companion for your digital lifestyle, priced at just $29.99. Designed with precision and style in mind, this state-of-the-art mouse offers an unparalleled user experience for both work and play.\n\nFeaturing a lightweight, ergonomic design, the SleekGlide ensures comfort even during prolonged use, minimizing strain and fatigue. Its ambidextrous shape caters to both left and right-handed users, while its smooth, matte finish adds a touch of sophistication to any workspace.\n\nThe SleekGlide Wireless Mouse connects seamlessly via a robust 2.4 GHz wireless connection, providing you with a reliable range of up to 33 feet (10 meters). Experience the freedom of wireless movement without the hassle of tangled cords. With plug-and-play functionality, simply insert the nano receiver into your USB port and you're ready to go\u2014no additional software or drivers required.\n\nEquipped with precise optical tracking, the SleekGlide delivers rapid response times across a variety of surfaces. Whether you're navigating through spreadsheets or dominating in your favorite game, enjoy unparalleled control and accuracy with adjustable DPI settings (800/1200/1600).\n\nSleep mode and a convenient on/off switch extend battery life, ensuring up to 12 months of use on just a single AA battery (included). Say goodbye to frequent battery changes and enjoy more productive time.\n\nAvailable in a variety of vibrant colors, the SleekGlide Wireless Mouse complements your personal style while enhancing your productivity. Elevate",
+        "**Product Title:** PrecisionTech Wireless Mouse\n\n**Product Description:**\n\nElevate your computing experience with the PrecisionTech Wireless Mouse, a perfect blend of advanced functionality and sleek design. Priced at just $29.99, this cutting-edge mouse is designed to provide effortless navigation and maximum comfort, ensuring you achieve peak productivity with every click.\n\n**Key Features:**\n- **Seamless Connectivity:** Experience the freedom of a strong, reliable 2.4GHz wireless connection up to 33 feet (10 meters) away, eliminating messy cords and providing a clutter-free workspace.\n  \n- **Ergonomic Design:** Curved to fit the natural contours of your hand, this mouse ensures optimal comfort, reducing hand fatigue even during extended use.\n\n- **Precision Tracking:** Featuring adjustable DPI settings (800/1200/1600), the PrecisionTech Wireless Mouse allows you to customize cursor sensitivity, making it perfect for both detailed graphic design and quick-paced gaming.\n\n- **Long-lasting Battery:** Equipped with an energy-efficient design, this mouse boasts a remarkable battery life with up to 12 months on a single AA battery, making constant replacements a thing of the past.\n\n- **Plug-and-Play Simplicity:** No software or installation needed. Simply plug the nano receiver into your computer's USB port, and you're ready to go.\n\n- **Quiet Click Technology:** Minimize noise with quiet click buttons for those late-night work sessions or when you don\u2019t want to disturb your surroundings.\n\n- **Compact",
+        "Introducing the UltraGlide Wireless Mouse \u2013 where precision meets convenience in a stylish and affordable design. Priced at just $29.99, this sleek gadget is an essential companion for both professionals and casual users. Designed with your comfort in mind, the UltraGlide features an ergonomic shape that fits perfectly in your hand, allowing for smooth navigation even during extended use.\n\nWith advanced optical tracking technology, you can experience seamless cursor control on virtually any surface. Whether you're working from your office desk or on the go, the hassle-free USB receiver ensures a robust connection with a range of up to 30 feet. Say goodbye to tangled cords and hello to ultimate flexibility!\n\nThis wireless mouse is not only functional but also energy-efficient, with a smart sleep mode that extends battery life. Plus, its plug-and-play setup means you'll be ready to work in no time \u2013 simply connect and you're good to go.\n\nAdd a touch of sophistication to your desk setup with a design that complements any laptop or desktop. Available in a range of contemporary colors, the UltraGlide Wireless Mouse is not just a tool, but a stylish statement. Upgrade your tech arsenal today for only $29.99 and experience the perfect blend of form, function, and affordability.",
+        "Introducing the SleekTouch Wireless Mouse \u2013 your ultimate companion for seamless computing at an unbeatable price of just $29.99. Designed with both form and function in mind, this wireless mouse offers a perfect blend of style, comfort, and precision.\n\n**Key Features:**\n\n- **Ergonomic Design**: Crafted to fit comfortably in your hand, the SleekTouch Wireless Mouse reduces strain for hours of effortless navigation and control, making it ideal for both work and play.\n\n- **Smooth, Precise Tracking**: Equipped with advanced optical sensor technology, it ensures accurate tracking on nearly any surface. With adjustable DPI settings, you can customize the sensitivity to suit your tasks, whether you're browsing, gaming, or designing.\n\n- **Plug-and-Play Wireless Connectivity**: Experience the freedom of wireless with a reliable 2.4GHz connection. Simply plug the included USB nano receiver into your device, and you're ready to go. Enjoy a clutter-free workspace without any tangled wires.\n\n- **Long Battery Life**: Forget about constantly replacing batteries. Our energy-efficient design provides up to 12 months of battery life on a single AA battery, so you can stay productive longer.\n\n- **Portable and Lightweight**: Its compact size and lightweight build make it perfect for on-the-go use. Slip it into your laptop bag or backpack, and take your productivity wherever you need.\n\n- **Universal Compatibility**: Compatible with Windows, Mac, and Linux operating systems, the SleekTouch Wireless Mouse is versatile enough"
+      ]
+    },
+    "extraction_v1_15": {
+      "label": "extraction_v1",
+      "runs": 15,
+      "valid_pct": 0.0,
+      "unique_responses": 15,
+      "top_response_pct": 6.7,
+      "outputs": [
+        "- Order Date: March 15th\n- Item Number: #12345\n- Delivery Feedback: Fast delivery\n- Packaging Feedback: Damaged packaging",
+        "Order Date: March 15th  \nItem Number: #12345  \nPositive Feedback: Fast delivery  \nNegative Feedback: Packaging was damaged",
+        "Order Information:\n- Item Ordered: #12345\n- Order Date: March 15th\n- Feedback on Delivery: Fast\n- Feedback on Packaging: Damaged",
+        "From the customer feedback, the extracted information is as follows:\n\n- Order Number: #12345\n- Order Date: March 15th\n- Delivery Experience: Fast delivery\n- Issue: Packaging was damaged",
+        "- **Order Details**: Item #12345\n- **Order Date**: March 15th\n- **Delivery Feedback**: The delivery was fast\n- **Packaging Feedback**: The packaging was damaged",
+        "The customer ordered item #12345 on March 15th. They noted that the delivery was fast, but the packaging was damaged.",
+        "Order Date: March 15th  \nItem Number: #12345  \nPositive Feedback: Fast delivery  \nNegative Feedback: Damaged packaging",
+        "Order Date: March 15th  \nItem Number: #12345  \nFeedback on Delivery: Fast delivery  \nFeedback on Packaging: Damaged packaging",
+        "- Order Number: #12345\n- Order Date: March 15th\n- Delivery Speed: Fast\n- Issue: Packaging was damaged",
+        "- Item ordered: #12345\n- Order date: March 15th\n- Delivery speed: Fast\n- Issue: Damaged packaging",
+        "- Order Date: March 15th\n- Item Number: #12345\n- Positive Feedback: Fast delivery\n- Negative Feedback: Damaged packaging",
+        "- Order Date: March 15th\n- Item Number: 12345\n- Delivery Feedback: Fast\n- Packaging Feedback: Damaged",
+        "The feedback provides the following information:\n\n- Order Date: March 15th\n- Item Number: #12345\n- Positive Feedback: Fast delivery\n- Negative Feedback: Damaged packaging",
+        "Order Date: March 15th  \nItem Number: #12345  \nFeedback on Delivery: Fast  \nFeedback on Packaging: Damaged",
+        "- **Item Number:** 12345\n- **Order Date:** March 15th\n- **Delivery Feedback:** Fast delivery\n- **Packaging Condition:** Damaged"
+      ]
+    },
+    "sentiment_v2_15": {
+      "label": "sentiment_v2",
+      "runs": 15,
+      "valid_pct": 100.0,
+      "unique_responses": 1,
+      "top_response_pct": 100.0,
+      "outputs": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ]
+    },
+    "description_v2_15": {
+      "label": "description_v2",
+      "runs": 15,
+      "valid_pct": 100.0,
+      "unique_responses": 15,
+      "top_response_pct": 6.7,
+      "outputs": [
+        "Smooth Navigation Wireless Mouse\n\n- Ergonomic design for comfortable use all day long.\n- Rechargeable battery lasts up to 3 months per charge.\n- Affordable at $29.99 with premium performance and sleek style.",
+        "Smooth, Stylish, and Reliable Wireless Mouse  \n- Enjoy precision and comfort at an affordable $29.99.  \n- Wireless connectivity for clutter-free convenience and freedom.  \n- Sleek ergonomic design fits comfortably in your hand.",
+        "Sleek and Reliable Wireless Mouse\n\n- Enjoy seamless navigation with ergonomic design for all-day comfort.\n- Affordable performance at just $29.99, perfect for any budget.\n- Easy plug-and-play setup for hassle-free connectivity and productivity.",
+        "Smooth, High-Precision Wireless Mouse\n\n- Ergonomic design for comfortable, all-day use.\n- Feature-packed value at just $29.99.\n- Quick setup with long-lasting battery life.",
+        "Wireless Comfort at Your Fingertips\n\n- Ergonomic design for comfortable all-day use.  \n- Experience seamless connectivity for just $29.99.  \n- Long-lasting battery ensures uninterrupted productivity.",
+        "Wireless Mouse for Seamless Navigation  \n- Ergonomic design for comfortable all-day use.  \n- Enjoy smooth, precise tracking at just $29.99.  \n- Compatible with PC and Mac, ideal for work or gaming.",
+        "Sleek and Affordable Wireless Mouse\n\n- Ergonomic design ensures comfortable all-day use.  \n- Reliable performance at an unbeatable price of $29.99.  \n- Compatible with most devices for easy setup.",
+        "Sleek, Reliable Wireless Mouse for Only $29.99  \n- Ergonomic shape for comfort and prolonged use.  \n- Advanced optical tracking ensures precise cursor control.  \n- Affordable convenience at just $29.99.",
+        "Wireless Precision Mouse - Affordable Elegance  \n- Sleek design ensures comfortable grip for extended use.  \n- Enjoy hassle-free connectivity at just $29.99.  \n- High accuracy sensor for smooth, precise movements.",
+        "Seamless Wireless Mouse for Every Occasion  \n- Ergonomic design ensures comfort for long hours of use.  \n- Priced at just $29.99 for premium quality.  \n- Wide compatibility with laptops and desktops enhances convenience.",
+        "Sleek and Affordable Wireless Mouse\n\n- Ergonomic design for ultimate comfort during extended use.\n- Reliable connectivity with a 10m range, priced at just $29.99.\n- Long-lasting battery life ensures uninterrupted productivity all day.",
+        "Reliable, Budget-Friendly Wireless Mouse\n\n- Sleek design for comfortable, effortless navigation.  \n- Enjoy seamless connectivity and precision for just $29.99.  \n- Long battery life ensures uninterrupted productivity.",
+        "Wireless Mouse: Precision and Comfort\n\n- Ergonomic design ensures comfortable, fatigue-free use through long sessions.  \n- Enjoy seamless connectivity without breaking the bank, just $29.99.  \n- Compatible with multiple devices for versatile, hassle-free operation.  ",
+        "Sleek, Efficient Wireless Mouse for All Your Needs  \n- Ergonomic design offers comfort for extended use.  \n- Reliable Bluetooth connection for seamless navigation at $29.99.  \n- Long-lasting battery ensures uninterrupted performance.",
+        "Smooth Navigation Wireless Mouse  \n\n- Enjoy seamless connectivity with this sleek and portable design.  \n- Long-lasting battery life ensures productivity without interruption.  \n- Affordable at $29.99, offering great value for everyday use."
+      ]
+    },
+    "extraction_v2_15": {
+      "label": "extraction_v2",
+      "runs": 15,
+      "valid_pct": 100.0,
+      "unique_responses": 4,
+      "top_response_pct": 53.3,
+      "outputs": [
+        "{\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"fast\",\n  \"packaging_feedback\": \"damaged\"\n}",
+        "{\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"fast\",\n  \"packaging_feedback\": \"damaged\"\n}",
+        "{\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"fast delivery\",\n  \"packaging_feedback\": \"packaging was damaged\"\n}",
+        "{\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"fast\",\n  \"packaging_feedback\": \"damaged\"\n}",
+        "{\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"The delivery was fast\",\n  \"packaging_feedback\": \"the packaging was damaged\"\n}",
+        "{\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"The delivery was fast\",\n  \"packaging_feedback\": \"the packaging was damaged\"\n}",
+        "{\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"fast\",\n  \"packaging_feedback\": \"damaged\"\n}",
+        "{\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"The delivery was fast\",\n  \"packaging_feedback\": \"the packaging was damaged\"\n}",
+        "{\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"fast\",\n  \"packaging_feedback\": \"damaged\"\n}",
+        "{\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"The delivery was fast\",\n  \"packaging_feedback\": \"the packaging was damaged\"\n}",
+        "{\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"fast\",\n  \"packaging_feedback\": \"damaged\"\n}",
+        "{\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"fast\",\n  \"packaging_feedback\": \"damaged\"\n}",
+        "{\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"fast\",\n  \"packaging_feedback\": \"packaging was damaged\"\n}",
+        "{\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"fast\",\n  \"packaging_feedback\": \"packaging was damaged\"\n}",
+        "{\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"fast\",\n  \"packaging_feedback\": \"damaged\"\n}"
+      ]
+    },
+    "sentiment_v3_15": {
+      "label": "sentiment_v3",
+      "runs": 15,
+      "valid_pct": 100.0,
+      "unique_responses": 1,
+      "top_response_pct": 100.0,
+      "outputs": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ]
+    },
+    "description_v3_15": {
+      "label": "description_v3",
+      "runs": 15,
+      "valid_pct": 100.0,
+      "unique_responses": 15,
+      "top_response_pct": 6.7,
+      "outputs": [
+        "Precision Performance, Cord-Free Convenience\n- Smooth, responsive tracking on any surface.\n- Comfortable design for all-day use.\n- Available now for just $29.99.",
+        "Effortless Control, Sleek Design\n- Smooth tracking on any surface.\n- Ergonomic shape for comfortable use.\n- Grab it now for just $29.99.",
+        "Smooth Navigation, Easy Control\n- Responsive tracking for precision on any surface.\n- Ergonomic design for comfortable use all day.\n- Available now for just $29.99.",
+        "Precision and Comfort\n- Ergonomic design for all-day use.\n- Connects seamlessly via Bluetooth.\n- Available now for $29.99.",
+        "Smooth Control, Sleek Design\n- Seamless navigation with precision tracking.\n- Ergonomic shape for comfortable all-day use.\n- Available now for just $29.99.",
+        "Seamless Navigation, Ergonomic Comfort\n- Precision tracking for smooth cursor control.\n- Sculpted design fits comfortably in your hand.\n- Available now for just $29.99.",
+        "Precision and Comfort in Every Click\n- Ergonomic design reduces hand fatigue.\n- Reliable connectivity with no lag.\n- Experience it for just $29.99.",
+        "Precise Control, Comfortable Fit\n- Seamless connectivity with no delay or dropouts.\n- Ergonomic design for hours of use without strain.\n- Yours for just $29.99.",
+        "Ergonomic, Precise Navigation\n- Effortless scrolling with high-precision tracking.\n- Comfortable grip for long hours of use.\n- Easy upgrade at just $29.99.",
+        "Smooth Control, Wireless Freedom\n- Precise tracking for seamless navigation.\n- Ergonomic design fits comfortably in your hand.\n- Available now for just $29.99.",
+        "Smooth Control, Ergonomic Design\n- Precise tracking with adjustable sensitivity.\n- Comfortably navigates surfaces without lag.\n- Available now for just $29.99.",
+        "Ergonomic Feel, Smooth Control\n- Designed for comfort, even in extended use.\n- Effortless navigation with precise tracking.\n- Available now for just $29.99.",
+        "Ergonomic, Reliable Performance\n- Smooth tracking on virtually any surface.\n- Designed for comfortable all-day use.\n- Available now for just $29.99.",
+        "Seamless Control, Ergonomic Comfort\n- Connects effortlessly without cords.\n- Designed to fit the natural curve of your hand.\n- Available now for just $29.99.",
+        "Precision Control, Ergonomic Comfort\n- Seamless tracking on almost any surface.\n- Ergonomic design reduces strain over long use.\n- Available now for just $29.99."
+      ]
+    },
+    "extraction_v3_15": {
+      "label": "extraction_v3",
+      "runs": 15,
+      "valid_pct": 100.0,
+      "unique_responses": 15,
+      "top_response_pct": 6.7,
+      "outputs": [
+        "{\n    \"reasoning\": \"First, find the order number: The feedback mentions 'item #12345', so the order number is 12345. Second, find the date: 'on March 15th' specifies the order date as March 15th. Third, find what is said about delivery: 'The delivery was fast' indicates positive feedback about delivery. Fourth, find what is said about packaging: 'the packaging was damaged' indicates negative feedback about the packaging.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"The delivery was fast\",\n    \"packaging_feedback\": \"the packaging was damaged.\"\n}",
+        "{\n  \"reasoning\": \"First, I find the order number, which is 12345. Next, I identify the date, which is March 15th. The feedback mentions that the delivery was fast. Lastly, it is stated that the packaging was damaged.\",\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"The delivery was fast\",\n  \"packaging_feedback\": \"the packaging was damaged\"\n}",
+        "{\n    \"reasoning\": \"First, extract the order number which is #12345. Then, find the order date which is March 15th. The feedback mentions that the delivery was fast. Lastly, it states that the packaging was damaged.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"fast\",\n    \"packaging_feedback\": \"damaged\"\n}",
+        "{\n    \"reasoning\": \"First, identify the order number: '#12345', which corresponds to '12345'. Then, find the date: 'March 15th'. Check the delivery feedback: 'The delivery was fast'. Finally, check the packaging feedback: 'packaging was damaged'.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"fast\",\n    \"packaging_feedback\": \"damaged\"\n}",
+        "{\n    \"reasoning\": \"First, the order number is found after the word 'item', which is '#12345'. Next, the order date is specified as 'March 15th'. Then, the delivery is described as 'fast', indicating a positive impression. Finally, it is noted that the packaging was 'damaged', indicating a negative impression.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"fast\",\n    \"packaging_feedback\": \"damaged\"\n}",
+        "{\n    \"reasoning\": \"First, the order number mentioned is #12345. Next, the date of the order is March 15th. The feedback about delivery states that it was fast. Regarding the packaging, it is mentioned that it was damaged.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"fast\",\n    \"packaging_feedback\": \"damaged\"\n}",
+        "{\n    \"reasoning\": \"First, find the order number: It's given as #12345. Then, the order date is mentioned as March 15th. The feedback about delivery states that it was fast. The feedback about packaging states that it was damaged.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"fast\",\n    \"packaging_feedback\": \"damaged\"\n}",
+        "{\n    \"reasoning\": \"The order number is #12345, which I deduce by looking for a number following the keyword 'item'. The order date is March 15th, as indicated by the statement 'on March 15th'. Delivery feedback suggests that it was 'fast' as it is explicitly mentioned as fast. Packaging feedback is that it was 'damaged' as it clearly states 'packaging was damaged'.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"fast\",\n    \"packaging_feedback\": \"damaged\"\n}",
+        "{\n    \"reasoning\": \"First find the order number: The order number mentioned is 12345. Then find the date: The order date is March 15th. Next, what is said about delivery: The feedback is that the delivery was fast. Finally, what is said about packaging: The feedback is that the packaging was damaged.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"fast\",\n    \"packaging_feedback\": \"damaged\"\n}",
+        "{\n    \"reasoning\": \"First, locate the order number in the feedback. The text mentions 'ordered item #12345', so the order number is '12345'. Next, identify the order date, which is 'on March 15th'. Then, look for information about delivery: the feedback states 'The delivery was fast'. Finally, examine what is said about packaging: it mentions 'but the packaging was damaged'.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"The delivery was fast\",\n    \"packaging_feedback\": \"the packaging was damaged\"\n}",
+        "{\n    \"reasoning\": \"First, find the order number: The feedback mentions 'item #12345', so the order number is 12345. Next, find the date: The feedback states 'on March 15th', so the order date is March 15th. Then, identify what is said about delivery: The feedback notes 'The delivery was fast', indicating positive feedback about delivery. Finally, find what's said about packaging: The feedback mentions 'but the packaging was damaged', indicating negative feedback about packaging.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"The delivery was fast\",\n    \"packaging_feedback\": \"the packaging was damaged\"\n}",
+        "{\n    \"reasoning\": \"The order number is 12345. The date of the order is March 15th. The feedback about delivery is that it was fast. The feedback about packaging is that it was damaged.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"The delivery was fast.\",\n    \"packaging_feedback\": \"The packaging was damaged.\"\n}",
+        "{\n    \"reasoning\": \"First, identify the order number: 'item #12345' indicates the order number is 12345. Next, find the date: 'on March 15th' provides the order date. Then, locate the delivery feedback: 'The delivery was fast' shows positive feedback on delivery. Lastly, identify the packaging feedback: 'packaging was damaged' indicates negative feedback on packaging.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"The delivery was fast\",\n    \"packaging_feedback\": \"the packaging was damaged\"\n}",
+        "{\n    \"reasoning\": \"The order number is 12345. The order date is March 15th. The delivery feedback mentions that the delivery was fast. The packaging feedback mentions that the packaging was damaged.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"The delivery was fast\",\n    \"packaging_feedback\": \"the packaging was damaged\"\n}",
+        "{\n    \"reasoning\": \"First, identify the order number, which is 12345. Next, find the order date, which is mentioned as March 15th. The delivery feedback is 'The delivery was fast'. For packaging feedback, it is mentioned that 'the packaging was damaged'.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"The delivery was fast\",\n    \"packaging_feedback\": \"the packaging was damaged\"\n}"
+      ]
+    },
+    "sentiment_v3_final": {
+      "label": "sentiment_v3_final",
+      "runs": 15,
+      "valid_pct": 100.0,
+      "unique_responses": 1,
+      "top_response_pct": 100.0,
+      "outputs": [
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive",
+        "positive"
+      ]
+    },
+    "description_v3_final": {
+      "label": "description_v3_final",
+      "runs": 15,
+      "valid_pct": 100.0,
+      "unique_responses": 15,
+      "top_response_pct": 6.7,
+      "outputs": [
+        "Precision, Ergonomic Control\n- Navigate with smooth, responsive tracking.\n- Comfortable grip reduces hand fatigue.\n- Just $29.99 for seamless performance.",
+        "Sleek Look, Precision Performance\n- Glide smoothly with high-precision tracking.\n- Ergonomic design ensures comfortable use.\n- Available now for just $29.99.",
+        "Effortless Navigation, Seamless Connection\n- Wireless freedom with a range of up to 30 feet.\n- Ergonomic design for superior comfort.\n- Available now for just $29.99.",
+        "Smooth Control, Seamless Navigation\n- Effortlessly glides across any surface for precision.\n- Ergonomic shape reduces hand fatigue.\n- Your technology upgrade at just $29.99.",
+        "Seamless Navigation, Effortless Control\n- Smooth, responsive tracking on any surface.\n- Ergonomic design fits comfortably in your hand.\n- Available now for just $29.99.",
+        "Precision and Comfort\n- Smooth tracking for effortless navigation.\n- Ergonomic design for all-day comfort.\n- Available now for just $29.99.",
+        "Smooth, Precise Performance  \n- Ergonomic design ensures comfortable use all day long.  \n- Advanced optical tracking for accurate cursor control.  \n- Available now for just $29.99.  ",
+        "Precision, Comfort, Control\n- Ergonomic design for effortless navigation.\n- Reliable wireless connection with a long-lasting battery.\n- Yours for only $29.99.",
+        "Smooth, Precise Control\n- Ergonomic design fits comfortably in your hand.\n- Seamless connectivity with no delays.\n- Get it now for just $29.99.",
+        "Precision Tracking, Ergonomic Comfort\n- Responsive sensors ensure smooth navigation.\n- Designed for all-day comfort in either hand.\n- Get yours today for just $29.99.",
+        "Effortless Navigation, Sleek Design\n- Smooth, precise tracking on any surface.\n- Ergonomically shaped for all-day comfort.\n- Affordable at just $29.99.",
+        "Smooth Navigation, Ergonomic Comfort\n- Precision tracking for seamless use on any surface.\n- Sleek, hand-friendly design reduces strain.\n- Available now for just $29.99.",
+        "Smooth Navigation, Ergonomic Grip  \n- Experience precise tracking on any surface.  \n- Comfortable design for all-day use.  \n- Available now for just $29.99.",
+        "Smooth Control, Effortless Navigation\n- Ergonomic design fits comfortably in your hand.\n- Long-lasting battery goes up to 18 months without replacement.\n- Available now for just $29.99.",
+        "Smooth Control, Effortless Navigation\n- Ergonomic design for comfort during extended use.\n- Reliable wireless connection with easy setup.\n- Available now for just $29.99."
+      ]
+    },
+    "extraction_v3_final": {
+      "label": "extraction_v3_final",
+      "runs": 15,
+      "valid_pct": 100.0,
+      "unique_responses": 15,
+      "top_response_pct": 6.7,
+      "outputs": [
+        "{\n    \"reasoning\": \"First, locate the order number: it is '#12345', so the number is '12345'. Next, identify the order date: it is 'March 15th'. Then, find information about the delivery: it says 'The delivery was fast', so the delivery feedback is 'fast'. Lastly, find details about the packaging: it states 'packaging was damaged', so the packaging feedback is 'damaged'.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"fast\",\n    \"packaging_feedback\": \"damaged\"\n}",
+        "{\n    \"reasoning\": \"First, find the order number: The order number is #12345. Next, find the date: The order date is March 15th. Then, find what is said about delivery: The delivery is described as fast. Finally, find what is said about packaging: The packaging is described as damaged.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"The delivery was fast\",\n    \"packaging_feedback\": \"The packaging was damaged\"\n}",
+        "{\n  \"reasoning\": \"First, find the order number, which is 12345. Next, find the date, which is March 15th. Then, what is said about delivery: it was fast. Finally, what is said about packaging: it was damaged.\",\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"fast\",\n  \"packaging_feedback\": \"damaged\"\n}",
+        "{\n  \"reasoning\": \"First, find the order number: item #12345. Then, find the order date: March 15th. Next, look for the delivery feedback: delivery was fast. Finally, look for the packaging feedback: packaging was damaged.\",\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"The delivery was fast\",\n  \"packaging_feedback\": \"the packaging was damaged\"\n}",
+        "{\n    \"reasoning\": \"First, locate the order number, which is #12345 identified by 'I ordered item #12345'. Next, find the date of order mentioned as 'on March 15th'. Then, extract the delivery feedback: 'The delivery was fast' indicates a positive comment on delivery speed. Finally, note the packaging feedback: 'the packaging was damaged' implies a negative comment on the packaging condition.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"The delivery was fast\",\n    \"packaging_feedback\": \"the packaging was damaged\"\n}",
+        "{\n  \"reasoning\": \"First, the order number is found as 12345. Then, the date is extracted as March 15th. The delivery is described as fast. The packaging is noted to be damaged.\",\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"fast\",\n  \"packaging_feedback\": \"damaged\"\n}",
+        "{\n    \"reasoning\": \"The order number is #12345. The date of the order is March 15th. The delivery feedback is 'fast'. The packaging feedback is 'damaged'.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"fast\",\n    \"packaging_feedback\": \"damaged\"\n}",
+        "{\n    \"reasoning\": \"First, find the order number: The text mentions item #12345, so the order number is 12345. Next, find the date: The text mentions March 15th, so the order date is March 15th. Then find what is said about delivery: The text mentions the delivery was fast, so the delivery feedback is 'fast'. Finally, find what is said about packaging: The text mentions the packaging was damaged, so the packaging feedback is 'damaged'.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"fast\",\n    \"packaging_feedback\": \"damaged\"\n}",
+        "{\n    \"reasoning\": \"First, identify the order number: it's #12345. Next, the order date: March 15th. The customer mentions that the delivery was fast. They say the packaging was damaged.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"The delivery was fast.\",\n    \"packaging_feedback\": \"The packaging was damaged.\"\n}",
+        "{\n    \"reasoning\": \"First, find the order number: #12345. Then, find the date: March 15th. Next, identify what is said about delivery: The delivery was fast. Finally, identify what is said about packaging: the packaging was damaged.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"The delivery was fast.\",\n    \"packaging_feedback\": \"the packaging was damaged.\"\n}",
+        "{\n  \"reasoning\": \"First, identify the order number by locating the '#12345' in the text, indicating the order number is 12345. Next, find the order date, which is mentioned as 'March 15th'. The delivery feedback is 'The delivery was fast', and the packaging feedback is 'but the packaging was damaged'.\",\n  \"order_number\": \"12345\",\n  \"order_date\": \"March 15th\",\n  \"delivery_feedback\": \"The delivery was fast\",\n  \"packaging_feedback\": \"but the packaging was damaged\"\n}",
+        "{\n    \"reasoning\": \"First, the order number is identified as 12345. Next, the date of the order is noted as March 15th. Regarding delivery, it is mentioned as being fast. For packaging, the feedback states it was damaged.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"fast\",\n    \"packaging_feedback\": \"damaged\"\n}",
+        "{\n    \"reasoning\": \"The order number is 12345. The date is March 15th. The delivery feedback is 'The delivery was fast'. The packaging feedback is 'the packaging was damaged'.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"The delivery was fast.\",\n    \"packaging_feedback\": \"The packaging was damaged.\"\n}",
+        "{\n    \"reasoning\": \"First, identify the order number, which is #12345. Then, find the date of the order, which is March 15th. Next, assess the delivery feedback, which mentions that the delivery was fast. Finally, examine the packaging feedback, noting that it mentions the packaging was damaged.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"The delivery was fast\",\n    \"packaging_feedback\": \"the packaging was damaged\"\n}",
+        "{\n    \"reasoning\": \"First, find the order number: The order number is #12345. Then, find the date: The order date is March 15th. Next, determine what is said about delivery: Delivery is described as fast. Finally, assess what is said about packaging: The packaging is described as damaged.\",\n    \"order_number\": \"12345\",\n    \"order_date\": \"March 15th\",\n    \"delivery_feedback\": \"fast\",\n    \"packaging_feedback\": \"damaged\"\n}"
+      ]
+    }
+  },
+  "variation": {
+    "sentiment_v1": {
+      "name": "sentiment_v1",
+      "calls": 30,
+      "valid_pct": 0.0,
+      "correct_pct": 36.7
+    },
+    "sentiment_v3": {
+      "name": "sentiment_v3",
+      "calls": 30,
+      "valid_pct": 100.0,
+      "correct_pct": 100.0
+    },
+    "description_v1": {
+      "name": "description_v1",
+      "calls": 15,
+      "valid_pct": 0.0,
+      "correct_pct": 0.0
+    },
+    "description_v3": {
+      "name": "description_v3",
+      "calls": 15,
+      "valid_pct": 100.0,
+      "correct_pct": 100.0
+    },
+    "extraction_v1": {
+      "name": "extraction_v1",
+      "calls": 15,
+      "valid_pct": 0.0,
+      "correct_pct": 0.0
+    },
+    "extraction_v3": {
+      "name": "extraction_v3",
+      "calls": 15,
+      "valid_pct": 100.0,
+      "correct_pct": 100.0
+    }
+  }
+}

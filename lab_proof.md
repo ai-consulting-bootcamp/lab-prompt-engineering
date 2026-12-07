@@ -120,9 +120,54 @@ Result: the single test returned `positive`. In the 15 runs all 15 answers are `
 
 ![Step 6, part 3: sentiment v1 against v2](proof_images/step6_part3.png)
 
-Run: Steps 7 and 8 (v2 prompts for product description and extraction). (What I changed in each prompt.)
+Run: Step 7 code cells in `prompt_engineering_lab.ipynb`. I rewrote the product description prompt as `product_prompt_v2` for the same product as in v1 (wireless mouse, $29.99). It asks for a fixed structure (`Headline:` of at most 8 words, `Description:` of exactly 2 sentences, `Features:` with exactly 3 bullets), a length of 50 to 70 words in total, a friendly and professional plain-text style (no bold or markdown), and no invented specifications. I tested it once and then ran it 15 times with `run_n(product_prompt_v2, 15)` (`gpt-4o-mini`, `temperature=0.7`, 16 API calls, 0 errors, a few cents at most). I added the runs to the `results` table as `version = "v2"` and saved them in [outputs/results_v2.csv](outputs/results_v2.csv). The function `product_v2_failures` checks the length, the structure, bold markers and invented specs. I measured the v1 and the v2 runs with the same rules. At the start of this step the kernel had restarted (`NameError: name 'call_openai' is not defined`), so I ran the Step 1 cells again and reloaded the saved runs from the two CSV files instead of paying for the v1 runs again.
 
-Result: (Consistency of v2 against v1.)
+Result: the single test returned 51 words in the requested structure.
+
+| Version | Unique texts | Length in words | Pass rate | Failures (15 runs) |
+|---|---|---|---|---|
+| Product v1 | 15 of 15 | 257 to 335 | 0.0% | outside 50-70 words 15, wrong structure 15, bold markers 15, invented specs 15 |
+| Product v2 | 15 of 15 | 48 to 60 | 86.7% (13 of 15) | outside 50-70 words 2 |
+
+- The length went from 257-335 words to 48-60 words, and structure, bold markers and invented specs failed in 0 of 15 runs. The 2 failures are runs with 48 and 49 words, just under the minimum of 50. The pass rate of 86.7% is above the 80% target.
+- The exact-match consistency is still 0% (15 different texts), as expected for a generation task: the format is stable and the wording still varies (the headline "Effortless Control with Our Wireless Mouse" appears in 7 of the 15 runs).
+- Limits: `product_v2_failures` does not check the headline length or the number of sentences, and the invented-specs check looks only for a few words (GHz, AA batter, feet, DPI, months). The single test still has soft claims that are not in the prompt ("Ergonomic shape for comfortable grip", "Compatible with multiple devices"). I changed four things at once, so I cannot say which one helped most.
+
+![Step 7, part 1: reload of the saved runs after the kernel restart](proof_images/step7_part1.png)
+
+![Step 7, part 2: product v2 prompt and one test](proof_images/step7_part2.png)
+
+![Step 7, part 3: failure rules and 15 runs added to the results table](proof_images/step7_part3.png)
+
+![Step 7, part 4: product v1 against v2](proof_images/step7_part4.png)
+
+Run: Step 8 code cells in `prompt_engineering_lab.ipynb`. I rewrote the extraction prompt as `extraction_prompt_v2` for the same customer feedback as in v1. It asks for a JSON object with exactly four keys (`order_number`, `order_date`, `delivery`, `packaging`), gives the allowed values for delivery ("fast", "slow", "unknown") and packaging ("damaged", "intact", "unknown"), and asks for the JSON only, with no explanation and no markdown code fences. I tested it once and then ran it 15 times with `run_n(extraction_prompt_v2, 15)` (`gpt-4o-mini`, `temperature=0.7`, 16 API calls, 0 errors, a few cents at most, no `response_format`). I added the runs to the `results` table as `version = "v2"` and saved them in [outputs/results_v2.csv](outputs/results_v2.csv). The function `extraction_v2_failures` checks code fences, valid JSON, the keys and the values, and `normalize_json` makes the same JSON count as one answer. I measured the v1 and the v2 runs with the same rules.
+
+Result: the single test returned a valid JSON object with the right values. In the 15 runs all 15 answers are exactly the same JSON text:
+
+```json
+{
+  "order_number": "#12345",
+  "order_date": "March 15th",
+  "delivery": "fast",
+  "packaging": "damaged"
+}
+```
+
+| Version | Unique answers (15 runs) | Consistency (same JSON = one answer) | Pass rate with the v2 rules | Failures |
+|---|---|---|---|---|
+| Extraction v1 | 6 | 53.3% | 0.0% | not valid JSON 15 |
+| Extraction v2 | 1 | 100.0% | 100.0% | none |
+
+- The pass rate went from 0.0% to 100.0%. The v1 failures (intro sentence, bold list, changed field names) are gone and the values are correct in all 15 runs. The v1 pass rate of 0% is partly by design, because v1 never asked for JSON.
+- The lab expected that JSON parsing might still have issues. In my 15 runs there were no code fences, no extra text and no invalid JSON, so the prompt alone was enough for this input.
+- Limits: this is the easiest case (short feedback, every value written in the text, exact keys and values in the prompt), with one input and one model. Because v2 is already at 100%, Chain-of-Thought in Step 10 cannot raise the consistency on this input, so for Step 10 and Step 12 I need a harder feedback text.
+
+![Step 8, part 1: extraction v2 prompt and one test](proof_images/step8_part1.png)
+
+![Step 8, part 2: failure rules and 15 runs added to the results table](proof_images/step8_part2.png)
+
+![Step 8, part 3: extraction v1 against v2](proof_images/step8_part3.png)
 
 Run: Steps 9 to 11 (v3 prompts: few-shot, Chain-of-Thought, structure). (What I changed.)
 

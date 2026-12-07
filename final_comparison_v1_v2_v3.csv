@@ -1,0 +1,4 @@
+task,v1_cons_pct,v2_cons_pct,v3_cons_pct,v3_unique,v3_json_valid,v3_avg_words,delta_v1_to_v3_pp
+task1_sentiment,40.0,100.0,100.0,1,-,1.0,60.0
+task2_product_desc,6.7,6.7,26.7,10,-,18.5,20.0
+task3_data_extraction,13.3,73.3,100.0,1,15/15,11.0,86.7

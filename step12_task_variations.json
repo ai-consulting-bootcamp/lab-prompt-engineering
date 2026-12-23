@@ -1,0 +1,38 @@
+{
+  "Sentiment Analysis": [
+    [
+      "positive",
+      "positive",
+      "positive"
+    ],
+    [
+      "neutral",
+      "neutral",
+      "neutral"
+    ]
+  ],
+  "Product Description": [
+    [
+      "Title: Insulated Water Bottle  \nPrice: $24.99  \nDescription: Stay hydrated in style with our insulated water bottle, designed to keep your drinks hot or cold for hours. Perfect for both outdoor adventures and daily commutes, this sleek and durable bottle fits in most cup holders and features a wide mouth for easy filling and cleaning. Made from high-quality stainless steel, it resists rust and retains the temperature of your beverages while being eco-friendly and BPA-free. Enjoy your favorite drinks at the perfect temperature all day long.  \nFeatures:  \n- Keeps beverages hot or cold for hours  \n- Fits in most cup holders  \n- Made from eco-friendly stainless steel",
+      "**Title:** Insulated Water Bottle  \n**Price:** $24.99  \n**Description:** Stay hydrated in style with our Insulated Water Bottle, designed to keep your drinks cold for up to 24 hours or hot for 12 hours. Crafted from durable stainless steel, this sleek bottle features a leak-proof lid and a wide mouth for easy filling and cleaning. The lightweight design is perfect for on-the-go lifestyles, whether at the gym, office, or outdoors. Choose from a variety of colors to match your personal style and enjoy refreshing beverages wherever you are.  \n**Features:**  \n- Keeps drinks cold for 24 hours  \n- Leak-proof lid  \n- Lightweight and portable design",
+      "**Title:** Ultimate Insulated Water Bottle  \n**Price:** $24.99  \n**Description:** Stay hydrated on the go with our Ultimate Insulated Water Bottle. Designed to keep your drinks cold for up to 24 hours and hot for 12, this sleek and durable bottle is perfect for any adventure. Whether you're heading to the gym, a hike, or simply commuting to work, its wide mouth design allows for easy filling, pouring, and cleaning. Made from high-quality stainless steel, it resists rust and punctures, ensuring long-lasting performance. Choose this stylish and functional companion for your hydration needs.  \n**Features:**  \n- Keeps drinks cold for 24 hours  \n- Hot drinks stay warm for 12 hours  \n- Durable stainless steel construction"
+    ],
+    [
+      "**Title:** Modern Desk Lamp  \n**Price:** $39.99  \n**Description:** Illuminate your workspace with this sleek and stylish modern desk lamp, designed to enhance productivity and add a touch of elegance to any room. Its adjustable brightness allows for customization to suit any task, from reading to working late into the night. The energy-efficient LED technology ensures long-lasting performance while keeping energy costs low. This lamp combines functionality with a contemporary aesthetic, making it a perfect addition to your office or home decor.  \n\n**Features:**  \n- Adjustable brightness settings  \n- Energy-efficient LED technology  \n- Sleek, contemporary design",
+      "**Title:** Modern Desk Lamp  \n**Price:** $39.99  \n**Description:** Illuminate your workspace with this sleek modern desk lamp. Designed for both functionality and style, it offers a warm glow that enhances focus and productivity. Its adjustable arm allows you to direct light exactly where it's needed, making it perfect for reading, working, or studying. Compact yet powerful, this lamp fits seamlessly into any decor while providing energy-efficient LED lighting. Upgrade your desk setup with this versatile and elegant lighting solution.  \n**Features:**  \n- Adjustable arm for flexible lighting  \n- Energy-efficient LED bulb included  \n- Sleek modern design suitable for any workspace",
+      "**Title:** Modern Desk Lamp  \n**Price:** $39.99  \n**Description:** Illuminate your workspace with this sleek modern desk lamp, designed to blend functionality with style. Its adjustable arm allows for customizable lighting angles, ensuring you get the perfect illumination whether you're reading, working, or relaxing. The energy-efficient LED bulb provides bright light while saving on electricity, making it an eco-friendly choice. With its minimalist design, this lamp will complement any décor, adding a touch of elegance to your desk setup.  \n**Features:**  \n- Adjustable arm for customizable lighting angles  \n- Energy-efficient LED bulb  \n- Minimalist design complements any décor"
+    ]
+  ],
+  "Data Extraction": [
+    [
+      "Order Number: B204  \nOrder Date: May 8th  \nDelivery Speed: Late  \nPackaging Condition: Intact",
+      "Order Number: B204  \nOrder Date: May 8th  \nDelivery Speed: Late  \nPackaging Condition: Intact",
+      "Order Number: B204  \nOrder Date: May 8th  \nDelivery Speed: Late  \nPackaging Condition: Intact"
+    ],
+    [
+      "Order Number: C778  \nOrder Date: June 21  \nDelivery Speed: Fast  \nPackaging Condition: Torn",
+      "Order Number: C778  \nOrder Date: June 21  \nDelivery Speed: Fast  \nPackaging Condition: Torn",
+      "Order Number: C778  \nOrder Date: June 21st  \nDelivery Speed: Fast  \nPackaging Condition: Torn"
+    ]
+  ]
+}

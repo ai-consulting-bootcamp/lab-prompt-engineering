@@ -1,0 +1,23 @@
+{
+  "Sentiment Analysis": [
+    "positive",
+    "positive",
+    "positive",
+    "positive",
+    "positive"
+  ],
+  "Product Description": [
+    "**Title:** Sleek Wireless Mouse  \n**Price:** $29.99  \n**Description:** Experience the ultimate convenience and style with our Sleek Wireless Mouse. Designed for both functionality and comfort, this wireless mouse offers a seamless connection and a responsive design, making it perfect for work or leisure. Its ergonomic shape ensures hours of comfortable use, while its sophisticated aesthetics enhance any desktop setup. Enjoy the freedom of movement without the hassle of tangled wires, and take your computing experience to the next level.  \n\n**Features:**  \n- Ergonomic design for comfortable prolonged use  \n- Wireless connectivity for a clutter-free workspace  \n- Stylish appearance to enhance your desktop environment",
+    "**Title:** Sleek Wireless Mouse  \n**Price:** $29.99  \n**Description:** Experience seamless navigation and enhanced productivity with our Sleek Wireless Mouse. Designed for comfort and efficiency, this mouse features a modern aesthetic that complements any workspace. Its wireless connectivity ensures freedom of movement, eliminating clutter from your desk. Ideal for both professional and personal use, it boasts a responsive design that allows for easy handling and precise control, empowering you to work smarter and faster. Elevate your computing experience with this stylish accessory.  \n**Features:**  \n- Ergonomic design for comfortable use  \n- Wireless connectivity for clutter-free workspaces  \n- Modern aesthetic that suits any environment",
+    "**Title:** Wireless Mouse  \n\n**Price:** $29.99  \n\n**Description:** Experience the convenience of a tangle-free workspace with our sleek wireless mouse. Designed for comfort and efficiency, this mouse offers a reliable connection, allowing you to navigate seamlessly through your tasks. Its compact size makes it the perfect companion for both home and office environments, ensuring you stay productive without the hassle of cords. Perfectly crafted to fit your hand, it balances style with functionality, making it an essential tool for any tech-savvy individual.  \n\n**Features:**  \n- Ergonomic design for comfortable use  \n- Wireless connectivity for a clutter-free environment  \n- Compact size ideal for travel and portability",
+    "Title: Sleek Wireless Mouse  \nPrice: $29.99  \nDescription: Experience seamless navigation with our Sleek Wireless Mouse, designed for comfort and efficiency. Its ergonomic shape ensures a natural hand position, making extended use easy on the wrist. The wireless design eliminates clutter, allowing for a clean workspace while providing quick and responsive performance. Ideal for both work and leisure, this mouse delivers precision and convenience in one stylish package.  \n\nFeatures:  \n- Ergonomic design for user comfort  \n- Wireless connectivity for a clutter-free workspace  \n- Stylish and modern appearance",
+    "**Title:** Wireless Comfort Mouse  \n**Price:** $29.99  \n**Description:** Experience seamless navigation with our Wireless Comfort Mouse, designed for both work and leisure. Its ergonomic shape caters to prolonged use, reducing strain on your hand, while the wireless feature offers the ultimate freedom of movement. Enjoy precise tracking on various surfaces, making it suitable for any workspace. The mouse's stylish design complements any setup, ensuring that functionality meets elegance. Upgrade your productivity and comfort with this essential accessory.  \n**Features:**  \n- Ergonomic design for all-day comfort  \n- Wireless functionality for flexibility  \n- Precise tracking on multiple surfaces"
+  ],
+  "Data Extraction": [
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: fast  \nPackaging Condition: damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: fast  \nPackaging Condition: damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: fast  \nPackaging Condition: damaged"
+  ]
+}

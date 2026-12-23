@@ -1,0 +1,53 @@
+{
+  "Sentiment Analysis": [
+    "positive",
+    "positive",
+    "positive",
+    "positive",
+    "positive",
+    "positive",
+    "positive",
+    "positive",
+    "positive",
+    "positive",
+    "positive",
+    "positive",
+    "positive",
+    "positive",
+    "positive"
+  ],
+  "Product Description": [
+    "Title: Ergonomic Wireless Mouse  \nPrice: $29.99  \nDescription: Navigate with ease using this ergonomic wireless mouse, designed for both comfort and precision. Its sleek design and responsive performance make it the perfect companion for your work or gaming setup.  \nFeatures:  \n- Wireless connectivity for a clutter-free workspace  \n- Ergonomic shape for all-day comfort  \n- Precise tracking for effortless navigation",
+    "Title: Sleek Wireless Mouse  \nPrice: $29.99  \nDescription: Experience smooth navigation with this sleek wireless mouse. Its ergonomic design ensures comfort during extended use, making it perfect for both work and play.  \nFeatures:  \n- Cordless convenience for a clutter-free workspace  \n- Ergonomic shape for enhanced comfort  \n- Compatible with various devices for versatile functionality",
+    "Title: Ergonomic Wireless Mouse  \nPrice: $29.99  \nDescription: Enhance your productivity with this ergonomic wireless mouse. Designed for comfort and convenience, it provides seamless navigation for both work and play without the hassle of cords.  \nFeatures:  \n- Wireless design for clutter-free workspace  \n- Ergonomic shape for improved hand comfort  \n- Ideal for home, office, or gaming environments",
+    "Title: Ergonomic Wireless Mouse  \nPrice: $29.99  \nDescription: Elevate your computing experience with this ergonomic wireless mouse. Designed for comfort and efficiency, it seamlessly fits in your hand, allowing for prolonged use without discomfort. Perfect for both work and leisure.  \nFeatures:  \n- Wireless connectivity for a clutter-free workspace  \n- Ergonomic design for comfort during extended use  \n- Compatible with various devices, enhancing versatility",
+    "Title: Precision Wireless Mouse  \nPrice: $29.99  \nDescription: Upgrade your computing experience with this precision wireless mouse. Engineered for comfort and efficiency, it is perfect for both work and casual use, allowing you to navigate effortlessly.  \nFeatures:  \n- Ergonomic design for comfortable use  \n- Wireless convenience for clutter-free desks  \n- Ideal for home, office, or on-the-go settings",
+    "Title: Versatile Wireless Mouse  \nPrice: $29.99  \nDescription: Experience effortless navigation with this sleek wireless mouse. Its ergonomic design ensures comfort during extended use, making it a perfect companion for work or gaming sessions.  \nFeatures:  \n- Ergonomic design for comfortable use  \n- Wireless connectivity for convenience  \n- Ideal for both work and gaming activities",
+    "Title: Sleek Wireless Mouse  \nPrice: $29.99  \nDescription: Enhance your computing experience with this sleek wireless mouse. Designed for comfort and efficiency, it offers seamless navigation without the hassle of cords, making it a perfect companion for both work and play.  \nFeatures:  \n- Ergonomic design for comfortable use  \n- Wireless technology for freedom of movement  \n- Compatible with various devices and operating systems",
+    "Title: Sleek Wireless Mouse  \nPrice: $29.99  \nDescription: Experience effortless navigation with this sleek wireless mouse. Its ergonomic design ensures comfort during long hours of use, making it a perfect companion for home or office tasks.  \nFeatures:  \n- Ergonomic shape for comfortable use  \n- Cordless convenience for a clutter-free workspace  \n- Compatible with various devices for versatility",
+    "Title: Sleek Wireless Mouse  \nPrice: $29.99  \nDescription: Experience effortless navigation with this sleek wireless mouse. Designed for comfort and precision, it’s the perfect companion for work or leisure, providing a clutter-free workspace without the hassle of cords.  \nFeatures:  \n- Wireless connectivity for a tidy setup  \n- Ergonomic design for comfortable use  \n- Ideal for both home and office environments",
+    "Title: Effortless Wireless Mouse  \nPrice: $29.99  \nDescription: Experience seamless navigation with this wireless mouse. Its ergonomic design ensures comfort during long hours of use, making it an ideal companion for work or leisure.  \nFeatures:  \n- Wireless connectivity for clutter-free use  \n- Ergonomic design for comfort  \n- Perfect for both office and casual use",
+    "Title: Sleek Wireless Mouse  \nPrice: $29.99  \nDescription: Enhance your productivity with this sleek wireless mouse, designed for smooth navigation and comfort. Its compact design makes it ideal for both home and office use, ensuring you can work efficiently anywhere.  \nFeatures:  \n- Ergonomic design for comfortable use  \n- Wireless convenience for clean workspace  \n- Compatible with various devices for versatile use",
+    "Title: Sleek Wireless Mouse  \nPrice: $29.99  \nDescription: Enhance your computing experience with this sleek wireless mouse. Its ergonomic design fits comfortably in your hand, making it ideal for daily work or leisurely browsing.  \n\nFeatures:  \n- Ergonomic design for comfortable use  \n- Wireless convenience for a clutter-free workspace  \n- Suitable for home, office, or on-the-go use",
+    "Title: Ergonomic Wireless Mouse  \nPrice: $29.99  \nDescription: Enhance your computer experience with this ergonomic wireless mouse. Designed for comfort and efficiency, it allows for seamless navigation without the hassle of cords. Ideal for both work and play, this mouse is a must-have accessory for any setup.  \nFeatures:  \n- Wireless convenience for clutter-free use  \n- Ergonomic design for comfortable long-term usage  \n- Smooth tracking for efficient navigation",
+    "Title: Sleek Wireless Mouse  \nPrice: $29.99  \nDescription: Experience effortless navigation with this sleek wireless mouse. Its ergonomic design ensures comfort during extended use, making it an ideal companion for both work and gaming.  \nFeatures:  \n- Wireless connectivity for ultimate freedom  \n- Ergonomic design for comfortable handling  \n- Perfect for home, office, or gaming setups",
+    "Title: Ergonomic Wireless Mouse  \nPrice: $29.99  \nDescription: Experience seamless navigation with this ergonomic wireless mouse, designed for comfort and efficiency. Perfect for daily tasks, it enhances productivity at home or in the office.  \nFeatures:  \n- Wireless connectivity for clutter-free use  \n- Ergonomic design to reduce wrist strain  \n- Ideal for both work and leisure activities"
+  ],
+  "Data Extraction": [
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged",
+    "Order Number: 12345  \nOrder Date: March 15th  \nDelivery Speed: Fast  \nPackaging Condition: Damaged"
+  ]
+}
